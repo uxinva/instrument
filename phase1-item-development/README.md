@@ -8,11 +8,11 @@ This phase produces the **65 items** rated in the exploratory survey of [phase 2
 
 ## Steps
 
-From the repository root: `data/prepare_expert_data.py` and `data/prepare_item_sources.py` (only if the inputs change), then steps 02, 03 and 04 (step 04 checks its counts against the output of step 03).
+From the repository root: `data/prepare_literature.py`, `data/prepare_expert_data.py` and `data/prepare_item_sources.py` (only if the inputs change), then steps 01, 02, 03 and 04 (step 04 checks its counts against the output of step 03).
 
 | Step | Content | Status |
 |---|---|---|
-| [`01_literature-search/`](01_literature-search/README.md) | Keyword search in the full texts of IEEE VIS papers (GROBID XML) and word tree of "experience" (Python) | To be documented |
+| [`01_literature-search/`](01_literature-search/README.md) | Literature search: search string and script, word tree of "experience", selection by venue (1,061 → 543 papers), screening (312 → 172 included), calibration, terms by theme, sources of the 2,072 P3 terms, flow figure (Python) | Reproduces the control sheet and the 2024 slides (2026-11-28) |
 | [`02_expert-survey-1/`](02_expert-survey-1/README.md) | First expert survey and its pilot: relevance of 15 UEQ+ topics, Kendall's W with stepwise exclusion, the 10 relevant topics (mean ≥ 4), Task 2 answers (Python) | Reproduces the 2025 slides and spreadsheet (2026-11-24) |
 | [`03_expert-survey-2/`](03_expert-survey-2/README.md) | Second expert survey: relevance of 83 statements, agreement (ICC), the 18 statements removed (mode ≤ 3) (Python) | Reproduces the 2025 spreadsheet (2026-11-24) |
 | [`04_item-flow/`](04_item-flow/README.md) | Sources of the item pool (P0 experts, P1 UEQ+, P2 other questionnaires, P3 VA literature) and number of items at each stage, 95 → 65 (Python) | Reproduces the item history (2026-11-24) |

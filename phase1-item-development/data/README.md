@@ -1,7 +1,8 @@
 # Phase 1 data
 
-Anonymised data of the expert surveys and the item sources, built by two scripts. Their inputs are in [`../restricted-data/`](../restricted-data/README.md), which is never committed (files, origins and checksums in its `MANIFEST.csv`):
+Anonymised data of the literature search, the expert surveys and the item sources, built by three scripts. Their inputs are in [`../restricted-data/`](../restricted-data/README.md), which is never committed (files, origins and checksums in its `MANIFEST.csv`):
 
+- [`prepare_literature.py`](prepare_literature.py) reads the team sheets of the literature search (`../restricted-data/team-sheets/`: `UX_studies_in_VA_papers` and the four `*NumPapersUXandVA` result lists) and the sheet "P3<>P0+P1+P2" of "Items Historic". Abstracts, excerpts and extracted terms are not copied.
 - [`prepare_expert_data.py`](prepare_expert_data.py) reads the LimeSurvey exports (`restricted-data/limesurvey/results-survey<ID>.xlsx`, `limesurvey_survey_<ID>.lss`). They contain dates, Response IDs, a name or pseudonym field (pilot of survey 1) and free-text comments and suggestions; none of these are copied.
 - [`prepare_item_sources.py`](prepare_item_sources.py) reads the team Google Sheets "Items Historic", "Task2SuggestedItemsAnalysis250127" and "Task 1 - CommentsAnalysis250127", downloaded as .xlsx into `../restricted-data/team-sheets/`. The texts of the scale items (P1, P2), the paper excerpts (P3), the expert suggestions and comments are not copied.
 
@@ -17,6 +18,11 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 
 | File | Content |
 |---|---|
+| `raw/literature-search-hits.csv` | papers found by the UX search query: `forum`, `venue`, `year`, `title`, `doi`, `mentions_va` |
+| `raw/literature-screening.csv` | screened papers: `source`, `venue`, `year`, `title`, `doi`, `decision`, `exclusion_criterion`, `n_participants` |
+| `raw/literature-calibration.csv` | calibration sample: `title`, decision of each researcher |
+| `raw/literature-terms-by-theme.csv` | term occurrences per theme and source (team table "TotalTermsByTheme") |
+| `raw/literature-p3-term-sources.csv` | `term_id` of each P3 term and the sheet (source) its excerpt comes from |
 | `codebook/expert-survey-1_topics.csv` | `topic` (S01–S15), LimeSurvey code, `name`, the wording shown to the experts |
 | `raw/expert-survey-1_ratings.csv` | `expert` and one column per topic, 1 = never … 5 = always relevant |
 | `raw/expert-survey-1_participants.csv` | `expert`, `gender`, `years_experience_va`, `expertise_usability_evaluation`, `expertise_va_system_design` |
@@ -42,6 +48,7 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 From the repository root, with the inputs in `phase1-item-development/restricted-data/` (the scripts warn if a file differs from the version in `MANIFEST.csv`):
 
 ```
+python phase1-item-development/data/prepare_literature.py
 python phase1-item-development/data/prepare_expert_data.py
 python phase1-item-development/data/prepare_item_sources.py
 ```

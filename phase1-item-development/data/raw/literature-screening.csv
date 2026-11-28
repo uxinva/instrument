@@ -1,0 +1,313 @@
+source,venue,year,title,doi,decision,exclusion_criterion,n_participants
+VAST,VAST,2006,D-Dupe: An Interactive Tool for Entity Resolution in Social Networks,10.1109/vast.2006.261429,excluded,The experience mentioned is not related to user experience.,
+VAST,VAST,2006,"Toward a Multi-Analyst, Collaborative Framework for Visual Analytics",10.1109/vast.2006.261439,included,,
+VAST,VAST,2006,Visualizing the Performance of Computational Linguistics Algorithms,10.1109/vast.2006.261417,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2006,NetLens: Iterative Exploration of Content-Actor Network Data,10.1109/vast.2006.261426,included,,
+VAST,VAST,2006,Avian Flu Case Study with nSpace and GeoTime,10.1109/vast.2006.261427,included,,
+VAST,VAST,2006,Beyond Usability: Evaluation Aspects of Visual Analytic Environments,10.1109/vast.2006.261416,meta paper,,
+VAST,VAST,2006,Visual Analysis of Historic Hotel Visitation Patterns,10.1109/vast.2006.261428,included,,
+VAST,VAST,2006,Have Green -A Visual Analytics Framework for Large Semantic Graphs,10.1109/vast.2006.261432,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2006,Enhancing Visual Analysis of Network Traffic Using a Knowledge Representation,10.1109/vast.2006.261436,included,,
+VAST,VAST,2007,Stories in GeoTime,10.1109/vast.2007.4388992,included,,
+VAST,VAST,2007,DataMeadow: A Visual Canvas for Analysis of Large-Scale Multivariate Data,10.1109/vast.2007.4389013,included,,2
+VAST,VAST,2007,Jigsaw: Supporting Investigative Analysis through Interactive Visualization,10.1109/vast.2007.4389006,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2008,Using Visual Analytics to Maintain Situation Awareness in Astrophysics,10.1109/vast.2008.4677353,included,,5
+VAST,VAST,2008,Entity-Based Collaboration Tools for Intelligence Analysis,10.1109/vast.2008.4677362,included,,
+VAST,VAST,2008,Evaluating the Relationship Between User Interaction and Financial Visual Analysis,10.1109/vast.2008.4677360,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2008,Configurable Spaces: Temporal Analysis in Diagrammatic Contexts,10.1109/vast.2008.4677355,included,,
+VAST,VAST,2008,Multidimensional Visual Analysis Using Cross-Filtered Views,10.1109/vast.2008.4677370,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2009,Evaluating Visual Analytics Systems for Investigative Analysis: Deriving Design Principles from a Case Study,10.1109/vast.2009.5333878,included,,
+VAST,VAST,2009,Geovisual Analytics for Self-Organizing Network Data,10.1109/vast.2009.5332610,included,,
+VAST,VAST,2009,VAST Contest Dataset Use in Education,10.1109/vast.2009.5333245,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2009,Finding Comparable Temporal Categorical Records: A Similarity Measure with an Interactive Visualization,10.1109/vast.2009.5332595,included,,
+VAST,VAST,2010,A Visual Analytics Approach to Model Learning,10.1109/vast.2010.5652484,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2010,Interactive Querying of Temporal Data Using A Comic Strip Metaphor *,10.1109/vast.2010.5652890,included,,
+VAST,VAST,2010,Anomaly Detection in GPS Data Based on Visual Analytics,10.1109/vast.2010.5652467,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2010,NetClinic: Interactive Visualization to Enhance Automated Fault Diagnosis in Enterprise Networks,10.1109/vast.2010.5652910,included,,
+VAST,VAST,2010,"Geo-Historical Context Support for Information Foraging and Sensemaking: Conceptual Model, Implementation, and Assessment",10.1109/vast.2010.5652895,included,,
+VAST,VAST,2010,Multidimensional Data Dissection Using Attribute Relationship Graphs,10.1109/vast.2010.5652520,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2011,Supporting Effective Common Ground Construction in Asynchronous Collaborative Visual Analytics,10.1109/vast.2011.6102447,included,,
+VAST,VAST,2011,Observation-Level Interaction with Statistical Models for Visual Analytics,10.1109/vast.2011.6102449,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2011,Obvious: A Meta-Toolkit to Encapsulate Information Visualization Toolkits -One Toolkit to Bind Them All,10.1109/vast.2011.6102446,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2011,"Orion: A System for Modeling, Transformation and Visualization of Multidimensional Heterogeneous Networks",,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2011,Visual Analytic Roadblocks for Novice Investigators,10.1109/vast.2011.6102435,included,,
+VAST,VAST,2011,Network-Based Visual Analysis of Tabular Data,10.1109/vast.2011.6102440,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2011,How Locus of Control Influences Compatibility with Visualization Style,10.1109/vast.2011.6102445,included,,
+VAST,VAST,2012,An Adaptive Parameter Space-Filling Algorithm for Highly Interactive Cluster Exploration,10.1109/vast.2012.6400493,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2012,Reinventing the Contingency Wheel: Scalable Visual Analytics of Large Categorical Data,10.1109/tvcg.2012.254,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2012,Reinventing the Contingency Wheel: Scalable Visual Analytics of Large Categorical Data,10.1109/tvcg.2012.254,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2012,Examining the Use of a Visual Analytics System for Sensemaking Tasks: Case Studies with Domain Experts,10.1109/tvcg.2012.224,included,,
+VAST,VAST,2012,Subspace Search and Visualization to Make Sense of Alternative Clusterings in High-Dimensional Data,10.1109/vast.2012.6400488,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2012,Visual Analytics Methods for Categoric Spatio-Temporal Data,10.1109/vast.2012.6400553,excluded,,
+VAST,VAST,2012,Visual Cluster Exploration of Web Clickstream Data,10.1109/vast.2012.6400494,excluded,The study is related to a system/solution to support the evaluation of the UX or usability of other systems systems.,
+VAST,VAST,2012,Visual Analytics for the Big Data Era -A Comparative Review of State-of-the-Art Commercial Systems,10.1109/vast.2012.6400554,excluded,The study did not involve users.,
+VAST,VAST,2013,MotionExplorer: Exploratory Search in Human Motion Capture Data Based on Hierarchical Aggregation,10.1109/tvcg.2013.178,included,,19
+VAST,VAST,2013,Visual Analytics for Model Selection in Time Series Analysis,10.1109/tvcg.2013.222,included,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2013,ScatterBlogs2: Real-Time Monitoring of Microblog Messages Through User-Guided Filtering,10.1109/tvcg.2013.186,included,,
+VAST,VAST,2013,Visual Exploration of Big Spatio-Temporal Urban Data: A Study of New York City Taxi Trips,10.1109/tvcg.2013.226,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2013,Space-Time Visual Analytics of Eye-Tracking Data for Dynamic Stimuli,10.1109/tvcg.2013.194,included,,
+VAST,VAST,2013,Interactive Exploration of Surveillance Video through Action Shot Summarization and Trajectory Visualization,10.1109/tvcg.2013.168,included,,
+VAST,VAST,2013,Temporal Event Sequence Simplification,10.1109/tvcg.2013.200,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2013,Visual Analysis of Higher-Order Conjunctive Relationships in Multidimensional Data Using a Hypergraph Query System,10.1109/tvcg.2013.220,excluded,The study did not involve users.,
+VAST,VAST,2013,An Extensible Framework for Provenance in Human Terrain Visual Analytics,10.1109/tvcg.2013.132,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2013,Interactive Exploration of Implicit and Explicit Relations in Faceted Datasets,10.1109/tvcg.2013.167,included,,
+VAST,VAST,2014,Knowledge Generation Model for Visual Analytics,10.1109/tvcg.2014.2346481,meta paper,see meta paper folder,
+VAST,VAST,2014,Cupid: Cluster-Based Exploration of Geometry Generators with Parallel Coordinates and Radial Trees,10.1109/tvcg.2014.2346626,included,,
+VAST,VAST,2014,LoyalTracker: Visualizing Loyalty Dynamics in Search Engines,10.1109/tvcg.2014.2346912,included,,
+VAST,VAST,2014,VAET: A Visual Analytics Approach for E-transactions Time-Series,10.1109/tvcg.2014.2346913,included,,
+VAST,VAST,2014,EvoRiver: Visual Analysis of Topic Coopetition on Social Media,10.1109/tvcg.2014.2346919,included,,
+VAST,VAST,2014,DecisionFlow: Visual Analytics for High-Dimensional Temporal Event Sequence Data,10.1109/tvcg.2014.2346682,included,,
+VAST,VAST,2014,Footprints: A Visual Search Tool that Supports Discovery and Coverage Tracking,10.1109/tvcg.2014.2346743,included,,
+VAST,VAST,2014,DIA2: Web-based Cyberinfrastructure for Visual Analysis of Funding Portfolios,10.1109/tvcg.2014.2346747,included,,
+VAST,VAST,2014,Visual Analysis of Public Utility Service Problems in a Metropolis,10.1109/tvcg.2014.2346898,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2014,Multi-Model Semantic Interaction for Text Analytics,10.1109/vast.2014.7042492,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2014,An Insight-and Task-based Methodology for Evaluating Spatiotemporal Visual Analytics,10.1109/vast.2014.7042482,included,,
+VAST,VAST,2014,"Analyzing High-dimensional Multivariate Network Links with Integrated Anomaly Detection, Highlighting and Exploration",10.1109/vast.2014.7042484,included,,
+VAST,VAST,2014,TopicPanorama: a Full Picture of Relevant Topics,10.1109/vast.2014.7042494,included,,
+VAST,VAST,2014,An Integrated Visual Analysis System for Fusing MR Spectroscopy and Multi-Modal Radiology Imaging,10.1109/vast.2014.7042481,included,,
+VAST,VAST,2014,Using Visualizations to Monitor Changes and Harvest Insights from a Global-Scale Logging Infrastructure at Twitter,10.1109/vast.2014.7042487,included,,
+VAST,VAST,2015,MotionFlow: Visual Abstraction and Aggregation of Sequential Patterns in Human Motion Tracking Data,10.1109/tvcg.2015.2468292,included,,
+VAST,VAST,2015,A Case Study Using Visualization Interaction Logs and Insight Metrics to Understand How Analysts Arrive at Insights,10.1109/tvcg.2015.2467613,included,,
+VAST,VAST,2015,VA 2 : A Visual Analytics Approach for // Evaluating Visual Analytics Applications,10.1109/tvcg.2015.2467871,included,,
+VAST,VAST,2015,VisOHC: Designing Visual Analytics for Online Health Communities,10.1109/tvcg.2015.2467555,included,,
+VAST,VAST,2015,Supporting Iterative Cohort Construction with Visual Temporal Queries,10.1109/tvcg.2015.2467622,included,,
+VAST,VAST,2015,TrajGraph: A Graph-Based Visual Analytics Approach to Studying Urban Network Centralities Using Taxi Trajectory Data,10.1109/tvcg.2015.2467771,included,,
+VAST,VAST,2015,Visual Analysis and Dissemination of Scientific Literature Collections with SurVis,10.1109/tvcg.2015.2467757,included,,
+VAST,VAST,2015,"VAiRoma: A Visual Analytics System for Making Sense of Places, Times, and Events in Roman History",10.1109/tvcg.2015.2467971,included,,
+VAST,VAST,2015,egoSlider: Visual Analysis of Egocentric Network Evolution,10.1109/tvcg.2015.2468151,included,,
+VAST,VAST,2015,TargetVue: Visual Analysis of Anomalous User Behaviors in Online Communication Systems,10.1109/tvcg.2015.2467196,included,,
+VAST,VAST,2015,Interactive Authoring of Visual Timelines from Unstructured Text,10.1109/tvcg.2015.2467531,included,,
+VAST,VAST,2015,DemographicVis: Analyzing Demographic Information based on User Generated Content,10.1109/vast.2015.7347631,included,,
+VAST,VAST,2015,FPSSeer: Visual Analysis of Game Frame Rate Data,10.1109/vast.2015.7347633,excluded,There is study with users but the goal is not stated.,
+VAST,VAST,2015,Interactive Visual Steering of Hierarchical Simulation Ensembles,10.1109/vast.2015.7347635,included,,
+VAST,VAST,2016,SmartAdP: Visual Analytics of Large-scale Taxi Trajectories for Selecting Billboard Locations,10.1109/tvcg.2016.2598432,included,,
+VAST,VAST,2016,NameClarifier: A Visual Analytics System for Author Name Disambiguation,10.1109/tvcg.2016.2598465,included,,
+VAST,VAST,2016,TextTile: An Interactive Visualization Tool for Seamless Exploratory Analysis of Structured Data and Unstructured Text,10.1109/tvcg.2016.2598447,included,,
+VAST,VAST,2016,Blockwise Human Brain Network Visual Comparison Using NodeTrix Representation,10.1109/tvcg.2016.2598472,included,,
+VAST,VAST,2016,PhenoStacks: Cross-Sectional Cohort Phenotype Comparison Visualizations,10.1109/tvcg.2016.2598469,included,,
+VAST,VAST,2016,A Visual Analytics Approach for Understanding Reasons behind Snowballing and Comeback in MOBA Games,10.1109/tvcg.2016.2598415,excluded,The study is focused in games,
+VAST,VAST,2016,AxiSketcher: Interactive Nonlinear Axis Mapping of Visualizations through User Drawings,10.1109/tvcg.2016.2598446,included,,
+VAST,VAST,2016,VisMatchmaker: Cooperation of the User and the Computer in Centralized Matching Adjustment,10.1109/tvcg.2016.2599378,included,,
+VAST,VAST,2016,Visual Interaction with Dimensionality Reduction: A Structured Literature Analysis,10.1109/tvcg.2016.2598495,meta paper,see meta paper folder,
+VAST,VAST,2016,Annotation Graphs: A Graph-Based Visualization for Meta-Analysis of Data Based on User-Authored Annotations,10.1109/tvcg.2016.2598543,included,,
+VAST,VAST,2016,Familiarity Vs Trust: A Comparative Study of Domain Scientists' Trust in Visual Analytics and Conventional Analysis Methods,10.1109/tvcg.2016.2598544,included,,
+VAST,VAST,2016,ViDX: Visual Diagnostics of Assembly Line Performance in Smart Factories,10.1109/tvcg.2016.2598664,included,,
+VAST,VAST,2016,Visual Analytics for Mobile Eye Tracking,10.1109/tvcg.2016.2598695,included,,
+VAST,VAST,2016,Patterns and Sequences: Interactive Exploration of Clickstreams to Understand Common Visitor Paths,10.1109/tvcg.2016.2598797,included,,
+VAST,VAST,2016,Supporting visual exploration for multiple users in large display environments,10.1109/vast.2016.7883506,excluded,"The experience was evaluated in a specific type of display (large display, mobile)",
+VAST,VAST,2016,Visual analysis and coding of data-rich user behavior,10.1109/vast.2016.7883520,included,,
+VAST,VAST,2016,DropoutSeer: Visualizing learning patterns in Massive Open Online Courses for dropout reasoning and prediction,10.1109/vast.2016.7883517,included,,
+VAST,VAST,2016,EventAction: Visual analytics for temporal event sequence recommendation,10.1109/vast.2016.7883512,included,,
+VAST,VAST,2016,SocialBrands: Visual analysis of public perceptions of brands on social media,10.1109/vast.2016.7883513,included,,
+VAST,VAST,2016,The DataSpace for HIV vaccine studies,10.1109/vast.2016.7883509,included,,
+VAST,VAST,2016,SenseMap: Supporting browser-based online sensemaking through analytic provenance,10.1109/vast.2016.7883515,included,,
+VAST,VAST,2016,DimScanner: A Relation-based Visual Exploration Approach Towards Data Dimension Inspection,10.1109/vast.2016.7883514,excluded,The study did not involve users.,
+VAST,VAST,2017,Bring it to the Pitch: Combining Video and Movement Data to Enhance Team Sport Analysis,10.1109/tvcg.2017.2745181,included,,
+VAST,VAST,2017,Voila: Visual Anomaly Detection and Monitoring with Streaming Spatiotemporal Data,10.1109/tvcg.2017.2744419,included,,
+VAST,VAST,2017,Sequence Synopsis: Optimize Visual Summary of Temporal Event Data,10.1109/tvcg.2017.2745083,included,,
+VAST,VAST,2017,EventThread: Visual Summarization and Stage Analysis of Event Sequence Data,10.1109/tvcg.2017.2745320,excluded,The study involve the feedback of five or less participants.,1
+VAST,VAST,2017,DeepEyes: Progressive Visual Analytics for Designing Deep Neural Networks,10.1109/tvcg.2017.2744358,excluded,No assessment/evaluation of UX or usability was conducted.,0
+VAST,VAST,2017,Do Convolutional Neural Networks Learn Class Hierarchy?,10.1109/tvcg.2017.2744683,excluded,The study involve the feedback of five or less participants.,
+VAST,VAST,2017,How Do Ancestral Traits Shape Family Trees over Generations?,10.1109/tvcg.2017.2744080,included,,6
+VAST,VAST,2017,VIGOR: Interactive Visual Exploration of Graph Query Results,10.1109/tvcg.2017.2744898,included,,12
+VAST,VAST,2017,Graphiti: Interactive Specification of Attribute-based Edges for Network Modeling and Visualization,10.1109/tvcg.2017.2744843,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2017,Podium: Ranking Data Using Mixed-Initiative Visual Analytics,10.1109/tvcg.2017.2745078,included,,
+VAST,VAST,2017,Comparing Visual-Interactive Labeling with Active Learning: An Experimental Study,10.1109/tvcg.2017.2744818,included,,
+VAST,VAST,2017,Understanding the Relationship between Interactive Optimisation and Visual Analytics in the Context of Prostate Brachytherapy,10.1109/tvcg.2017.2744418,included,,
+VAST,VAST,2017,PhenoLines: Phenotype Comparison Visualizations for Disease Subtyping via Topic Models,10.1109/tvcg.2017.2745118,included,,
+VAST,VAST,2017,Progressive Learning of Topic Modeling Parameters: A Visual Analytics Framework,10.1109/tvcg.2017.2745080,included,,
+VAST,VAST,2017,"The ""y"" of it Matters, Even for Storyline Visualization",10.1109/vast.2017.8585487,included,,
+VAST,VAST,2017,The Anchoring Effect in Decision-Making with Visual Analytics,10.1109/vast.2017.8585665,included,,
+VAST,VAST,2017,A Workflow for Visual Diagnostics of Binary Classifiers using Instance-Level Explanations,10.1109/vast.2017.8585720,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2017,Visualizing Real-Time Strategy Games: The Example of StarCraft II,10.1109/vast.2017.8585594,included,,
+VAST,VAST,2018,EnsembleLens: Ensemble-based Visual Exploration of Anomaly Detection Algorithms with Multidimensional Data,10.1109/tvcg.2018.2864825,excluded,The study involve the feedback of five or less participants.,
+VAST,VAST,2018,Evaluating Multi-Dimensional Visualizations for Understanding Fuzzy Clusters,10.1109/tvcg.2018.2865020,included,,
+VAST,VAST,2018,Doccurate: A Curation-Based Approach for Clinical Text Visualization,10.1109/tvcg.2018.2864905,included,,6
+VAST,VAST,2018,VIS Author Profiles: Interactive Descriptions of Publication Records Combining Text and Visualization,10.1109/tvcg.2018.2865022,excluded,The study did not involve users.,
+VAST,VAST,2018,BitExTract: Interactive Visualization for Extracting Bitcoin Exchange Intelligence,10.1109/tvcg.2018.2864814,included,,
+VAST,VAST,2018,"SIRIUS: Dual, Symmetric, Interactive Dimension Reductions",10.1109/tvcg.2018.2865047,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2018,Vulnus: Visual Vulnerability Analysis for Network Security,10.1109/tvcg.2018.2865028,included,,
+VAST,VAST,2018,TPFlow: Progressive Partition and Multidimensional Pattern Extraction for Large-Scale Spatio-Temporal Data Analysis,10.1109/tvcg.2018.2865018,included,,
+VAST,VAST,2018,A Visual Analytics Framework for the Detection of Anomalous Call Stack Trees in High Performance Computing Applications,10.1109/tvcg.2018.2865026,included,,
+VAST,VAST,2018,Futzing and Moseying: Interviews with Professional Data Analysts on Exploration Practices,10.1109/tvcg.2018.2865040,included,,
+VAST,VAST,2018,InkPlanner: Supporting Prewriting via Intelligent Visual Diagramming,10.1109/tvcg.2018.2864887,included,,
+VAST,VAST,2018,RetainVis: Visual Analytics with Interpretable and Interactive Recurrent Neural Networks on Electronic Medical Records,10.1109/tvcg.2018.2865027,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2018,VIBR: Visualizing Bipartite Relations at Scale with the Minimum Description Length Principle,10.1109/tvcg.2018.2864826,excluded,The study involve the feedback of five or less participants.,
+VAST,VAST,2018,An Information-Theoretic Approach to the Cost-benefit Analysis of Visualization in Virtual Environments,10.1109/tvcg.2018.2865025,excluded,The study did not involve users.,
+VAST,VAST,2018,RuleMatrix: Visualizing and Understanding Classifiers with Rules,10.1109/tvcg.2018.2864812,included,,
+VAST,VAST,2018,SEQ2SEQ-VIS : A Visual Debugging Tool for Sequence-to-Sequence Models,10.1109/tvcg.2018.2865044,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2018,Visual Analytics for Topic Model Optimization based on User-Steerable Speculative Execution,10.1109/tvcg.2018.2864769,included,,
+VAST,VAST,2018,MAQUI: Interweaving Queries and Pattern Mining for Recursive Event Sequence Exploration,10.1109/tvcg.2018.2864886,excluded,The study involve the feedback of five or less participants.,
+VAST,VAST,2018,Visual Progression Analysis of Event Sequence Data,10.1109/tvcg.2018.2864885,included,,
+VAST,VAST,2018,Duet: Helping Data Analysis Novices Conduct Pairwise Comparisons by Minimal Specification,10.1109/tvcg.2018.2864526,included,,
+VAST,VAST,2018,Visual Abstraction of Large Scale Geospatial Origin-Destination Movement Data,10.1109/tvcg.2018.2864503,excluded,The study involve the feedback of five or less participants.,
+VAST,VAST,2018,Analysis of Flight Variability: a Systematic Approach,10.1109/tvcg.2018.2864811,included,,
+VAST,VAST,2018,ForVizor: Visualizing Spatio-Temporal Team Formations in Soccer,10.1109/tvcg.2018.2865041,included,,
+VAST,VAST,2018,SMARTexplore: Simplifying High-Dimensional Data Analysis through a Table-Based Visual Analytics Approach,10.1109/vast.2018.8802486,included,,6
+VAST,VAST,2018,VUSphere: Visual Analysis of Video Utilization in Online Distance Education,10.1109/vast.2018.8802383,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2018,EmbeddingVis: A Visual Analytics Approach to Comparative Network Embedding Inspection,10.1109/vast.2018.8802454,excluded,The study involve the feedback of five or less participants.,4
+VAST,VAST,2018,The Effect of Semantic Interaction on Foraging in Text Analysis,10.1109/vast.2018.8802424,included,,18
+VAST,VAST,2019,FlowSense: A Natural Language Interface for Visual Data Exploration within a Dataflow System,10.1109/tvcg.2019.2934668,included,,17
+VAST,VAST,2019,"The What-If Tool: Interactive Probing of Machine Learning Models -Ex - Index Terms-Interactive Machine Learning, Model Debugging, Model Comparison",10.1109/tvcg.2019.2934619,included,,70
+VAST,VAST,2019,GUIRO: User-Guided Matrix Reordering,10.1109/tvcg.2019.2934300,included,,12
+VAST,VAST,2019,Facetto: Combining Unsupervised and Supervised Learning for Hierarchical Phenotype Analysis in Multi-Channel Image Data,10.1109/tvcg.2019.2934547,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2019,Evaluating Perceptual Bias During Geometric Scaling of Scatterplots,10.1109/tvcg.2019.2934208,included,,20
+VAST,VAST,2019,"The Validity, Generalizability and Feasibility of Summative Evaluation Methods in Visual Analytics",10.1109/tvcg.2019.2934264,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2019,Tac-Simur: Tactic-based Simulative Visual Analytics of Table Tennis,10.1109/tvcg.2019.2934630,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2019,Selection Bias Tracking and Detailed Subset Comparison for High-Dimensional Data,10.1109/tvcg.2019.2934209,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2019,Interactive Learning for Identifying Relevant Tweets to Support Real-time Situational Awareness,10.1109/tvcg.2019.2934614,excluded,The study involve the feedback of five or less participants.,4
+VAST,VAST,2019,"LightGuider: Guiding Interactive Lighting Design using Suggestions, Provenance, and Quality Visualization",10.1109/tvcg.2019.2934658,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2019,PlanningVis: A Visual Analytics Approach to Production Planning in Smart Factories,10.1109/tvcg.2019.2934275,included,,6
+VAST,VAST,2019,sPortfolio: Stratified Visual Analysis of Stock Portfolios,10.1109/tvcg.2019.2934660,excluded,The study involve the feedback of five or less participants.,5
+VAST,VAST,2019,AirVis: Visual Analytics of Air Pollution Propagation,10.1109/tvcg.2019.2934670,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2019,OD Morphing: Balancing Simplicity with Faithfulness for OD Bundling,10.1109/tvcg.2019.2934657,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2019,VASSL: A Visual Analytics Toolkit for Social Spambot Labeling,10.1109/tvcg.2019.2934266,included,,12
+VAST,VAST,2019,Motion Browser: Visualizing and Understanding Complex Upper Limb Movement Under Obstetrical Brachial Plexus Injuries,10.1109/tvcg.2019.2934280,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2019,Semantic Concept Spaces: Guided Topic Model Refinement using Word-Embedding Projections,10.1109/tvcg.2019.2934654,included,,10
+VAST,VAST,2019,CloudDet: Interactive Visual Analysis of Anomalous Performances in Cloud Computing Systems,10.1109/tvcg.2019.2934613,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2019,MetricsVis: A Visual Analytics System for Evaluating Employee Performance in Public Safety Agencies,10.1109/tvcg.2019.2934603,excluded,The study involve the feedback of five or less participants.,
+VAST,VAST,2019,R-Map: A Map Metaphor for Visualizing Information Reposting Process in Social Media,10.1109/tvcg.2019.2934263,included,,14
+VAST,VAST,2019,You can't always sketch what you want: Understanding Sensemaking in Visual Query Systems,10.1109/tvcg.2019.2934666,included,,9
+VAST,VAST,2019,Origraph: Interactive Network Wrangling,10.1109/vast47406.2019.8986909,excluded,No assessment/evaluation of UX or usability was conducted.,0
+VAST,VAST,2019,VIANA: Visual Interactive Annotation of Argumentation,10.1109/vast47406.2019.8986917,excluded,The study involve the feedback of five or less participants.,5
+VAST,VAST,2019,"Do What I Mean, Not What I Say! Design Considerations for Supporting Intent and Context in Analytical Conversation",10.1109/vast47406.2019.8986918,included,,41
+VAST,VAST,2020,PipelineProfiler : A Visual Analytics Tool for the Exploration of AutoML Pipelines,,included,,6
+VAST,VAST,2020,II-20: Intelligent and pragmatic analytic categorization of image collections,10.1109/tvcg.2020.3030383,included,,11
+VAST,VAST,2020,VizCommender: Computing Text-Based Similarity in Visualization Repositories for Content-Based Recommendations,10.1109/tvcg.2020.3030387,included,,75
+VAST,VAST,2020,Visual Analytics for Temporal Hypergraph Model Exploration,10.1109/tvcg.2020.3030408,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,Githru: Visual Analytics for Understanding Software Development History Through Git Metadata Analysis,10.1109/tvcg.2020.3030414,excluded,,5
+VAST,VAST,2020,In Search of Patient Zero: Visual Analytics of Pathogen Transmission Pathways in Hospitals,10.1109/tvcg.2020.3030437,included,,25
+VAST,VAST,2020,Visual cohort comparison for spatial single-cell omics-data,10.1109/tvcg.2020.3030336,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,InCorr: Interactive Data-Driven Correlation Panels for Digital Outcrop Analysis,10.1109/tvcg.2020.3030409,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,Towards Better Bus Networks: A Visual Analytics Approach,10.1109/tvcg.2020.3030458,excluded,The study involve the feedback of five or less participants.,4
+VAST,VAST,2020,Topology Density Map for Urban Data Visualization and Analysis,10.1109/tvcg.2020.3030469,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,TaxThemis: Interactive Mining and Exploration of Suspicious Tax Evasion Groups,10.1109/tvcg.2020.3030370,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2020,QLens: Visual Analytics of Multi-step Problem-solving Behaviors for Improving Question Design,,included,,7
+VAST,VAST,2020,Visilant: Visual Support for the Exploration and Analytical Process Tracking in Criminal Investigations,10.1109/tvcg.2020.3030356,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2020,Visual Analysis of Argumentation in Essays,10.1109/tvcg.2020.3030425,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,Attention Flows: Analyzing and Comparing Attention Mechanisms in Language Models,10.1109/tvcg.2020.3028976,included,,10
+VAST,VAST,2020,Uplift: A Tangible and Immersive Tabletop System for Casual Collaborative Visual Analytics,10.1109/tvcg.2020.3030334,included,,
+VAST,VAST,2020,PassVizor: Toward Better Understanding of the Dynamics of Soccer Passes,10.1109/tvcg.2020.3030359,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2020,Once Upon A Time In Visualization: Understanding the Use of Textual Narratives for Causality,10.1109/tvcg.2020.3030358,excluded,The study involve the feedback of five or less participants.,5
+VAST,VAST,2020,Visual Causality Analysis of Event Sequence Data,10.1109/tvcg.2020.3030465,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,A Visual Analytics Framework for Explaining and Diagnosing Transfer Learning Processes,10.1109/tvcg.2020.3028888,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2020,CNN EXPLAINER: Learning Convolutional Neural Networks with Interactive Visualization,10.1109/tvcg.2020.3030418,included,,16
+VAST,VAST,2020,DECE: Decision Explorer with Counterfactual Explanations for Machine Learning Models,10.1109/tvcg.2020.3030342,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,"A Visual Analytics Approach for Exploratory Causal Analysis: Exploration, Validation, and Applications",10.1109/tvcg.2020.3028957,excluded,The study involve the feedback of five or less participants.,5
+VAST,VAST,2020,Selection-Bias-Corrected Visualization via Dynamic Reweighting,10.1109/tvcg.2020.3030455,excluded,The study involve the feedback of five or less participants.,3
+VAST,VAST,2020,LineSmooth: An Analytical Framework for Evaluating the Effectiveness of Smoothing Techniques on Line Charts,10.1109/tvcg.2020.3030421,excluded,No assessment/evaluation of UX or usability was conducted.,
+VAST,VAST,2020,CAVA: A Visual Analytics System for Exploratory Columnar Data Augmentation Using Knowledge Graphs,10.1109/tvcg.2020.3030443,included,,6
+VAST,VAST,2020,Boba: Authoring and Visualizing Multiverse Analyses,10.1109/tvcg.2020.3028985,excluded,No assessment/evaluation of UX or usability was conducted.,0
+VAST,VAST,2020,Supporting the Problem-Solving Loop: Designing Highly Interactive Optimisation Systems,10.1109/tvcg.2020.3030364,included,,10
+VAST,VAST,2020,"A Visual Analytics Approach to Debugging Cooperative, Autonomous Multi-Robot Systems' Worldviews",10.1109/vast50239.2020.00008,included,,12
+VAST,VAST,2020,Visual Analytics of Multivariate Event Sequence Data in Racquet Sports,10.1109/vast50239.2020.00009,excluded,The study involve the feedback of five or less participants.,4
+VAST,VAST,2020,A Visual Analytics Framework for Contrastive Network Analysis,10.1109/vast50239.2020.00010,included,,12
+VAST,VAST,2020,Visual Abstraction of Geographical Point Data with Spatial Autocorrelations,10.1109/vast50239.2020.00011,excluded,The study involve the feedback of five or less participants.,2
+VAST,VAST,2020,iConViz: Interactive Visual Exploration of the Default Contagion Risk of Networked-Guarantee Loans,10.1109/vast50239.2020.00013,included,,7
+VAST,VAST,2020,SilkViser: A Visual Explorer of Blockchain-based Cryptocurrency Transaction Data,10.1109/vast50239.2020.00014,included,,45
+BELIV,BELIV,2006,Strategies for Evaluating Information Visualization Tools: Multi-dimensional In-depth Long-term Case Studies,10.1145/1168149.1168158,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2006,Metrics for Analyzing Rich Session Histories,10.1145/1168149.1168160,included,,
+BELIV,BELIV,2008,Productivity as a Metric for Visual Analytics: Reflections on E-Discovery,10.1145/1377966.13779,excluded,The study involve the feedback of five or less participants.,
+BELIV,BELIV,2008,Understanding and Characterizing Insights: How Do People Gain Insights Using Information Visualization?,10.1145/1377966.137797,included,,
+BELIV,BELIV,2008,Grounded Evaluation of Information Visualizations,10.1145/1377966.137797,excluded,,
+BELIV,BELIV,2010,Developing Qualitative Metrics for Visual Analytic Environments,10.1145/2110192.2110193,meta paper,,
+BELIV,BELIV,2010,Is Your User Hunting or Gathering Insights? Identifying Insight Drivers Across Domains,10.1145/2110192.211020,included,,
+BELIV,BELIV,2012,An Integrated Approach for Evaluating the Visualization of Intensional and Extensional Levels of Ontologies,10.1145/2442576.2442578,included,,
+BELIV,BELIV,2012,Interaction Junk: User Interaction-Based Evaluation of Visual Analytic Systems,10.1145/2442576.244258,included,,
+BELIV,BELIV,2012,A Reflection on Seven Years of the VAST Challenge,10.1145/2442576.2442589,included,,
+BELIV,BELIV,2012,How to Filter out Random Clickers in a Crowdsourcing-Based Study?,10.1145/2442576.244259,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2012,Methodologies for the Analysis of Usage Patterns in Information Visualization,10.1145/2442576.244259,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2014,Evaluating Visual Analytics with Eye Tracking,10.1145/2669557.2669560,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2014,UTILITY EVALUATION OF MODELS,10.1145/2669557.2669562,included,,
+BELIV,BELIV,2014,Evaluation Methodology for Comparing Memory and Communication of Analytic Processes in Visual Analytics,10.1145/2669557.2669563,included,,
+BELIV,BELIV,2014,Just the other side of the coin? From error-to insight-analysis,10.1145/2669557.2669570,meta paper,,
+BELIV,BELIV,2014,Experiences and Challenges with Evaluation Methods in Practice: A Case Study,10.1145/2669557.266957,included,,
+BELIV,BELIV,2014,Considerations for Characterizing Domain Problems,10.1145/2669557.2669573,meta paper,,
+BELIV,BELIV,2014,Gamification as a Paradigm for the Evaluation of Visual Analytics Systems,10.1145/2669557.26695,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2014,Oopsy-Daisy: Failure Stories in Quantitative Evaluation Studies for Visualizations,10.1145/2669557.26695,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2014,Value-Driven Evaluation of Visualizations,10.1145/2669557.2669579,heuristic,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2014,Toward Visualization-Specific Heuristic Evaluation,10.1145/2669557.2669580,heuristic,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2016,Evaluation of Visualization by Critiques,10.1145/2993901.2993904,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2016,A Survey on Interaction Log Analysis for Evaluating Exploratory Visualizations,10.1145/2993901.2993912,excluded,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2016,Information Theoretic Measures for Visual Analytics: The Silver Ticket?,10.1145/2993901.2993920,heuristic,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2016,Information Visualization Heuristics in Practical Expert Evaluation,10.1145/2993901.2993918,heuristic,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2016,Cognitive Stages in Visual Data Exploration,10.1145/2993901.2993902,included,,5
+BELIV,BELIV,2018,Reflecting on the Evaluation of Visualization Authoring Systems Position Paper,10.1109/beliv.2018.8634297,meta paper,No assessment/evaluation of UX or usability was conducted.,
+BELIV,BELIV,2018,Towards Characterizing Domain Experts as a User Group,10.1109/beliv.2018.8634026,meta paper,,
+IEEE VIS journal (TVCG),Vis,2021,CARTOLABE: A Web-Based Scalable Visualization of Large Document Collections,10.1109/mcg.2020.3033401,included,,7
+IEEE VIS journal (TVCG),Vis,2021,Activity Worksheets for Teaching and Learning Data Visualization,10.1109/mcg.2021.3115396,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),Vis,2022,Interpretable Anomaly Detection in Event Sequences via Sequence Matching and Visual Comparison,10.1109/tvcg.2021.3093585,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),Vis,2022,DeHumor: Visual Analytics for Decomposing Humor,10.1109/tvcg.2021.3097709,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),Vis,2022,A Survey of Perception-Based Visualization Studies by Task,10.1109/tvcg.2021.3098240,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),Vis,2022,Outcome-Explorer: A Causality Guided Interactive Visual Interface for Interpretable Algorithmic Decision Making,10.1109/tvcg.2021.3102051,included,,21
+IEEE VIS journal (TVCG),Vis,2022,A Survey on ML4VIS: Applying Machine Learning Advances to Data Visualization,10.1109/tvcg.2021.3106142,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),Vis,2022,FeatureEnVi: Visual Analytics for Feature Engineering Using Stepwise Selection and Semi-Automatic Extraction Approaches,10.1109/tvcg.2022.3141040,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),Vis,2022,Visualizing Graph Neural Networks With CorGIE: Corresponding a Graph to Its Embedding,10.1109/tvcg.2022.3148197,excluded,The study involve the feedback of five or less participants.,5
+IEEE VIS journal (TVCG),Vis,2022,Situated Visual Analysis and Live Monitoring for Manufacturing,10.1109/mcg.2022.3157961,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),Vis,2022,Diagnosing Ensemble Few-Shot Classifiers,10.1109/tvcg.2022.3182488,included,,6
+IEEE VIS journal (TVCG),Vis,2022,A Unified Understanding of Deep NLP Models for Text Classification,10.1109/tvcg.2022.3184186,excluded,The study involve the feedback of five or less participants.,5
+IEEE VIS journal (TVCG),Vis,2023,Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations,10.1109/tvcg.2021.3119212,included,,14
+IEEE VIS journal (TVCG),Vis,2023,Labeling Out-of-View Objects in Immersive Analytics to Support Situated Visual Searching,10.1109/tvcg.2021.3133511,included,,15
+IEEE VIS journal (TVCG),Vis,2023,Visualizing Ensemble Predictions of Music Mood,10.1109/tvcg.2022.3209379,included,,6
+IEEE VIS journal (TVCG),Vis,2022,GNNLens: A Visual Analytics Approach for Prediction Error Diagnosis of Graph Neural Networks,10.1145/2442576.2442589,included,,12
+IEEE VIS journal (TVCG),Vis,2022,Visual Exploration of Relationships and Structure in Low-Dimensional Embeddings,10.1109/tvcg.2022.3156760,excluded,The study involve the feedback of five or less participants.,2
+IEEE VIS journal (TVCG),Vis,2022,SD 2 : Slicing and Dicing Scholarly Data for Interactive Evaluation of Academic Performance,10.1109/tvcg.2022.3163727,included,,10
+IEEE VIS journal (TVCG),Vis,2022,EpiMob: Interactive Visual Analytics of Citywide Human Mobility Restrictions for Epidemic Control,10.1145/2669557.2669560,excluded,The study involve the feedback of five or less participants.,3
+IEEE VIS journal (TVCG),Vis,2022,GestureLens: Visual Analysis of Gestures in Presentation Videos,10.1109/tvcg.2022.3169175,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),Vis,2022,ClinicalPath: a Visualization tool to Improve the Evaluation of Electronic Health Records in Clinical Decision-Making,10.1109/tvcg.2022.3175626,included,,15
+IEEE VIS journal (TVCG),TVCG,2021,Model-Driven Design for the Visual Analysis of Heterogeneous Data,10.1109/tvcg.2011.108,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,Empirical Studies in Information Visualization: Seven Scenarios,10.1109/tvcg.2011.279,meta paper,,
+IEEE VIS journal (TVCG),TVCG,2021,The Five Ws for Information Visualization with Application to Healthcare Informatics,10.1109/tvcg.2013.89,included,,8
+IEEE VIS journal (TVCG),TVCG,2021,ThemeDelta: Dynamic Segmentations over Temporal Topic Models,10.1109/tvcg.2014.2388208,excluded,The study involve the feedback of five or less participants.,3
+IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics for Early-Phase Complex Engineered System Design Support,,included,,
+IEEE VIS journal (TVCG),TVCG,2021,UnTangle Map: Visual Analysis of Probabilistic Multi-Label Data,10.1109/tvcg.2015.2424878,included,,10
+IEEE VIS journal (TVCG),TVCG,2021,Comparative Local Quality Assessment of 3D Medical Image Segmentations with Focus on Statistical Shape Model-Based Algorithms,10.1109/tvcg.2015.2501813,excluded,The study involve the feedback of five or less participants.,2
+IEEE VIS journal (TVCG),TVCG,2021,PeakVizor: Visual Analytics of Peaks in Video Clickstreams from Massive Open Online Courses,10.1109/tvcg.2015.2505305,included,,12
+IEEE VIS journal (TVCG),TVCG,2021,The Elicitation Interview Technique: Capturing People's Experiences of Data Representations,10.1109/tvcg.2015.2511718,included,,10
+IEEE VIS journal (TVCG),TVCG,2021,Analyzing Eye-Tracking Information in Visualization and Data Space: From Where on the Screen to What on the Screen,10.1109/tvcg.2016.2535340,excluded,No assessment/evaluation of UX or usability was conducted.,9
+IEEE VIS journal (TVCG),TVCG,2021,Validation of SplitVectors Encoding for Quantitative Visualization of Large-Magnitude-Range Vector Fields,10.1109/tvcg.2016.2539949,included,,20
+IEEE VIS journal (TVCG),TVCG,2021,RCLens: Interactive Rare Category Exploration and Identification,10.1109/tvcg.2017.2711030,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2021,Keshif: Rapid and Expressive Tabular Data Exploration for Novices,10.1109/tvcg.2017.2723393,included,,6
+IEEE VIS journal (TVCG),TVCG,2021,A Vector Field Design Approach to Animated Transitions,10.1109/tvcg.2017.2750689,included,,24
+IEEE VIS journal (TVCG),TVCG,2021,Urban Space Explorer: A Visual Analytics System for Urban Planning,10.1109/mcg.2017.3621223,included,,21
+IEEE VIS journal (TVCG),TVCG,2021,StreamExplorer: A Multi-Stage System for Visually Exploring Events in Social Streams,10.1109/tvcg.2017.2764459,included,,13
+IEEE VIS journal (TVCG),TVCG,2021,Exploration Strategies for Discovery of Interactivity in Visualizations,10.1109/tvcg.2018.2802520,included,,24
+IEEE VIS journal (TVCG),TVCG,2021,KAVAGait: Knowledge-Assisted Visual Analytics for Clinical Gait Analysis,10.1109/tvcg.2017.2785271,included,,6
+IEEE VIS journal (TVCG),TVCG,2021,Exploring Variability within Ensembles of Decadal Climate Predictions,10.1109/tvcg.2018.2810919,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2021,Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges,10.1109/tvcg.2018.2830759,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics in Deep Learning: An Interrogative Survey for the Next Frontiers,10.1109/tvcg.2018.2843369,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,COPE: Interactive Exploration of Co-Occurrence Patterns in Spatial Time Series,10.1109/tvcg.2018.2851227,included,,12
+IEEE VIS journal (TVCG),TVCG,2021,Visualization and Visual Analysis of Ensemble Data: A Survey,10.1109/tvcg.2018.2853721,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,The Effect of Edge Bundling and Seriation on Sensemaking of Biclusters in Bipartite Graphs,10.1109/tvcg.2018.2861397,included,,20
+IEEE VIS journal (TVCG),TVCG,2021,Commercial Visual Analytics Systems-Advances in the Big Data Analytics Field,10.1109/tvcg.2018.2859973,included,,
+IEEE VIS journal (TVCG),TVCG,2021,Topic-Based Exploration and Embedded Visualizations for Research Idea Generation,10.1109/tvcg.2018.2873011,included,,9
+IEEE VIS journal (TVCG),TVCG,2021,ScatterNet: A Deep Subjective Similarity Model for Visual Analysis of Scatterplots,10.1109/tvcg.2018.2875702,included,,40
+IEEE VIS journal (TVCG),TVCG,2021,Semantics-Space-Time Cube: A Conceptual Framework for Systematic Analysis of Texts in Space and Time,10.1109/tvcg.2018.2882449,excluded,The study involve the feedback of five or less participants.,1
+IEEE VIS journal (TVCG),TVCG,2021,MARVisT: Authoring Glyph-Based Visualization in Mobile Augmented Reality,10.1109/tvcg.2019.2892415,included,,14
+IEEE VIS journal (TVCG),TVCG,2021,LDA Ensembles for Interactive Exploration and Categorization of Behaviors,10.1109/tvcg.2019.2904069,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2021,Eiffel: Evolutionary Flow Map for Influence Graph Visualization,10.1109/tvcg.2019.2906900,included,,24
+IEEE VIS journal (TVCG),TVCG,2021,QuteVis: Visually Studying Transportation Patterns Using Multisketch Query of Joint Traffic Situations,10.1109/mcg.2019.2911230,included,,
+IEEE VIS journal (TVCG),TVCG,2021,Evaluating the Readability of Force Directed Graph Layouts: A Deep Learning Approach,10.1109/mcg.2018.2881501,excluded,The study did not involve users.,
+IEEE VIS journal (TVCG),TVCG,2021,Personalized Sketch-Based Brushing in Scatterplots,10.1109/mcg.2018.2881502,included,,8
+IEEE VIS journal (TVCG),TVCG,2021,MineTime Insight: Visualizing Meeting Habits to Promote Informed Scheduling Decisions,10.1109/tvcg.2019.2941208,included,,65
+IEEE VIS journal (TVCG),TVCG,2021,Capturing and Visualizing Provenance From Data Wrangling,10.1109/mcg.2019.2941856,included,,6
+IEEE VIS journal (TVCG),TVCG,2021,Phoenixmap: An Abstract Approach to Visualize 2D Spatial Distributions,10.1109/tvcg.2019.2945960,included,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,ProReveal: Progressive Visual Analytics With Safeguards,10.1109/tvcg.2019.2962404,included,,14
+IEEE VIS journal (TVCG),TVCG,2021,Visualization of Blockchain Data: A Systematic Review,10.1109/tvcg.2019.2963018,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,no decision,,14
+IEEE VIS journal (TVCG),TVCG,2021,Interweaving Multimodal Interaction With Flexible Unit Visualizations for Data Exploration,10.1109/tvcg.2020.2978050,included,,6
+IEEE VIS journal (TVCG),TVCG,2021,DPVis: Visual Analytics With Hidden Markov Models for Disease Progression Pathways,10.1109/tvcg.2020.2985689,included,,9
+IEEE VIS journal (TVCG),TVCG,2021,t-viSNE: Interactive Assessment and Interpretation of t-SNE Projections,10.1109/tvcg.2020.2986996,included,,28
+IEEE VIS journal (TVCG),TVCG,2021,Visual Analysis of Class Separations With Locally Linear Segments,10.1109/tvcg.2020.3011155,excluded,The study involve the feedback of five or less participants.,1
+IEEE VIS journal (TVCG),TVCG,2021,Touch and Beyond: Comparing Physical and Virtual Reality Visualizations,10.1109/tvcg.2020.3023336,excluded,"The experience was evaluated in a specific type of display (large display, mobile)",
+IEEE VIS journal (TVCG),TVCG,2021,Affective Congruence in Visualization Design: Influences on Reading Categorical Maps,10.1109/tvcg.2021.3050118,included,,200
+IEEE VIS journal (TVCG),TVCG,2021,Impact of Cognitive Biases on Progressive Visualization,10.1109/tvcg.2021.3051013,included,,
+IEEE VIS journal (TVCG),TVCG,2021,DimLift: Interactive Hierarchical Data Exploration Through Dimensional Bundling,10.1109/tvcg.2021.3057519,excluded,The study involve the feedback of five or less participants.,2
+IEEE VIS journal (TVCG),TVCG,2021,Visual Analysis of Multi-Parameter Distributions across Ensembles of 3D Fields,10.1109/tvcg.2021.3061925,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2021,Interactive Visual Exploration of Longitudinal Historical Career Mobility Data,10.1109/tvcg.2021.3067200,included,,
+IEEE VIS journal (TVCG),TVCG,2021,Visual Cascade Analytics of Large-scale Spatiotemporal Data,10.1109/tvcg.2021.3071387,no decision,,
+IEEE VIS journal (TVCG),TVCG,2021,Inspecting the Running Process of Horizontal Federated Learning via Visual Analytics,10.1109/tvcg.2021.3074010,no decision,,
+IEEE VIS journal (TVCG),TVCG,2021,Nebula: A Coordinating Grammar of Graphics,10.1109/tvcg.2021.3076222,no decision,,
+IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics for RNN-Based Deep Reinforcement Learning,10.1109/tvcg.2021.3076749,no decision,,
+IEEE VIS journal (TVCG),TVCG,2021,Deconstructing Categorization in Visualization Recommendation: A Taxonomy and Comparative Study,10.1109/tvcg.2021.3085751,no decision,,
+IEEE VIS journal (TVCG),TVCG,2021,HisVA: A Visual Analytics System for Studying History,10.1109/tvcg.2021.3086414,no decision,,
