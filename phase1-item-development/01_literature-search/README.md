@@ -1,10 +1,71 @@
-# Step 01: Literature search
+# Step 01: Literature search (deductive method)
 
-To be documented. Keyword search in the full texts of IEEE VIS papers extracted with GROBID (TEI XML), based on the notebook by Petra Isenberg and Tingying He (2021), edited by Anne-Flore Cabouat (2023) and by Eliane (2024).
+Systematic search of the visualization literature for the terms used to evaluate the user experience (UX) of visual analytics (VA) systems. Its terms, reclassified with a large language model, are pool **P3** of the item pool (see [step 04](../04_item-flow/README.md)).
 
-Query used (two blocks joined by AND; terms inside a block joined by OR, case-insensitive substring match):
+## Protocol
 
-- UX terms: "user experienc", " UX ", "usability", "experience using", "experience of interacting", "experience of using", "experience with the system", "experience with the tool", "interactive experience", "experience working with"
-- Evaluation terms: "likert", "question", "metric", "interview", "eval", "assess", "user study", "usability study", "participant", "expert", "end user", "recruit"
+The review reused and adapted the protocol of the team's earlier systematic review on UX evaluation in visual analytics (Eliane Victorelli and Maria Cristina Ferreira de Oliveira, 2023), written as a PRISMA-P 2015 checklist (objectives, eligibility criteria, information sources, search strategy, data extraction and quality assessment). That protocol targeted evaluation metrics; for this step the search string, the inclusion and exclusion criteria and the extraction were redefined to target statements about the experience of use (see the [extraction procedure](extraction-procedure.md)). The calibration of the screening follows Kitchenham and Charters (2007). The two versions of the earlier protocol (October 2023 and January 2024) are kept in `restricted-data/team-sheets/` as references (`SLR-protocol-PRISMA-P_*.xlsx`; see its `MANIFEST.csv`); they contain no data of participants and can be released as supplemental material.
 
-Input: the GROBID XML corpus (`Vis-all_full_paper_pdfs-text-extraction-results`), kept on the team NAS and not in this repository.
+## How the papers were found (2024)
+
+- **Corpus.** Full texts of the papers of IEEE VIS (VAST, InfoVis, SciVis, Vis), of the TVCG papers presented at IEEE VIS, of EuroVis (and its workshops) and of BELIV, extracted from the PDFs with GROBID (TEI XML) and kept on the team NAS (`Z:\Proceedings\...`, not in this repository). The years present in the search results are in `output/selection-by-venue.csv`.
+- **Search string.** A first search for "experience" anywhere in the text returned about 5,000 papers, most of them irrelevant. A [word tree](word-tree/README.md) of the expressions with "experience" showed which ones refer to the experience of using a system. The final query (18 June 2024) requires, **in the same paragraph**, one term of each block (case-insensitive substring match):
+  - UX terms: "user experienc", " UX ", "usability", "experience using", "experience of interacting", "experience of using", "experience with the system", "experience with the tool", "interactive experience", "experience working with"
+  - evaluation terms: "likert", "question", "metric", "interview", "eval", "assess", "user study", "usability study", "participant", "expert", "end user", "recruit"
+- **Script.** [`search/search_vis_papers.py`](search/search_vis_papers.py): notebook by Petra Isenberg and Tingying He (2021), edited by Anne-Flore Cabouat (2023) and by Eliane (2024). It was run for each venue, and again with the query "visual analytics"; a paper "mentions VA" when it is found by both searches. The script is kept as a record: re-running it today on the NAS could give different numbers (new extractions, new years), so the result lists of 2024 (the team sheets `*NumPapersUXandVA`) are the reference.
+
+## Screening and extraction (2024–2025)
+
+The papers were screened and their terms extracted following the [extraction procedure](extraction-procedure.md) (exclusion criteria, five or fewer participants, terms, excerpts and themes). The extraction covered all **VAST** papers found by the search (206), and the **BELIV** (29) and **TVCG/VIS journal** (77) papers that mention VA. The InfoVis, SciVis, Vis and EuroVis papers that mention VA were selected but not screened: no term of pool P3 comes from them (all 2,072 P3 terms are traced to VAST, BELIV, journal or meta-papers by `data/prepare_literature.py`).
+
+Calibration: before the extraction, the researchers screened the same sample of papers (sheets "Eliane", "Petra", "Emanuele" of the control sheet). Eliane and Petra both decided 12 papers and agreed on all 12 (`output/calibration-agreement.csv`).
+
+## Data
+
+From [`../data/raw/`](../data/README.md), built by `data/prepare_literature.py` from the team sheets in `restricted-data/team-sheets/` (see its `MANIFEST.csv`): `literature-search-hits.csv` (1,061 papers found by the UX query, with venue, year, title, DOI and whether they mention VA), `literature-screening.csv` (312 papers with decision, exclusion criterion and number of participants), `literature-calibration.csv`, `literature-terms-by-theme.csv`, `literature-p3-term-sources.csv`. Abstracts, excerpts and extracted terms are not copied (copyright).
+
+## Run
+
+From the repository root:
+
+```
+python phase1-item-development/data/prepare_literature.py                   # only if the team sheets change
+python phase1-item-development/01_literature-search/literature_review.py --check
+```
+
+`--check` compares the counts with the values recorded during the review (slide of 14 November 2024; control sheet): 206 VAST, 29 BELIV and 77 journal papers screened; 305 decided; 172 included; 120 excluded; 2,600 term occurrences; 2,072 P3 terms, all traced to a screened source.
+
+## Outputs (`output/`)
+
+| File | Content |
+|---|---|
+| `selection-by-venue.csv`, `table-literature-selection.tex` | Per venue: years, papers found, mentioning VA, screened, included (`tab:literature-selection`) |
+| `screening-summary.csv` | Per source: screened, included, excluded, meta-papers, heuristics, no decision |
+| `exclusion-criteria.csv`, `table-literature-exclusion.tex` | Decisions and reasons for exclusion (`tab:literature-exclusion`) |
+| `calibration-agreement.csv` | Papers decided by two researchers and agreement |
+| `terms-by-theme.csv`, `table-literature-themes.tex` | Term occurrences per theme (13 themes) and source (`tab:literature-themes`) |
+| `p3-terms-by-source.csv` | The 2,072 P3 terms by source |
+| `figure-literature-flow.pdf` / `.png` | Flow of the papers from the search to pool P3 (PRISMA-like) |
+
+## Results
+
+| Venue | Found | Mention VA | Screened | Included |
+|---|---|---|---|---|
+| VAST (2006–2020) | 206 | 185 | 206 | 122 |
+| InfoVis, SciVis, Vis | 429 | 151 | 0 | 0 |
+| TVCG/VIS journal (2020–2023) | 129 | 77 | 77 | 40 |
+| EuroVis and workshops | 229 | 101 | 0 | 0 |
+| BELIV (2006–2020) | 68 | 29 | 29 | 10 |
+| **Total** | **1,061** | **543** | **312** | **172** |
+
+Screening: 312 papers, 172 included, 120 excluded (five or fewer participants 56, no UX or usability evaluation 49, no users 6, other 9), 13 meta-papers or heuristics, 7 journal papers without a decision. Terms: 2,600 occurrences in 13 themes (Understandability 715, Efficiency 352, Satisfaction 297, …); 2,072 terms reclassified into pool P3 (VAST 1,402, journal 385, BELIV 151, meta-papers 134).
+
+**Differences from the 2024 slides.** The slides count 333–355 VisWeek papers mentioning VA (here 336, plus the 21 VAST papers that do not mention VA but were screened because VAST is a VA venue) and 94 EuroVis papers (here 101, counted by file path in the two result lists; the team count may exclude front matter or late duplicates). These counts do not affect the screened papers.
+
+**Open point (to confirm with Emanuele).** Whether EuroVis papers were screened directly in the catalogue tool (`crabvis01.dc.ufc.br/uxinva`) without being exported to the control sheet. Their terms are not in pool P3 in any case.
+
+## Other files
+
+- [`word-tree/`](word-tree/README.md): the word tree of "experience" used to refine the search string (record of May 2024).
+- [`extraction-procedure.md`](extraction-procedure.md): the screening and extraction protocol.
+- `restricted-data/team-sheets/SLR-protocol-PRISMA-P_*.xlsx`: the PRISMA-P protocol of the earlier review from which this protocol was adapted.

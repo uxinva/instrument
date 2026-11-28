@@ -7,7 +7,7 @@ The records from which the anonymised files in [`../data/`](../data/README.md) a
 | Folder | Content | Read by |
 |---|---|---|
 | `limesurvey/` | Exports of the pilot of expert survey 1 (654491), expert survey 1 (654492) and expert survey 2 (718131): responses (`results-survey<ID>.xlsx`, headers "question code. question text", answers as text, all responses) and survey structure (`limesurvey_survey_<ID>.lss`) | `data/prepare_expert_data.py`; `02_expert-survey-1/expert_survey_1.py` (response summary) |
-| `team-sheets/` | The team Google Sheets downloaded as .xlsx on 2026-11-24: "Items Historic", "Task2SuggestedItemsAnalysis250127", "Task 1 - CommentsAnalysis250127" (sources of `data/raw/`), "2nd_survey_results_complete_answers" (`--check` of step 03), and two sheets kept as references of manual checks | `data/prepare_item_sources.py`; `--check` of steps 02 and 03 |
+| `team-sheets/` | The literature-search sheets (`UX_studies_in_VA_papers`, the four `*NumPapersUXandVA` result lists, `PapersFoundEventByYearSummary`; downloaded 2026-11-27/28, read by `data/prepare_literature.py`), the two copies of the protocol of the earlier systematic review (`SLR-protocol-PRISMA-P_*.xlsx`, PRISMA-P checklist; reference only) and the team Google Sheets downloaded as .xlsx on 2026-11-24: "Items Historic", "Task2SuggestedItemsAnalysis250127", "Task 1 - CommentsAnalysis250127" (sources of `data/raw/`), "2nd_survey_results_complete_answers" (`--check` of step 03), and two sheets kept as references of manual checks | `data/prepare_item_sources.py`; `--check` of steps 02 and 03 |
 
 The Google Sheets keep changing (some columns are `IMPORTRANGE` formulas), so the copies here, not the live sheets, are the versions that produced the published results.
 

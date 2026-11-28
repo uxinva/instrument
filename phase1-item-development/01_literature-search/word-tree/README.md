@@ -4,7 +4,7 @@ Exploratory aid used in May 2024 to refine the search string of the literature s
 
 | File | Content |
 |---|---|
-| `experience.gv.png` | The word tree (27 May 2024) |
+| `word_tree_experience.gv.png` | The word tree (27 May 2024) |
 | `experience.gv` | Its Graphviz source |
 | `word_tree.py` | The script that drew it (`wordtree` package + Graphviz) |
 
