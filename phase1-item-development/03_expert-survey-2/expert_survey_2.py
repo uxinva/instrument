@@ -8,6 +8,7 @@ Reads the anonymised data in phase1-item-development/data/ and writes, to output
     agreement-icc.csv              two-way ICC, consistency and absolute agreement, average of k raters
     removed-statements.csv         the statements removed after the survey (mode <= 3)
     table-removed-statements.tex   LaTeX table of the removed statements
+    figure-es2-ratings.pdf / .png  ratings of every statement (diverging stacked bars), kept and removed
 
 Mode rule. The 2025 analysis (Google Sheet "2nd_survey_results_complete_answers", sheet
 "Analysis") computed the mode with MODE.SNGL over the experts in Response ID order. When two
@@ -135,6 +136,72 @@ def latex_removed(removed: pd.DataFrame) -> str:
 KNOWN_DIFFERENCES = {("comments", "P0-25"): (1, 0), ("comments", "P0-26"): (0, 1)}
 
 
+# Diverging palette: red arm (not relevant), neutral gray midpoint, blue arm (relevant).
+LEVEL_COLORS = {1: "#b8312f", 2: "#f0a3a3", 3: "#d4d4d4", 4: "#84b9f3", 5: "#1b64be"}
+X_MODE, X_MEAN = 34.5, 39.5  # x positions (data units) of the mode and mean columns
+
+
+def shorten(text: str, limit: int = 60) -> str:
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "\u2026"
+
+
+def figure_ratings(table: pd.DataFrame, path_stem: Path) -> None:
+    """Diverging stacked bars: experts per relevance level for each statement, centred on level 3."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    plt.rcParams.update({"font.family": "sans-serif", "font.size": 6.5, "pdf.fonttype": 42})
+    kept = table[~table["removed"]].sort_values(["mean", "team_code"], ascending=[True, False])
+    removed = table[table["removed"]].sort_values(["mean", "team_code"], ascending=[True, False])
+    n_experts = int(table["n"].max())
+    fig, axes = plt.subplots(2, 1, figsize=(7.16, 0.118 * (len(table) + 10)), sharex=True,
+                             gridspec_kw={"height_ratios": [len(kept), len(removed)], "hspace": 0.08})
+
+    for ax, part, title in [(axes[0], kept, f"Kept ({len(kept)} statements)"),
+                            (axes[1], removed, f"Removed: mode of 3 or lower ({len(removed)} statements)")]:
+        y = np.arange(len(part))
+        left = -(part["n_1"] + part["n_2"] + part["n_3"] / 2).to_numpy(dtype=float)
+        for level in LEVELS:
+            width = part[f"n_{level}"].to_numpy(dtype=float)
+            ax.barh(y, width, left=left, height=0.78, color=LEVEL_COLORS[level],
+                    edgecolor="white", linewidth=0.4, label=LEVELS[level])
+            left = left + width
+        labels = [f"{shorten(r.text)}  {r.team_code}" for r in part.itertuples()]
+        ax.set_yticks(y, labels)
+        ax.tick_params(axis="y", length=0, pad=3)
+        ax.set_ylim(-0.6, len(part) - 0.4)
+        ax.axvline(0, color="#666666", linewidth=0.5, zorder=0)
+        for yy, r in zip(y, part.itertuples()):
+            mode = f"{r.mode_low}/{r.mode_high}*" if r.mode_tie else f"{r.mode_first}"
+            ax.text(X_MODE, yy, mode, va="center", ha="center", fontsize=6, color="#191919", clip_on=False)
+            ax.text(X_MEAN, yy, f"{r.mean:.2f}", va="center", ha="center", fontsize=6, color="#191919", clip_on=False)
+        ax.set_title(title, loc="left", fontsize=7, fontweight="bold", pad=8)
+        for side in ("top", "right", "left"):
+            ax.spines[side].set_visible(False)
+        ax.spines["bottom"].set_color("#999999")
+        ax.grid(axis="x", color="#e6e6e6", linewidth=0.4)
+        ax.set_axisbelow(True)
+
+    for ax in axes:
+        top = ax.get_ylim()[1]
+        ax.text(X_MODE, top + 0.2, "mode", ha="center", va="bottom", fontsize=6, color="#666666", clip_on=False)
+        ax.text(X_MEAN, top + 0.2, "mean", ha="center", va="bottom", fontsize=6, color="#666666", clip_on=False)
+    ticks = np.arange(-20, 31, 10)
+    axes[1].set_xticks(ticks, [str(abs(t)) for t in ticks])
+    axes[1].set_xlim(-22, 31)
+    axes[1].set_xlabel(f"Number of experts (n = {n_experts}); bars centred on the middle of \"{LEVELS[3]}\"")
+    handles, names = axes[0].get_legend_handles_labels()
+    fig.legend(handles, names, loc="upper left", ncol=5, frameon=False, fontsize=6.5,
+               bbox_to_anchor=(0.0, 1.0), handlelength=1.2, columnspacing=1.2)
+    fig.text(0.99, 0.003, "* tied modes (lower/higher); the analysis used the tied level that appeared first",
+             ha="right", va="bottom", fontsize=5.5, color="#666666")
+    fig.subplots_adjust(left=0.50, right=0.89, top=1 - 0.42 / fig.get_figheight(), bottom=0.45 / fig.get_figheight())
+    fig.savefig(path_stem.with_suffix(".pdf"))
+    fig.savefig(path_stem.with_suffix(".png"), dpi=200)
+    plt.close(fig)
+
+
 def check(table: pd.DataFrame, ratings: pd.DataFrame) -> bool:
     if not OLD_ANALYSIS.exists():
         print(f"--check: {OLD_ANALYSIS} not found; nothing to compare.")
@@ -185,7 +252,17 @@ def main() -> None:
     for col, label in [("expertise_usability_evaluation", "Usability evaluation"),
                        ("expertise_va_system_design", "VA system design")]:
         prof += [(f"{label}: {lvl}", n) for lvl, n in participants[col].value_counts().items()]
-    pd.DataFrame(prof, columns=["measure", "value"]).to_csv(OUT_DIR / "participants-profile.csv", index=False)
+    minutes = pd.to_numeric(participants.get("completion_minutes"), errors="coerce")
+    if minutes is not None and minutes.notna().any():
+        prof += [("Completion time (min): median", round(minutes.median(), 1)),
+                 ("Completion time (min): first quartile", round(minutes.quantile(0.25), 1)),
+                 ("Completion time (min): third quartile", round(minutes.quantile(0.75), 1))]
+    if "general_comment" in participants:
+        prof += [("Experts who wrote a general comment", int(participants["general_comment"].sum()))]
+    responses_file = DATA_DIR / "raw" / "expert-survey-2_responses.csv"
+    if responses_file.exists():
+        prof = [("Responses started", int(pd.read_csv(responses_file)["started"].iloc[0]))] + prof
+    pd.DataFrame(prof, columns=["measure", "value"], dtype=object).to_csv(OUT_DIR / "participants-profile.csv", index=False)
 
     # Rating counts
     all_values = ratings.values.ravel()
@@ -200,6 +277,8 @@ def main() -> None:
              "median", "mean", "n_comments"]].to_csv(OUT_DIR / "removed-statements.csv", index=False,
                                                      float_format="%.6g")
     (OUT_DIR / "table-removed-statements.tex").write_text(latex_removed(removed), encoding="utf-8")
+
+    figure_ratings(table, OUT_DIR / "figure-es2-ratings")
 
     # Agreement
     icc = icc_two_way(ratings.T.values.astype(float))

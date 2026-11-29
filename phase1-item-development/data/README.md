@@ -33,7 +33,8 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 | `raw/expert-survey-1-pilot_ratings.csv` | pilot: `expert` and one column per topic |
 | `codebook/expert-survey-2_statements.csv` | `statement` (LimeSurvey code), `team_code` (e.g. `P0-12-A`), `text`, `display_order` |
 | `raw/expert-survey-2_ratings.csv` | `expert` and one column per statement, 1–5 |
-| `raw/expert-survey-2_participants.csv` | `expert`, `pilot` (1 = pilot reviewer, kept), profile columns as in survey 1 |
+| `raw/expert-survey-2_participants.csv` | `expert`, `pilot` (1 = pilot reviewer, kept), profile columns as in survey 1, `completion_minutes` (LimeSurvey total time), `general_comment` (1 = wrote a general comment; text not included) |
+| `raw/expert-survey-2_responses.csv` | responses `started` and `submitted` |
 | `raw/expert-survey-2_comment-counts.csv` | comments per statement (texts not included) |
 | `raw/item-history.csv` | `item`, `stage_order`, `stage`, `present`, `optional`, `text`, `decision` (team label) |
 | `raw/item-pool.csv` | the 95 items of the merged pool: `item`, `source` (P0–P3), `topic`, `concept`, `optional` |

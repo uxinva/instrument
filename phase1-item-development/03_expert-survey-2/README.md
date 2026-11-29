@@ -7,7 +7,8 @@ The second expert survey (LimeSurvey 718131, "User experience in visual analytic
 Read from [`../data/`](../data/README.md) (built by `data/prepare_expert_data.py` from the LimeSurvey export):
 
 - `raw/expert-survey-2_ratings.csv`: 32 experts × 83 statements, no missing ratings.
-- `raw/expert-survey-2_participants.csv`: gender, years of experience with VA, self-rated expertise.
+- `raw/expert-survey-2_participants.csv`: gender, years of experience with VA, self-rated expertise, completion time, whether a general comment was written.
+- `raw/expert-survey-2_responses.csv`: responses started (60) and submitted (32).
 - `raw/expert-survey-2_comment-counts.csv`: number of comments per statement (112 comments; the texts are not in the repository).
 - `codebook/expert-survey-2_statements.csv`: LimeSurvey code, team code (e.g. `P012A` = `P0-12-A`), statement text, display order.
 
@@ -28,15 +29,17 @@ python phase1-item-development/03_expert-survey-2/expert_survey_2.py --check
 
 | File | Content |
 |---|---|
-| `participants-profile.csv` | Experts, pilot reviewers, gender, years of experience (mean, median, range), expertise in usability evaluation and in VA system design |
+| `participants-profile.csv` | Responses started, experts, pilot reviewers, gender, years of experience (mean, median, range), expertise in usability evaluation and in VA system design, completion time (median, quartiles), experts who wrote a general comment |
 | `rating-counts.csv` | Number of ratings at each level over all statements |
 | `statement-statistics.csv` | Per statement: n, mode (three tie rules), mean, median, variance, SD, counts per level, number of comments, `removed` |
 | `agreement-icc.csv` | Two-way ICC (statements as subjects, experts as raters, average of 32 ratings), consistency and absolute agreement, F test |
 | `removed-statements.csv` | The 18 removed statements |
 | `table-removed-statements.tex` | LaTeX table of the removed statements |
+| `figure-es2-ratings.pdf` / `.png` | Ratings of every statement as diverging stacked bars (number of experts per level, centred on "sometimes relevant"), kept and removed statements in two panels, sorted by mean, with mode and mean (`fig:es2-ratings`, appendix). Replaces the Tableau small-multiples figure of 2025 |
 
 ## Results
 
+- **Responses:** 60 started, 32 submitted. **Completion time:** median 22.2 min (quartiles 13.3–36.4). **General comments:** 13.
 - **Experts:** 32 (2 pilot reviewers); 22 men, 10 women; years of experience with VA: mean 15.6, median 14 (3–35). Usability evaluation: Expert 9, Competent 19, Limited 4. VA system design: Expert 12, Competent 19, Limited 1.
 - **Ratings (2,656):** always 838, frequently 1,037, sometimes 652, not often 120, never 9.
 - **Agreement:** ICC(C,32) = 0.876, ICC(A,32) = 0.851; F(82, 2542) = 8.07, p < .001 (agreement test: F(82, 641)).

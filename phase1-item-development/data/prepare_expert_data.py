@@ -17,7 +17,9 @@ Outputs (committed), in phase1-item-development/data/:
         codebook/expert-survey-1_topics.csv        topic code, name, wording shown to the experts
     Expert survey 2 (718131):
         raw/expert-survey-2_ratings.csv            expert x 83 statements (1-5)
-        raw/expert-survey-2_participants.csv       expert code, pilot flag, gender, years, expertise levels
+        raw/expert-survey-2_participants.csv       expert code, pilot flag, gender, years, expertise levels,
+                                                   completion time (minutes), general comment written (0/1)
+        raw/expert-survey-2_responses.csv          responses started and submitted
         raw/expert-survey-2_comment-counts.csv     number of comments per statement
         codebook/expert-survey-2_statements.csv    statement code, team code, text, display order
 
@@ -238,12 +240,18 @@ def prepare_survey_2() -> None:
     if found != SURVEY_2_PILOT_RESPONSE_IDS:
         sys.exit(f"Pilot Response IDs not found among submitted responses: {SURVEY_2_PILOT_RESPONSE_IDS - found}")
 
+    participants["completion_minutes"] = (pd.to_numeric(df["interviewtime"], errors="coerce") / 60).round(1).values
+    participants["general_comment"] = [int(isinstance(x, str) and len(x.strip()) > 1) for x in df["comments"]]
+    started = len(pd.read_excel(find_input("results-survey718131*.xlsx")))
+    responses = pd.DataFrame([{"started": started, "submitted": len(df)}])
+
     counts = pd.DataFrame({"statement": statements["statement"],
                            "n_comments": [count_text(df[f"comments{s}"]) if f"comments{s}" in df.columns else 0
                                           for s in statements["statement"]]})
 
     write(ratings, "raw/expert-survey-2_ratings.csv")
     write(participants, "raw/expert-survey-2_participants.csv")
+    write(responses, "raw/expert-survey-2_responses.csv")
     write(counts, "raw/expert-survey-2_comment-counts.csv")
     write(statements, "codebook/expert-survey-2_statements.csv")
     print(f"Survey 2 (718131): {len(df)} submitted responses, {len(statements)} statements, "
