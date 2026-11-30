@@ -1,6 +1,6 @@
 # Supplementary note: Section 3.4 (appropriateness of the data, factorability, number of factors)
 
-Script: `phase2-1-scale-development/01_efa/01_efa.Rmd`, unless stated otherwise. Output paths without a folder are relative to `phase2-1-scale-development/01_efa/output/`.
+Script: `phase2-1-scale-development/01_efa/01_efa.Rmd`, unless stated otherwise. Output paths without a folder are relative to `phase2-1-scale-development/01_efa/output/`. The script also computes other criteria for the number of factors (`number-of-factors-criteria-agg.csv`: principal components, polychoric simulated data, MAP, eigenvalues > 1); they are not reported in the paper.
 
 ## 3.4.1.2 Empirical Observations in Survey Data
 
@@ -30,10 +30,9 @@ Script: `phase2-1-scale-development/01_efa/01_efa.Rmd`, unless stated otherwise.
 
 | Data | File |
 |---|---|
-| Scree plots with parallel analysis | `plots/scree-<group>.pdf`; figures for the paper `plots/figure-scree-pooled.pdf` and `plots/figure-scree-by-system.pdf` |
+| Scree plots with parallel analysis (100 simulated data sets, seed 257) | figures for the paper `plots/figure-scree-pooled.pdf` and `plots/figure-scree-by-system.pdf`; one plot per group `plots/scree-<group>.pdf` |
 | Factors suggested by parallel analysis | `sampling-adequacy-summary.csv` |
 | Parallel analysis repeated with 20 seeds | `parallel-analysis-stability.csv` |
-| Other criteria, whole sample (principal components, polychoric simulated data, MAP, eigenvalues > 1) | `number-of-factors-criteria-agg.csv` |
 | Fit indices of the 1–6 factor solutions (RMSEA, TLI, RMSR, BIC) | `fit-indices.csv` |
 | Cross-loadings of the 1–6 factor solutions | Script `phase2-1-scale-development/02_efa-loadings/efa_loadings.py`; files `phase2-1-scale-development/02_efa-loadings/output/agg/agg-loadings-<k>-factors.csv` (whole sample) and `.../output/all-groups-loadings-<k>-factors.csv` (all groups) |
 
