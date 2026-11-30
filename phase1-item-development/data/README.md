@@ -19,11 +19,12 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 | File | Content |
 |---|---|
 | `raw/literature-search-hits.csv` | papers found by the UX search query: `forum`, `venue`, `year`, `title`, `doi`, `mentions_va` |
-| `raw/literature-screening.csv` | screened papers: `source`, `venue`, `year`, `title`, `doi`, `decision`, `exclusion_criterion`, `n_participants` |
+| `raw/literature-screening.csv` | papers of the screening sheets: `source`, `venue`, `year`, `title`, `doi`, `decision` (included, excluded, meta paper, heuristic; seven decisions missing in the sheet are added by `DECISION_CORRECTIONS` in `prepare_literature.py`), `exclusion_criterion`, `n_participants` |
 | `raw/literature-calibration.csv` | calibration sample: `title`, decision of each researcher |
 | `raw/literature-terms-by-theme.csv` | term occurrences per theme and source (team table "TotalTermsByTheme") |
 | `raw/literature-p3-term-sources.csv` | `term_id` of each P3 term and the sheet (source) its excerpt comes from |
 | `codebook/expert-survey-1_topics.csv` | `topic` (S01–S15), LimeSurvey code, `name`, the wording shown to the experts |
+| `codebook/ueqplus-items.csv` | Adjective pairs of the UEQ+ scales rated in survey 1 (English translation): `scale`, `frame`, `negative`, `positive`, `team_positive` (wording of the team sheet when it differs), `source`, `note`. From the UEQ+ Handbook, version 5 (2023), except two Attractiveness items of the original UEQ (unattractive / attractive, unlikable / pleasing) that the team used and showed to the experts in survey 1. The team sheet writes Novelty "cutting edge" where the handbook and survey 1 have "leading edge". Efficiency "cluttered / organized" and Perspicuity "confusing / clear" are printed with the poles reversed in version 5; the German originals confirm the order used here |
 | `raw/expert-survey-1_ratings.csv` | `expert` and one column per topic, 1 = never … 5 = always relevant |
 | `raw/expert-survey-1_participants.csv` | `expert`, `gender`, `years_experience_va`, `expertise_usability_evaluation`, `expertise_va_system_design` |
 | `raw/expert-survey-1_comment-counts.csv` | comments per topic (texts not included) |
@@ -39,7 +40,7 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 | `raw/item-history.csv` | `item`, `stage_order`, `stage`, `present`, `optional`, `text`, `decision` (team label) |
 | `raw/item-pool.csv` | the 95 items of the merged pool: `item`, `source` (P0–P3), `topic`, `concept`, `optional` |
 | `raw/source-p0-suggestions.csv` | P0: `item`, Task 2 answer number, `concept`, `topic`, `status`, `outcome` |
-| `raw/source-p1-ueqplus.csv` | P1: UEQ+ scale, recommendation, new concept, related P0 topic and concept |
+| `raw/source-p1-ueqplus.csv` | P1: UEQ+ scale, `ueqplus_item` (item as in the team sheet: frame + positive adjective), `ueqplus_pair` (negative / positive adjective, English translation), `pair_source`, recommendation, new concept, related P0 topic and concept |
 | `raw/source-p2-scales.csv` | P2: questionnaire, subscale, classification, topic and concept mapping |
 | `raw/source-p3-literature.csv` | P3: term id, term, final topic-concept, AI topic-concept, review status |
 | `raw/concept-occurrences.csv` | occurrences of each topic-concept in P0, P1, P2, P3 |

@@ -12,7 +12,9 @@ Outputs (committed), in phase1-item-development/data/raw/:
     item-pool.csv               the 95 items of the merged pool P0+P1+P2+P3: source, topic, concept
     source-p0-suggestions.csv   expert suggestions (Task 2 of survey 1) coded into topic and concept,
                                 and their outcome (item, optional item, removed); texts not included
-    source-p1-ueqplus.csv       UEQ+ items of the 15 topics compared with P0 (P1<>P0)
+    source-p1-ueqplus.csv       UEQ+ items of the 15 topics compared with P0 (P1<>P0): item as in the team sheet
+                                (frame + positive adjective), adjective pair (negative / positive) from
+                                codebook/ueqplus-items.csv and its source
     source-p2-scales.csv        items of other standardized scales compared with P0+P1 (P2<>P1+P0)
     source-p3-literature.csv    terms extracted from the VA literature and their final topic-concept
     concept-occurrences.csv     number of occurrences of each topic-concept in P0, P1, P2 and P3
@@ -23,7 +25,8 @@ Outputs (committed), in phase1-item-development/data/raw/:
                                 each answer names an item or a topic (coder A, coder B) and the
                                 consolidation status (texts and concept labels not included)
 
-Item texts of the scales (P1, P2), the excerpts of the papers (P3), the expert suggestions and
+The UEQ+ item texts (P1) are copied because the UEQ+ is free to use and its handbook is public.
+Item texts of the other scales (P2), the excerpts of the papers (P3), the expert suggestions and
 the experts' comments are not copied. Item codes follow the team spreadsheets (P0-12-A).
 
 Run from the repository root:
@@ -48,6 +51,9 @@ ITEMS_HISTORIC = OLD_DIR / "Items Historic.xlsx"
 TASK2 = OLD_DIR / "Task2SuggestedItemsAnalysis250127.xlsx"
 TASK1 = OLD_DIR / "Task 1 - CommentsAnalysis250127.xlsx"
 TOPICS = PHASE_DIR / "data" / "codebook" / "expert-survey-1_topics.csv"
+# Adjective pairs of the UEQ+ items (English translation), written by hand from the UEQ+ Handbook
+# (version 5, 2023) and, for three items of an earlier version used by the team, the original UEQ.
+UEQPLUS_PAIRS = PHASE_DIR / "data" / "codebook" / "ueqplus-items.csv"
 
 # Code categories of the open coding of the Task 1 comments (columns G-P of the sheet
 # "Comments & Ratings - Task1 Open"), with the names used in the outputs.
@@ -164,8 +170,19 @@ def p0_suggestions() -> pd.DataFrame:
 
 def p1_ueqplus() -> pd.DataFrame:
     rows = [r for r in sheet(ITEMS_HISTORIC, "P1<>P0")[1:] if r[2]]
-    return pd.DataFrame([{"ueqplus_scale": text(r[0]), "recommendation": text(r[2]),
-                          "new_concept": text(r[3]), "p0_topic": text(r[7]), "p0_concept": text(r[8])} for r in rows])
+    df = pd.DataFrame([{"ueqplus_scale": text(r[0]), "ueqplus_item": text(r[1]), "recommendation": text(r[2]),
+                        "new_concept": text(r[3]), "p0_topic": text(r[7]), "p0_concept": text(r[8])} for r in rows])
+    # The sheet keeps the item as "<frame> <positive adjective>"; add the pair from the codebook.
+    cb = pd.read_csv(UEQPLUS_PAIRS).fillna("")
+    pairs = {(r.scale, f"{r.frame} {r.team_positive or r.positive}"): (f"{r.negative} / {r.positive}", r.source)
+             for r in cb.itertuples()}
+    found = [pairs.get((s, i)) for s, i in zip(df["ueqplus_scale"], df["ueqplus_item"])]
+    missing = [i for i, f in zip(df["ueqplus_item"], found) if f is None]
+    if missing:
+        sys.exit(f"UEQ+ items without an adjective pair in {UEQPLUS_PAIRS.name}: {missing}")
+    df.insert(2, "ueqplus_pair", [f[0] for f in found])
+    df.insert(3, "pair_source", [f[1] for f in found])
+    return df
 
 
 def p2_scales() -> pd.DataFrame:

@@ -1,63 +1,63 @@
-ueqplus_scale,recommendation,new_concept,p0_topic,p0_concept
-Attractiveness,RELATED,,Pleasure,Pleasure-Enjoyment
-Attractiveness,IGNORE,,,
-Attractiveness,RELATED,,Pleasure,Pleasure-Enjoyment
-Attractiveness,RELATED,,Ease of use,Ease of use-_Topic
-Attractiveness,RELATED,,Attractiveness,Attractiveness-_Topic
-Attractiveness,RELATED,,Pleasure,Pleasure-Enjoyment
-Efficiency,RELATED,,Efficiency,Efficiency-Runtime performance
-Efficiency,RELATED,,Efficiency,Efficiency-Number of steps
-Efficiency,RELATED,,Usefulness,Usefulness-Task acomplishment
-Efficiency,RELATED,,Clarity,Clarity-Layout
-Perspicuity,RELATED,,Understandability,Understandability-Simplicity of understanding
-Perspicuity,RELATED,,Ease of learning,Ease of learning-_Topic
-Perspicuity,RELATED,,Ease of use,Ease of use-_Topic
-Perspicuity,RELATED,,Clarity,Clarity-Layout
-Dependability,RELATED,,Dependability,Dependability-Predictability
-Dependability,RELATED,,User assistance,User assistance-Guidance
-Dependability,IGNORE,,,
-Dependability,RELATED,,Dependability,Dependability-Predictability
-Stimulation,IRRELEVANT,,,
-Stimulation,IRRELEVANT,,,
-Stimulation,IRRELEVANT,,,
-Stimulation,IRRELEVANT,,,
-Novelty,IRRELEVANT,,,
-Novelty,IRRELEVANT,,,
-Novelty,IRRELEVANT,,,
-Novelty,IRRELEVANT,,,
-Trust,NEW CONCEPT/TOPIC,Feeling of safety,Trust,Trust-Privacy
-Trust,RELATED,,Trust,Trust-Privacy
-Trust,NEW CONCEPT/TOPIC,Reliability,Trust,Trust-Privacy
-Trust,NEW CONCEPT/TOPIC,Transparency,Trust,Trust-Privacy
-Aesthetics,IRRELEVANT,,,
-Aesthetics,IRRELEVANT,,,
-Aesthetics,IRRELEVANT,,,
-Aesthetics,IRRELEVANT,,,
-Adaptability,IRRELEVANT,,,
-Adaptability,IRRELEVANT,,,
-Adaptability,IRRELEVANT,,,
-Adaptability,IRRELEVANT,,,
-Usefulness,RELATED,,Usefulness,Usefulness-Task acomplishment
-Usefulness,RELATED,,Usefulness,Usefulness-Task acomplishment
-Usefulness,RELATED,,Value,Value-Value added
-Usefulness,RELATED,,Satisfaction,Satisfaction-Rewarding
-Intuitive Use,RELATED,,Ease of use,Ease of use-_Topic
-Intuitive Use,RELATED,,Ease of learning,Ease of learning-Easy / hard to discover feature
-Intuitive Use,IGNORE,,,
-Intuitive Use,IGNORE,,,
-Value,IRRELEVANT,,,
-Value,IRRELEVANT,,,
-Value,IRRELEVANT,,,
-Value,IRRELEVANT,,,
-Trustworthiness of Content,RELATED,,Usefulness,Usefulness-Task acomplishment
-Trustworthiness of Content,IGNORE,,,
-Trustworthiness of Content,NEW CONCEPT/TOPIC,Trustworthiness of content,,
-Trustworthiness of Content,NEW CONCEPT/TOPIC,Trustworthiness of content,,
-Quality of Content,IGNORE,,,
-Quality of Content,IGNORE,,,
-Quality of Content,RELATED,,Visualization task,Visualization task-Visual representation
-Quality of Content,RELATED,,Understandability,Understandability-Simplicity of understanding
-Clarity,IGNORE,,Clarity,
-Clarity,RELATED,,Clarity,Clarity-Layout
-Clarity,RELATED,,Clarity,Clarity-Layout
-Clarity,RELATED,,Clarity,Clarity-Layout
+ueqplus_scale,ueqplus_item,ueqplus_pair,pair_source,recommendation,new_concept,p0_topic,p0_concept
+Attractiveness,"In my opinion, the product is generally enjoyable",annoying / enjoyable,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Pleasure,Pleasure-Enjoyment
+Attractiveness,"In my opinion, the product is generally good",bad / good,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Attractiveness,"In my opinion, the product is generally pleasant",unpleasant / pleasant,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Pleasure,Pleasure-Enjoyment
+Attractiveness,"In my opinion, the product is generally friendly",unfriendly / friendly,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Ease of use,Ease of use-_Topic
+Attractiveness,"In my opinion, the product is generally attractive",unattractive / attractive,"original UEQ (Laugwitz, Held & Schrepp 2008)",RELATED,,Attractiveness,Attractiveness-_Topic
+Attractiveness,"In my opinion, the product is generally pleasing",unlikable / pleasing,"original UEQ (Laugwitz, Held & Schrepp 2008)",RELATED,,Pleasure,Pleasure-Enjoyment
+Efficiency,"To achieve my goals, I consider the product as fast",slow / fast,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Efficiency,Efficiency-Runtime performance
+Efficiency,"To achieve my goals, I consider the product as efficient",inefficient / efficient,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Efficiency,Efficiency-Number of steps
+Efficiency,"To achieve my goals, I consider the product as practical",impractical / practical,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Usefulness,Usefulness-Task acomplishment
+Efficiency,"To achieve my goals, I consider the product as organized",cluttered / organized,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Clarity,Clarity-Layout
+Perspicuity,"In my opinion, handling and using the product are understandable",not understandable / understandable,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Understandability,Understandability-Simplicity of understanding
+Perspicuity,"In my opinion, handling and using the product are easy to learn",difficult to learn / easy to learn,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Ease of learning,Ease of learning-_Topic
+Perspicuity,"In my opinion, handling and using the product are easy",complicated / easy,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Ease of use,Ease of use-_Topic
+Perspicuity,"In my opinion, handling and using the product are clear",confusing / clear,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Clarity,Clarity-Layout
+Dependability,"In my opinion, the reactions of the product to my input and command are predictable",unpredictable / predictable,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Dependability,Dependability-Predictability
+Dependability,"In my opinion, the reactions of the product to my input and command are supportive",obstructive / supportive,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,User assistance,User assistance-Guidance
+Dependability,"In my opinion, the reactions of the product to my input and command are secure",not secure / secure,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Dependability,"In my opinion, the reactions of the product to my input and command are meets expectations",does not meet expectations / meets expectations,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Dependability,Dependability-Predictability
+Stimulation,"In my opinion, handling and working with the product are valuable",inferior / valuable,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Stimulation,"In my opinion, handling and working with the product are exciting",boring / exciting,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Stimulation,"In my opinion, handling and working with the product are interesting",not interesting / interesting,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Stimulation,"In my opinion, handling and working with the product are motivating",demotivating / motivating,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Novelty,"In my opinion, the idea behind the product and its design are creative",dull / creative,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Novelty,"In my opinion, the idea behind the product and its design are inventive",conventional / inventive,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Novelty,"In my opinion, the idea behind the product and its design are cutting edge",usual / leading edge,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Novelty,"In my opinion, the idea behind the product and its design are innovative",conservative / innovative,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Trust,"Regarding the use of my personal information and data, the product is secure",insecure / secure,"UEQ+ Handbook, version 5 (3 May 2023)",NEW CONCEPT/TOPIC,Feeling of safety,Trust,Trust-Privacy
+Trust,"Regarding the use of my personal information and data, the product is trustworthy",untrustworthy / trustworthy,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Trust,Trust-Privacy
+Trust,"Regarding the use of my personal information and data, the product is reliable",unreliable / reliable,"UEQ+ Handbook, version 5 (3 May 2023)",NEW CONCEPT/TOPIC,Reliability,Trust,Trust-Privacy
+Trust,"Regarding the use of my personal information and data, the product is transparent",non-transparent / transparent,"UEQ+ Handbook, version 5 (3 May 2023)",NEW CONCEPT/TOPIC,Transparency,Trust,Trust-Privacy
+Aesthetics,"In my opinion, the visual design of the product is beautiful",ugly / beautiful,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Aesthetics,"In my opinion, the visual design of the product is stylish",lacking style / stylish,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Aesthetics,"In my opinion, the visual design of the product is appealing",unappealing / appealing,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Aesthetics,"In my opinion, the visual design of the product is pleasant",unpleasant / pleasant,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Adaptability,"Regarding my personal requirements and preferences, the product is adjustable",not adjustable / adjustable,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Adaptability,"Regarding my personal requirements and preferences, the product is changeable",not changeable / changeable,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Adaptability,"Regarding my personal requirements and preferences, the product is flexible",inflexible / flexible,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Adaptability,"Regarding my personal requirements and preferences, the product is extendable",not extendable / extendable,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Usefulness,I consider the possibility of using the product as useful,useless / useful,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Usefulness,Usefulness-Task acomplishment
+Usefulness,I consider the possibility of using the product as helpful,not helpful / helpful,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Usefulness,Usefulness-Task acomplishment
+Usefulness,I consider the possibility of using the product as beneficial,not beneficial / beneficial,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Value,Value-Value added
+Usefulness,I consider the possibility of using the product as rewarding,not rewarding / rewarding,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Satisfaction,Satisfaction-Rewarding
+Intuitive Use,"In my opinion, using the product is easy",difficult / easy,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Ease of use,Ease of use-_Topic
+Intuitive Use,"In my opinion, using the product is logical",illogical / logical,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Ease of learning,Ease of learning-Easy / hard to discover feature
+Intuitive Use,"In my opinion, using the product is plausible",not plausible / plausible,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Intuitive Use,"In my opinion, using the product is conclusive",inconclusive / conclusive,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Value,I generally consider the design of the product as valuable,inferior / valuable,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Value,I generally consider the design of the product as presentable,not presentable / presentable,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Value,I generally consider the design of the product as tasteful,tasteless / tasteful,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Value,I generally consider the design of the product as elegant,not elegant / elegant,"UEQ+ Handbook, version 5 (3 May 2023)",IRRELEVANT,,,
+Trustworthiness of Content,"In my opinion, the information and data provided by the product are useful",useless / useful,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Usefulness,Usefulness-Task acomplishment
+Trustworthiness of Content,"In my opinion, the information and data provided by the product are plausible",implausible / plausible,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Trustworthiness of Content,"In my opinion, the information and data provided by the product are trustworthy",untrustworthy / trustworthy,"UEQ+ Handbook, version 5 (3 May 2023)",NEW CONCEPT/TOPIC,Trustworthiness of content,,
+Trustworthiness of Content,"In my opinion, the information and data provided by the product are accurate",inaccurate / accurate,"UEQ+ Handbook, version 5 (3 May 2023)",NEW CONCEPT/TOPIC,Trustworthiness of content,,
+Quality of Content,"In my opinion, the information and data provided by the product are up-to-date",obsolete / up-to-date,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Quality of Content,"In my opinion, the information and data provided by the product are interesting",not interesting / interesting,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,,
+Quality of Content,"In my opinion, the information and data provided by the product are well prepared",poorly prepared / well prepared,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Visualization task,Visualization task-Visual representation
+Quality of Content,"In my opinion, the information and data provided by the product are comprehensible",incomprehensible / comprehensible,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Understandability,Understandability-Simplicity of understanding
+Clarity,In my opinion the user interface of the product looks well grouped,poorly grouped / well grouped,"UEQ+ Handbook, version 5 (3 May 2023)",IGNORE,,Clarity,
+Clarity,In my opinion the user interface of the product looks structured,unstructured / structured,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Clarity,Clarity-Layout
+Clarity,In my opinion the user interface of the product looks ordered,disordered / ordered,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Clarity,Clarity-Layout
+Clarity,In my opinion the user interface of the product looks organized,disorganized / organized,"UEQ+ Handbook, version 5 (3 May 2023)",RELATED,,Clarity,Clarity-Layout

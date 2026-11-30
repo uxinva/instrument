@@ -269,16 +269,16 @@ def latex_merge_pools(pool: pd.DataFrame, hist: pd.DataFrame, p1: pd.DataFrame, 
         rows.append(c)
         prev = c
     df = pd.DataFrame(rows)[["step", "material", "added", "new_concepts", "items", "optional", "concepts",
-                             "topic_level", "topics"]]
+                             "topics"]]
     sign = lambda v: f"+{v}" if v > 0 else (r"$-$" + str(-v) if v < 0 else "0")
     lines = [r"\begin{table*}[tbp]", r"\centering",
-             r"\caption{Combination of the four sources into the item pool and its internal review. Added and New "
-             r"concepts: change with respect to the previous row; Items: cumulative (Optional: items that apply only "
-             r"to some systems or users); Concepts: distinct topic--concepts with an item; Topic-level: items that "
-             r"address a topic as a whole; Topics: topics with at least one item.}",
+             r"\caption{Combination of the four sources into the item pool and its internal review. $\Delta$~Items and "
+             r"$\Delta$~Concepts: items and concepts added (or removed, if negative) with respect to the previous row; Items: cumulative (Optional: items that apply only "
+             r"to some systems or users); Concepts: distinct topic--concepts with an item; Topics: topics with at "
+             r"least one item.}",
              r"\label{tab:merge-pools}", r"\small",
-             r"\resizebox{\textwidth}{!}{%", r"\begin{tabular}{llrrrrrrr}", r"\toprule",
-             r"Step & Material & Added & New concepts & Items & Optional & Concepts & Topic-level & Topics \\",
+             r"\resizebox{\textwidth}{!}{%", r"\begin{tabular}{llrrrrrr}", r"\toprule",
+             r"Step & Material & $\Delta$~Items & $\Delta$~Concepts & Items & Optional & Concepts & Topics \\",
              r"\midrule"]
     for i, r in df.iterrows():
         if i == 4:
@@ -286,7 +286,7 @@ def latex_merge_pools(pool: pd.DataFrame, hist: pd.DataFrame, p1: pd.DataFrame, 
         added = str(r["added"]) if i == 0 else sign(r["added"])
         newc = str(r["new_concepts"]) if i == 0 else sign(r["new_concepts"])
         lines.append(f"{tex(r['step'])} & {tex(r['material'])} & {added} & {newc} & {r['items']} & {r['optional']} & "
-                     f"{r['concepts']} & {r['topic_level']} & {r['topics']} \\\\")
+                     f"{r['concepts']} & {r['topics']} \\\\")
     lines += [r"\bottomrule", r"\end{tabular}}", r"\end{table*}", ""]
     return "\n".join(lines), df
 

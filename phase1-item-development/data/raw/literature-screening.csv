@@ -294,7 +294,7 @@ IEEE VIS journal (TVCG),TVCG,2021,Capturing and Visualizing Provenance From Data
 IEEE VIS journal (TVCG),TVCG,2021,Phoenixmap: An Abstract Approach to Visualize 2D Spatial Distributions,10.1109/tvcg.2019.2945960,included,No assessment/evaluation of UX or usability was conducted.,
 IEEE VIS journal (TVCG),TVCG,2021,ProReveal: Progressive Visual Analytics With Safeguards,10.1109/tvcg.2019.2962404,included,,14
 IEEE VIS journal (TVCG),TVCG,2021,Visualization of Blockchain Data: A Systematic Review,10.1109/tvcg.2019.2963018,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,no decision,,14
+IEEE VIS journal (TVCG),TVCG,2021,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,included,,14
 IEEE VIS journal (TVCG),TVCG,2021,Interweaving Multimodal Interaction With Flexible Unit Visualizations for Data Exploration,10.1109/tvcg.2020.2978050,included,,6
 IEEE VIS journal (TVCG),TVCG,2021,DPVis: Visual Analytics With Hidden Markov Models for Disease Progression Pathways,10.1109/tvcg.2020.2985689,included,,9
 IEEE VIS journal (TVCG),TVCG,2021,t-viSNE: Interactive Assessment and Interpretation of t-SNE Projections,10.1109/tvcg.2020.2986996,included,,28
@@ -305,9 +305,9 @@ IEEE VIS journal (TVCG),TVCG,2021,Impact of Cognitive Biases on Progressive Visu
 IEEE VIS journal (TVCG),TVCG,2021,DimLift: Interactive Hierarchical Data Exploration Through Dimensional Bundling,10.1109/tvcg.2021.3057519,excluded,The study involve the feedback of five or less participants.,2
 IEEE VIS journal (TVCG),TVCG,2021,Visual Analysis of Multi-Parameter Distributions across Ensembles of 3D Fields,10.1109/tvcg.2021.3061925,excluded,The study involve the feedback of five or less participants.,
 IEEE VIS journal (TVCG),TVCG,2021,Interactive Visual Exploration of Longitudinal Historical Career Mobility Data,10.1109/tvcg.2021.3067200,included,,
-IEEE VIS journal (TVCG),TVCG,2021,Visual Cascade Analytics of Large-scale Spatiotemporal Data,10.1109/tvcg.2021.3071387,no decision,,
-IEEE VIS journal (TVCG),TVCG,2021,Inspecting the Running Process of Horizontal Federated Learning via Visual Analytics,10.1109/tvcg.2021.3074010,no decision,,
-IEEE VIS journal (TVCG),TVCG,2021,Nebula: A Coordinating Grammar of Graphics,10.1109/tvcg.2021.3076222,no decision,,
-IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics for RNN-Based Deep Reinforcement Learning,10.1109/tvcg.2021.3076749,no decision,,
-IEEE VIS journal (TVCG),TVCG,2021,Deconstructing Categorization in Visualization Recommendation: A Taxonomy and Comparative Study,10.1109/tvcg.2021.3085751,no decision,,
-IEEE VIS journal (TVCG),TVCG,2021,HisVA: A Visual Analytics System for Studying History,10.1109/tvcg.2021.3086414,no decision,,
+IEEE VIS journal (TVCG),TVCG,2021,Visual Cascade Analytics of Large-scale Spatiotemporal Data,10.1109/tvcg.2021.3071387,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),TVCG,2021,Inspecting the Running Process of Horizontal Federated Learning via Visual Analytics,10.1109/tvcg.2021.3074010,excluded,The study involve the feedback of five or less participants.,5
+IEEE VIS journal (TVCG),TVCG,2021,Nebula: A Coordinating Grammar of Graphics,10.1109/tvcg.2021.3076222,excluded,The study did not involve users.,0
+IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics for RNN-Based Deep Reinforcement Learning,10.1109/tvcg.2021.3076749,excluded,The study involve the feedback of five or less participants.,5
+IEEE VIS journal (TVCG),TVCG,2021,Deconstructing Categorization in Visualization Recommendation: A Taxonomy and Comparative Study,10.1109/tvcg.2021.3085751,included,,24
+IEEE VIS journal (TVCG),TVCG,2021,HisVA: A Visual Analytics System for Studying History,10.1109/tvcg.2021.3086414,included,,23

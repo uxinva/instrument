@@ -16,7 +16,8 @@ listed with their checksums in restricted-data/MANIFEST.csv:
 Outputs (committed), in phase1-item-development/data/raw/:
     literature-search-hits.csv       one row per paper found by the UX search string: forum, venue, year,
                                      title, DOI, mentions_va (also found by the "visual analytics" search)
-    literature-screening.csv         one row per screened paper: source, venue, year, title, DOI, decision,
+    literature-screening.csv         one row per paper of the screening sheets: source, venue, year, title, DOI, decision (included,
+                                     excluded, meta paper, heuristic, not screened),
                                      exclusion criterion, number of participants
     literature-calibration.csv       decisions of the researchers on the calibration sample
     literature-terms-by-theme.csv    term occurrences per theme and source (team table "TotalTermsByTheme")
@@ -63,6 +64,21 @@ SCREENING = {"Vast Papers": "VAST", "BelivUXVA": "BELIV", "Journal Papers": "IEE
 DECISIONS = {"included": "included", "include": "included", "excluded": "excluded", "exclude": "excluded",
              "meta paper": "meta paper", "heuristic": "heuristic", "heuristics": "heuristic"}
 TERM_SHEETS = ["Vast Papers", "BelivUXVA", "Journal Papers", "Meta Papers"]
+# Decisions missing in the copy of the control sheet (sheet "Journal Papers", no. 61 and 72-77, the last
+# papers of the list), screened by Eliane on 2026-11-30 from the full texts. Applied by DOI so that the
+# recorded copy of the sheet stays unchanged. The terms of no. 76 and 77 were not extracted (pool P3 had
+# already been built). Each entry: decision, exclusion criterion (as worded in the sheet), participants.
+FIVE_OR_LESS = "The study involve the feedback of five or less participants."
+DECISION_CORRECTIONS = {
+    "10.1109/tvcg.2020.2977634": ("included", "", 14),            # no. 61, terms extracted, decision missing
+    "10.1109/tvcg.2021.3071387": ("excluded", FIVE_OR_LESS, 4),    # no. 72 VisCas: 4 domain experts
+    "10.1109/tvcg.2021.3074010": ("excluded", FIVE_OR_LESS, 5),    # no. 73 HFLens: experts E.1-E.5
+    "10.1109/tvcg.2021.3076222": ("excluded", "The study did not involve users.", 0),  # no. 74 Nebula
+    "10.1109/tvcg.2021.3076749": ("excluded", FIVE_OR_LESS, 5),    # no. 75 DRLIVE: experts E1-E5
+    "10.1109/tvcg.2021.3085751": ("included", "", 24),            # no. 76 user study, 24 participants
+    "10.1109/tvcg.2021.3086414": ("included", "", 23),            # no. 77 HisVA, studies with 7 + 16
+}
+# Papers of a screening sheet without a decision get "not screened" (none after these corrections).
 
 
 def norm_path(s) -> str:
@@ -121,10 +137,17 @@ def screening() -> tuple[pd.DataFrame, pd.DataFrame]:
                                                                     str(r["conference"]).strip()),
                          "year": year_of(r.get("path"), r.get("year")), "title": str(r["title"]).strip(),
                          "doi": doi_of(r.get("DOI")) or doi_of(r.get("doi link")),
-                         "decision": DECISIONS.get(dec, "no decision" if dec in ("nan", "") else dec),
+                         "decision": DECISIONS.get(dec, "not screened" if dec in ("nan", "") else dec),
                          "exclusion_criterion": "" if pd.isna(r["Exclusion Criteria"]) else str(r["Exclusion Criteria"]).strip(),
                          "n_participants": n})
     scr = pd.DataFrame(rows)
+    for doi, (decision, criterion, n) in DECISION_CORRECTIONS.items():
+        hit = scr["doi"] == doi
+        if hit.sum() != 1:
+            sys.exit(f"DECISION_CORRECTIONS: {doi} not found once in the screening sheets.")
+        if scr.loc[hit, "decision"].iloc[0] not in ("not screened", decision):
+            sys.exit(f"DECISION_CORRECTIONS: {doi} has another decision in the control sheet; check it.")
+        scr.loc[hit, ["decision", "exclusion_criterion", "n_participants"]] = [decision, criterion, n]
     scr["year"] = scr["year"].astype("Int64")
     scr["n_participants"] = scr["n_participants"].astype("Int64")
 
@@ -178,7 +201,7 @@ def main() -> None:
     scr, calib = screening()
     scr.to_csv(RAW_DIR / "literature-screening.csv", index=False)
     calib.to_csv(RAW_DIR / "literature-calibration.csv", index=False)
-    print(f"literature-screening.csv: {len(scr)} screened papers; literature-calibration.csv: {len(calib)} papers")
+    print(f"literature-screening.csv: {len(scr)} papers ({int((scr.decision != 'not screened').sum())} screened); literature-calibration.csv: {len(calib)} papers")
     theme, p3 = terms()
     theme.to_csv(RAW_DIR / "literature-terms-by-theme.csv", index=False)
     p3.to_csv(RAW_DIR / "literature-p3-term-sources.csv", index=False)
