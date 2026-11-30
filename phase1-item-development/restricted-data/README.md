@@ -11,6 +11,21 @@ The records from which the anonymised files in [`../data/`](../data/README.md) a
 
 The Google Sheets keep changing (some columns are `IMPORTRANGE` formulas), so the copies here, not the live sheets, are the versions that produced the published results.
 
+## Personal data kept only in the Drive (not in this folder)
+
+The recruitment records identify the experts (names, e-mail addresses, affiliations). No script needs them, so they are **not copied here**; they stay in the Drive, in a folder with access limited to the team, next to the restricted-data backup (`phase1-item-development/recruitment/`). Only aggregate numbers taken from them are used in the paper.
+
+| Record | Drive ID | Personal data | Used for |
+|---|---|---|---|
+| Google Sheet "Experts List" (list of invited experts, surveys 1 and 2) | `15qfShiGZKFqeFeUJFUV6KSXQcV9nm52Av99qpmcoKWE` | names, e-mails, affiliations | number of experts invited (168, to be confirmed) |
+| Google Sheet "Experts List - First survey" | (folder "Experts Invitation") | names, e-mails | same |
+| Copies of the invitation e-mails of survey 1 (Gmail PDFs and Google Docs, January 2025) | folder "Experts Invitation" `1CDvDcTKTglPKznwAJ8P4WS0-oT4oawbf` | recipient names and e-mails | invitation text and date |
+| Copy of the pilot invitation of survey 2 ("Can you help as an expert in data vis?", 16 July 2025) | `14_7PtcfSp8APGzlASiBtU0H1vi0V7AAS` | names and e-mails of the five pilot invitees | number invited to the pilot (5) |
+
+The invitation **template** ("Survey invitation template - How to Judge the UX of Visual Analytics Systems?", Drive `1pI81JmFj0NfvW_F2OvCakOqGfexWH8PGCvAXIxqxRDE`) has no recipient data and can be published as supplemental material.
+
+These records are kept only as long as the data-protection rules of the project allow (the consent form announces that answers are kept for five years); check with Inria's data protection officer before depositing or deleting them. They are not part of the deposit with restricted access.
+
 ## Rules
 
 - **Never commit these files.** `.gitignore` excludes everything in this folder except this README and `MANIFEST.csv`.

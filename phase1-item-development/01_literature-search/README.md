@@ -33,14 +33,14 @@ python phase1-item-development/data/prepare_literature.py                   # on
 python phase1-item-development/01_literature-search/literature_review.py --check
 ```
 
-`--check` compares the counts with the values recorded during the review (slide of 14 November 2024; control sheet): 206 VAST, 29 BELIV and 77 journal papers screened; 305 decided; 172 included; 120 excluded; 2,600 term occurrences; 2,072 P3 terms, all traced to a screened source.
+`--check` compares the counts with the values recorded during the review (slide of 14 November 2024; control sheet), updated on 30 November 2026 (see below): 206 VAST, 29 BELIV and 77 journal papers screened; 312 decided; 175 included; 124 excluded; 2,600 term occurrences; 2,072 P3 terms, all traced to a screened source.
 
 ## Outputs (`output/`)
 
 | File | Content |
 |---|---|
 | `selection-by-venue.csv`, `table-literature-selection.tex` | Per venue: years, papers found, mentioning VA, screened, included (`tab:literature-selection`) |
-| `screening-summary.csv` | Per source: screened, included, excluded, meta-papers, heuristics, no decision |
+| `screening-summary.csv` | Per source: selected, screened, included, excluded, meta-papers, heuristics, not screened |
 | `exclusion-criteria.csv`, `table-literature-exclusion.tex` | Decisions and reasons for exclusion (`tab:literature-exclusion`) |
 | `calibration-agreement.csv` | Papers decided by two researchers and agreement |
 | `terms-by-theme.csv`, `table-literature-themes.tex` | Term occurrences per theme (13 themes) and source (`tab:literature-themes`) |
@@ -53,12 +53,14 @@ python phase1-item-development/01_literature-search/literature_review.py --check
 |---|---|---|---|---|
 | VAST (2006–2020) | 206 | 185 | 206 | 122 |
 | InfoVis, SciVis, Vis | 429 | 151 | 0 | 0 |
-| TVCG/VIS journal (2020–2023) | 129 | 77 | 77 | 40 |
+| TVCG/VIS journal (2020–2023) | 129 | 77 | 77 | 43 |
 | EuroVis and workshops | 229 | 101 | 0 | 0 |
 | BELIV (2006–2020) | 68 | 29 | 29 | 10 |
-| **Total** | **1,061** | **543** | **312** | **172** |
+| **Total** | **1,061** | **543** | **312** | **175** |
 
-Screening: 312 papers, 172 included, 120 excluded (five or fewer participants 56, no UX or usability evaluation 49, no users 6, other 9), 13 meta-papers or heuristics, 7 journal papers without a decision. Terms: 2,600 occurrences in 13 themes (Understandability 715, Efficiency 352, Satisfaction 297, …); 2,072 terms reclassified into pool P3 (VAST 1,402, journal 385, BELIV 151, meta-papers 134).
+Screening: 312 papers, 175 included, 124 excluded (five or fewer participants 59, no UX or usability evaluation 49, no users 7, other 9), 13 meta-papers or heuristics. Terms: 2,600 occurrences in 13 themes (Understandability 715, Efficiency 352, Satisfaction 297, …); 2,072 terms reclassified into pool P3 (VAST 1,402, journal 385, BELIV 151, meta-papers 134).
+
+**Update of 30 November 2026.** Seven journal papers (no. 61 and 72–77 of the sheet "Journal Papers", the end of the list) had no decision in the control sheet. No. 61 had its terms extracted and was included; Eliane screened no. 72–77 from the full texts: 72, 73 and 75 excluded (five or fewer participants: 4, 5, 5), 74 excluded (no users), 76 and 77 included (24 and 23 participants). The decisions are applied by DOI in `DECISION_CORRECTIONS` (`data/prepare_literature.py`), so the recorded copy of the sheet is unchanged. The terms of no. 76 and 77 were not extracted, because pool P3 had already been built. Counts: 305 decided / 172 included / 120 excluded in the 2024 records → 312 / 175 / 124.
 
 **Differences from the 2024 slides.** The slides count 333–355 VisWeek papers mentioning VA (here 336, plus the 21 VAST papers that do not mention VA but were screened because VAST is a VA venue) and 94 EuroVis papers (here 101, counted by file path in the two result lists; the team count may exclude front matter or late duplicates). These counts do not affect the screened papers.
 

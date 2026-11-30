@@ -3,7 +3,7 @@
 Reads the records written by data/prepare_literature.py (data/raw/literature-*.csv) and writes, in output/:
     selection-by-venue.csv           per venue: years, papers found by the UX search string, papers that also
                                      mention "visual analytics", papers screened, included
-    screening-summary.csv            per source: screened, included, excluded, meta-papers, heuristics, no decision
+    screening-summary.csv            per source: selected, screened, included, excluded, meta-papers, heuristics, not screened
     exclusion-criteria.csv           excluded papers per exclusion criterion
     calibration-agreement.csv        agreement of the researchers on the calibration sample
     terms-by-theme.csv               term occurrences per theme and source (team table)
@@ -51,9 +51,11 @@ SHORT_CRITERIA = {
 }
 TERM_SOURCE = {"Vast Papers": "VAST", "Journal Papers": "IEEE VIS journal (TVCG)", "BelivUXVA": "BELIV",
                "Meta Papers": "Meta-papers"}
-# Values recorded during the review (slides of 14 Nov 2024, p. 927; control spreadsheet)
+# Values recorded during the review (slides of 14 Nov 2024, p. 927; control spreadsheet), updated on
+# 2026-11-30 when the last seven journal papers were screened (no. 61 included, no. 72-77: 4 excluded,
+# 2 included): 305 -> 312 decided, 172 -> 175 included, 120 -> 124 excluded.
 EXPECTED = {"screened VAST": 206, "screened BELIV": 29, "screened IEEE VIS journal (TVCG)": 77,
-            "decided": 305, "included": 172, "excluded": 120, "P3 terms": 2072, "theme occurrences": 2600,
+            "decided": 312, "included": 175, "excluded": 124, "P3 terms": 2072, "theme occurrences": 2600,
             "BELIV mentioning VA": 29, "journal mentioning VA": 77}
 
 
@@ -75,7 +77,7 @@ def selection(hits: pd.DataFrame, scr: pd.DataFrame) -> pd.DataFrame:
                               mentions_va=("mentions_va", "sum"))
     scr = scr.assign(v=scr.apply(lambda r: r["venue"] if r["source"] != "IEEE VIS journal (TVCG)"
                                  else ("TVCG" if r["venue"] == "TVCG" else "Vis (journal)"), axis=1))
-    g["screened"] = scr.groupby("v").size()
+    g["screened"] = scr[scr["decision"] != "not screened"].groupby("v").size()
     g["included"] = scr[scr["decision"] == "included"].groupby("v").size()
     g = g.reindex([v for v in VENUE_ORDER if v in g.index]).fillna(0)
     for c in ("found", "mentions_va", "screened", "included"):
@@ -112,7 +114,6 @@ def latex_exclusion(exc: pd.DataFrame, summ: pd.DataFrame) -> str:
              f"Screened & {t['screened']} \\\\",
              f"\\quad Included & {t['included']} \\\\",
              f"\\quad Meta-papers and heuristics & {t['meta paper'] + t['heuristic']} \\\\",
-             f"\\quad No decision recorded & {t['no decision']} \\\\",
              f"\\quad Excluded & {t['excluded']} \\\\"]
     for _, r in exc.iterrows():
         lines.append(f"\\qquad {r['criterion']} & {r['papers']} \\\\")
@@ -141,9 +142,11 @@ def flow_figure(sel: pd.DataFrame, summ: pd.DataFrame, p3: pd.DataFrame, themes:
     screened = int(summ["screened"].sum())
     not_screened = s[s["screened"] == 0]
     ns_txt = "\n".join(f"{v}: {int(r['mentions_va'])}" for v, r in not_screened.iterrows())
+    if int(summ["not screened"].sum()):
+        ns_txt += f"\nTVCG, end of the list: {int(summ['not screened'].sum())}"
     inc, exc = int(summ["included"].sum()), int(summ["excluded"].sum())
     meta = int(summ["meta paper"].sum() + summ["heuristic"].sum())
-    nodec = int(summ["no decision"].sum())
+    nodec = int(summ["not screened"].sum())
     boxes = [
         ("Full texts of IEEE VIS (incl. TVCG papers presented at VIS),\nEuroVis and BELIV papers (GROBID extraction)", None),
         (f"Found by the UX search string\n{found} papers",
@@ -151,7 +154,7 @@ def flow_figure(sel: pd.DataFrame, summ: pd.DataFrame, p3: pd.DataFrame, themes:
         (f"Also mention “visual analytics”\n{va} papers",
          f"Mention VA, not screened\n{ns_txt}"),
         (f"Screened (VAST: all papers; BELIV and\nTVCG/VIS journal: papers mentioning VA)\n{screened} papers",
-         f"Excluded {exc}\nMeta-papers / heuristics {meta}\nNo decision {nodec}"),
+         f"Excluded {exc}\nMeta-papers / heuristics {meta}"),
         (f"Included: terms and excerpts extracted\n{inc} papers", None),
         (f"Terms coded in {len(themes)} themes: {int(themes['total'].sum()):,} occurrences\n"
          f"{len(p3):,} terms reclassified with an LLM (pool P3)", None),
@@ -196,11 +199,12 @@ def main() -> None:
 
     summ = (scr.pivot_table(index="source", columns="decision", values="title", aggfunc="size", fill_value=0)
             .reindex(SOURCE_ORDER))
-    for c in ("included", "excluded", "meta paper", "heuristic", "no decision"):
+    for c in ("included", "excluded", "meta paper", "heuristic", "not screened"):
         if c not in summ:
             summ[c] = 0
-    summ["screened"] = summ[["included", "excluded", "meta paper", "heuristic", "no decision"]].sum(axis=1)
-    summ = summ[["screened", "included", "excluded", "meta paper", "heuristic", "no decision"]].reset_index()
+    summ["screened"] = summ[["included", "excluded", "meta paper", "heuristic"]].sum(axis=1)
+    summ["selected"] = summ["screened"] + summ["not screened"]
+    summ = summ[["selected", "screened", "included", "excluded", "meta paper", "heuristic", "not screened"]].reset_index()
     summ.to_csv(OUT / "screening-summary.csv", index=False)
 
     exc = (scr[scr["decision"] == "excluded"]["exclusion_criterion"].map(lambda c: SHORT_CRITERIA.get(c, c))
