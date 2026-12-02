@@ -31,21 +31,44 @@ STAGE_LABELS = {
     1: "Merged pool P0+P1+P2+P3",
     2: "After internal review (pilot)",
     3: "After pilot (expert survey 2)",
-    4: "After expert survey 2 (interview round 1)",
-    5: "After interview round 1 (round 2)",
-    6: "After interview round 2",
-    7: "After round 3 (final revision)",
+    4: "After expert survey 2",
+    5: "After cognitive interview round 1",
+    6: "After cognitive interview round 2",
+    7: "After the final team revision",
     8: "Exploratory survey (Prolific, EFA)",
     9: "After EFA screening (item reduction)",
     10: "Selected scale (validation)",
 }
+# In "Items Historic" the columns "Results Round 1 -> Round 2", "Round 2 -> Round 3" and
+# "Round 3 -> Round 4" are versions of the questionnaire: changes after interview round 1, after interview
+# round 2, and the final team revision (typos, reversed-item tags, P0-31 and P2-08 restored, attention checks).
 PHASE_OF_STAGE = {**{k: "1 Item development" for k in range(1, 8)}, 8: "2.1 Scale development",
                   9: "2.2 Item reduction", 10: "3 Validation"}
+# Stages reported in the paper (Table tab:item-flow) and in item-history.html. The other stages of
+# STAGE_LABELS (2 internal review, 5-7 cognitive interviews) are kept in the data and in item_lookup.py;
+# their decisions are shown within the reported stage that follows them.
+PAPER_STAGES = [1, 3, 4, 7, 9, 10]
+PAPER_STAGE_LABELS = {
+    1: "Merged pool P0+P1+P2+P3",
+    3: "Rated in expert survey 2 (after the internal review and the pilot)",
+    4: "After expert survey 2",
+    7: "After the cognitive interviews and the final team revision",
+    9: "After EFA screening (item reduction)",
+    10: "Selected scale (validation)",
+}
+
+
 SOURCE_NAMES = {"P0": "experts' suggestions (expert survey 1, Task 2)", "P1": "UEQ+ scales",
                 "P2": "other standardized questionnaires", "P3": "VA literature",
                 "P4": "added in the cognitive interviews", "P9": "attention check"}
 FACTOR_NAMES = {"task_cognition": "Task cognition (validation: Cognitive value)",
                 "system": "System (validation: Intuitiveness)", "visualization": "Visualization"}
+
+
+
+def paper_stages() -> list[int]:
+    """The reported stages for which data are available."""
+    return [s for s in PAPER_STAGES if s in available_stages()]
 
 
 def key(code) -> str:

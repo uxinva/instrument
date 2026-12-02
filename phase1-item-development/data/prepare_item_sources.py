@@ -76,10 +76,12 @@ STAGES = [
     (1, "pool", "Merged pool P0+P1+P2+P3", 60, 61, None),
     (2, "internal-review", "After internal review (pilot version)", 56, 57, 58),
     (3, "pilot", "After pilot (expert survey 2 version)", 52, 53, 54),
-    (4, "expert-survey-2", "After expert survey 2 (cognitive interview round 1)", 46, 47, None),
+    (4, "expert-survey-2", "After expert survey 2 (version of cognitive interview round 1)", 46, 47, None),
+    # The sheet calls the next three columns "Round 1 -> Round 2", "Round 2 -> Round 3" and "Round 3 -> Round 4":
+    # versions of the questionnaire, not interview rounds (there were two rounds of interviews).
     (5, "interview-round-1", "After cognitive interview round 1", 40, 41, 42),
     (6, "interview-round-2", "After cognitive interview round 2", 34, 35, 36),
-    (7, "round-3", "After round 3 (final team revision)", 29, 30, 31),
+    (7, "final-revision", "After the final team revision (before the exploratory survey)", 29, 30, 31),
     (8, "prolific", "Exploratory survey (Prolific)", 24, 25, 26),
 ]
 COL_ID, COL_TOPIC, COL_CONCEPT = 1, 2, 3

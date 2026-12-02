@@ -3,8 +3,9 @@
 Writes output/item-history.html: one page, no external files or libraries, that can be opened
 in any browser or published on the repository site (GitHub Pages). It shows the 99 candidate
 items (95 of the merged pool, 2 added in the cognitive interviews, 2 attention checks) with
-their presence at the 10 stages, and, for each item, its wording at each stage, the team's
-decisions, the expert survey 2 ratings, the EFA loading, the screening decision and whether it
+their presence at the 6 stages reported in the paper (Table tab:item-flow), and, for each item, its
+wording at each stage, the team's decisions (labelled with the detailed step where they were taken:
+internal review, pilot, interview rounds 1 and 2, final team revision), the expert survey 2 ratings, the EFA loading, the screening decision and whether it
 is in the validated scale. Items can be searched by code or words and filtered.
 
 Reads the same files as item_flow.py and item_lookup.py (see item_tracking.py).
@@ -24,11 +25,16 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from item_tracking import (FACTOR_NAMES, PHASE_OF_STAGE, RAW, SOURCE_NAMES, STAGE_LABELS,  # noqa: E402
-                           available_stages, trajectory)
+from item_tracking import (FACTOR_NAMES, PAPER_STAGE_LABELS, RAW, SOURCE_NAMES,  # noqa: E402
+                           available_stages, paper_stages, trajectory)
 
 OUT = Path(__file__).resolve().parent / "output" / "item-history.html"
 DERIVED_FROM = {"P40-26-A": "P0-26", "P40-26-B": "P0-26"}
+# Short names of the detailed steps (item_tracking.STAGE_LABELS), used to label the decisions grouped
+# under a reported stage.
+STEP_NAMES = {1: "Merged pool", 2: "Internal review", 3: "Pilot", 4: "Expert survey 2", 5: "Interview round 1",
+              6: "Interview round 2", 7: "Final team revision", 8: "Exploratory survey", 9: "EFA screening",
+              10: "Item reduction"}
 
 
 def clean(v):
@@ -39,43 +45,70 @@ def clean(v):
     return v
 
 
+def detailed_steps(r: pd.Series, h: pd.DataFrame, stages: list[int]) -> dict[int, dict]:
+    """Presence, wording and decision of one item at each detailed stage."""
+    out = {}
+    for s in stages:
+        present = bool(r.get(f"stage_{s}", False))
+        text, decision = "", ""
+        if s <= 8 and s in h.index:
+            text = "" if pd.isna(h.at[s, "text"]) else str(h.at[s, "text"])
+            decision = "" if pd.isna(h.at[s, "decision"]) else str(h.at[s, "decision"])
+        was_in = bool(r.get(f"stage_{s - 1}", False)) if s > 1 else present
+        if s <= 8 and not decision and present != was_in:
+            if not present:
+                decision = "removed (mode ≤ 3 in expert survey 2)" if s == 4 else "removed"
+            else:
+                earlier = any(r.get(f"stage_{k}", False) for k in range(1, s - 1))
+                decision = "brought back" if earlier else "added"
+        if r["source"] == "P9" and s >= 8:
+            decision = "attention check, not analysed" if s == 9 else ""
+        elif s == 8 and r.get("stage_7") and not present:
+            decision = "not shown to the participants by an error in the survey"
+        elif s == 9:
+            if r.get("stage_8") and not present:
+                decision = f"excluded: {clean(r.get('screening_reason')) or ''}"
+            elif present:
+                decision = "retained in the screening"
+        elif s == 10:
+            if present:
+                text = str(r["validation_wording"])
+            elif r.get("stage_9"):
+                decision = "not selected in the item reduction"
+        out[s] = {"in": present, "text": text if present else "", "dec": decision}
+    return out
+
+
 def build_records() -> tuple[list[dict], list[int]]:
     traj = trajectory()
     hist = pd.read_csv(RAW / "item-history.csv")
-    stages = available_stages()
+    stages, shown = available_stages(), paper_stages()
     records = []
     for _, r in traj.iterrows():
         item = r["item"]
-        h = hist[hist["item"] == item].set_index("stage_order")
-        steps, prev = [], None
-        for s in stages:
-            present = bool(r.get(f"stage_{s}", False))
-            text, decision = "", ""
-            if s <= 8 and s in h.index:
-                text = "" if pd.isna(h.at[s, "text"]) else str(h.at[s, "text"])
-                decision = "" if pd.isna(h.at[s, "decision"]) else str(h.at[s, "decision"])
-            elif s == 9:
-                if r.get("stage_8") and not present:
-                    decision = f"excluded: {clean(r.get('screening_reason')) or ''}"
-                elif present:
-                    decision = "retained in the screening"
-            elif s == 10:
-                if present:
-                    text = str(r["validation_wording"])
-                elif r.get("stage_9"):
-                    decision = "not selected in the item reduction"
+        det = detailed_steps(r, hist[hist["item"] == item].set_index("stage_order"), stages)
+        steps, prev, before = [], None, 0
+        for n, p in enumerate(shown, start=1):
+            group = [d for d in stages if before < d <= p]
+            before = p
+            present = det[p]["in"]
+            text = next((det[d]["text"] for d in reversed(group) if det[d]["text"]), "") if present else ""
+            decs = [(d, det[d]["dec"]) for d in group if det[d]["dec"]]
+            decision = "; ".join(f"{STEP_NAMES[d]}: {x}" if len(group) > 1 else x for d, x in decs)
             changed = bool(present and text and (prev is None or text.strip(" .").lower() != prev.strip(" .").lower()))
             if present and text:
                 prev = text
-            steps.append({"s": s, "in": present, "text": text if changed else "", "same": present and not changed,
+            steps.append({"s": n, "in": present, "text": text if changed else "", "same": present and not changed,
                           "dec": decision})
+        present_at = [st["s"] for st in steps if st["in"]]
         records.append({
             "item": item, "key": r["key"], "src": r["source"],
             "srcName": SOURCE_NAMES.get(r["source"], r["source"]),
             "derived": DERIVED_FROM.get(item),
             "topic": clean(r["topic"]) or "", "concept": "" if clean(r["concept"]) in (None, "__") else r["concept"],
             "optional": bool(r["optional_in_pool"]),
-            "first": clean(r["first_stage"]), "last": clean(r["last_stage"]), "final": bool(r["in_final_scale"]),
+            "first": min(present_at) if present_at else None, "last": max(present_at) if present_at else None,
+            "final": bool(r["in_final_scale"]),
             "wording": prev or "",
             "steps": steps,
             "es2": None if pd.isna(r.get("es2_mode")) else {
@@ -89,7 +122,7 @@ def build_records() -> tuple[list[dict], list[int]]:
             "val": None if not r["in_final_scale"] else {
                 "factor": r["validation_factor"], "short": r["validation_short_name"]},
         })
-    return records, stages
+    return records, list(range(1, len(shown) + 1))
 
 
 PAGE = """<!DOCTYPE html>
@@ -139,7 +172,7 @@ tr.row:focus{outline:2px solid var(--accent);outline-offset:-2px}
 tr.detail td{background:var(--card);padding:14px 16px 18px}
 .steps{width:100%;border-collapse:collapse;margin:4px 0 12px}
 .steps td{border:none;border-top:1px solid var(--line);padding:6px 8px;font-size:13.5px}
-.steps td.st{white-space:nowrap;color:var(--muted);width:330px}
+.steps td.st{color:var(--muted);width:330px}
 .steps td.pr{width:56px;font-weight:600}
 .steps tr.no td{color:var(--muted)}
 .dec{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-left:6px}
@@ -179,7 +212,9 @@ __RES_OPTIONS__</select>
 <footer>Generated on __DATE__ by <span class="code">phase1-item-development/04_item-flow/item_history_page.py</span>
 from the files of the repository. Sources: P0 experts' suggestions (expert survey 1), P1 UEQ+ scales, P2 other
 standardized questionnaires, P3 VA literature, P4 added in the cognitive interviews, P9 attention checks.
-Expert survey 2: relevance from 1 = never to 5 = always relevant (32 experts); statements with mode ≤ 3 were removed.</footer>
+Expert survey 2: relevance from 1 = never to 5 = always relevant (32 experts); statements with mode ≤ 3 were removed.
+The 6 stages are those of the paper; decisions taken in between (internal review, pilot, the two rounds of
+cognitive interviews, the final team revision) are shown under the stage that follows them.</footer>
 <script>
 const DATA = __DATA__;
 const STAGES = __STAGES__;
@@ -261,12 +296,13 @@ def main() -> None:
     records, stages = build_records()
     sources = sorted({r["src"] for r in records})
     src_options = "".join(f'<option value="{s}">{s} – {html.escape(SOURCE_NAMES.get(s, s))}</option>' for s in sources)
-    res_options = "".join(f'<option value="{s + 1}">Removed at stage {s + 1}: {html.escape(STAGE_LABELS[s + 1])}</option>'
+    labels = {n: PAPER_STAGE_LABELS[p] for n, p in enumerate(paper_stages(), start=1)}
+    res_options = "".join(f'<option value="{s + 1}">Removed at stage {s + 1}: {html.escape(labels[s + 1])}</option>'
                           for s in stages[:-1]
                           if any((not r["final"]) and r["src"] != "P9" and r["last"] == s for r in records))
-    legend = " ".join(f"<span><b>{s}</b> {html.escape(STAGE_LABELS[s])}</span>" for s in stages)
+    legend = " ".join(f"<span><b>{s}</b> {html.escape(labels[s])}</span>" for s in stages)
     page = (PAGE.replace("__DATA__", json.dumps(records, ensure_ascii=False))
-                .replace("__STAGES__", json.dumps({s: STAGE_LABELS[s] for s in stages}))
+                .replace("__STAGES__", json.dumps(labels))
                 .replace("__SRC_OPTIONS__", src_options).replace("__RES_OPTIONS__", res_options)
                 .replace("__LEGEND__", legend).replace("__S__", str(stages[-1]))
                 .replace("__N__", str(len(records))).replace("__DATE__", date.today().isoformat()))

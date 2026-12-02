@@ -43,13 +43,13 @@ python phase1-item-development/04_item-flow/item_history_page.py   # the HTML pa
 | `items-by-topic.csv` | Items per topic in the pool, after expert survey 2, in the exploratory survey, after the screening and in the validated scale |
 | `item-trajectory.csv` | One row per item: source, topic, concept, presence at each of the 10 stages, first and last stage, expert survey 2 statistics, EFA loading, screening decision, validation factor |
 | `final-items.csv` | The 13 items of the validated scale: team code, source, topic, concept, EFA factor and loading, expert survey 2 mode and mean, validation factor, short name, wording |
-| `item-history.html` | Interactive page with the history of the 99 candidate items (search by code or words, filters by source and result, details per stage); written by `item_history_page.py`, self-contained, published on the repository site |
-| `table-item-flow-changes.tex` | LaTeX table for the appendix (`tab:item-flow-changes`): for each stage, the items removed and added, the number reworded, and the reason (short reasons in `TRANSITION_REASONS` in `item_flow.py`) |
+| `item-history.html` | Interactive page with the history of the 99 candidate items over the 6 reported stages (search by code or words, filters by source and result, details per stage); written by `item_history_page.py`, self-contained, published on the repository site |
+| `table-item-flow-changes.tex` | LaTeX table for the appendix (`tab:item-flow-changes`): for each reported stage, the items removed and added, the number reworded, and the reason (short reasons in `TRANSITION_REASONS` in `item_flow.py`) |
 | `table-final-items-history.tex` | LaTeX table for the appendix (`tab:final-items-history`): the 13 items of the validated scale by factor, with source, topic and concept, first and final wording, expert survey 2 mean and EFA loading |
 | `merge-pools.csv`, `table-merge-pools.tex` | Combination of the sources (`tab:merge-pools`, `table*`): per step (P0, +P1, +P2, +P3, internal review, final review of the pilot) the items and new concepts added, cumulative items, optional items, named topic-concepts and topics. 68/46/23 → 74/51 → 90/64 → 95/67/23 → 84/61/21 → 83/61/21 |
 | `source-p2-by-questionnaire.csv`, `table-p2-questionnaires.tex` | P2 per questionnaire (`tab:p2-questionnaires`): items and the include / maybe / exclude classification. The row whose "scale" is the leaked UEQ instruction text is counted as UEQ, so there are 22 questionnaires; display names in `P2_LABELS` |
 | `table-p0-by-topic.tex` | LaTeX table `tab:p0-by-topic`: P0 per topic (assignments, concepts, items, optional; not used split into repeated (concept already had an item) and other; † = topic not among the 15 UEQ+ topics; invalid answers excluded) |
-| `table-item-flow.tex` | LaTeX table of the item flow, with a column "Section" (`\ref` to the section of the paper that describes each stage; the labels are set in `STAGE_SECTIONS` at the top of `item_flow.py`, and the script prints the labels the paper must define) |
+| `table-item-flow.tex` | LaTeX table of the item flow at the 6 reported stages, with a column "Section" (`\ref` to the section of the paper that describes each stage; the labels are set in `STAGE_SECTIONS` at the top of `item_flow.py`, and the script prints the labels the paper must define) |
 
 ## Results
 
@@ -67,13 +67,17 @@ python phase1-item-development/04_item-flow/item_history_page.py   # the HTML pa
 | Merged pool P0+P1+P2+P3 | 68 | 6 | 16 | 5 | – | 95 | |
 | After internal review (pilot) | 58 | 6 | 16 | 4 | – | 84 | 11 removed (incl. 5 optional) |
 | After pilot (expert survey 2) | 58 | 6 | 15 | 4 | – | 83 | P2-10 removed |
-| After expert survey 2 (interview round 1) | 46 | 5 | 11 | 3 | – | 65 | 18 removed (mode ≤ 3, step 03) |
-| After interview round 1 | 45 | 5 | 12 | 3 | 2 | 67 | P0-87 removed; P2-09 back; P40-26-A, P40-26-B added |
-| After interview round 2 | 43 | 5 | 11 | 3 | 2 | 64 | P0-31, P0-42, P2-08 removed |
-| After round 3 (final revision) | 44 | 5 | 12 | 3 | 2 | 66 | P0-31, P2-08 back |
+| After expert survey 2 | 46 | 5 | 11 | 3 | – | 65 | 18 removed (mode ≤ 3, step 03) |
+| After cognitive interview round 1 | 45 | 5 | 12 | 3 | 2 | 67 | P0-87 removed; P2-09 back; P40-26-A, P40-26-B added |
+| After cognitive interview round 2 | 43 | 5 | 11 | 3 | 2 | 64 | P0-31, P0-42, P2-08 removed |
+| After the final team revision | 44 | 5 | 12 | 3 | 2 | 66 | P0-31, P2-08 back |
 | Exploratory survey (Prolific, EFA) | 43 | 5 | 12 | 3 | 2 | 65 | P0-15 not shown (error) |
 | After EFA screening (item reduction) | 37 | 1 | 7 | 2 | 2 | 49 | 11 cross-loadings > .32, 5 missing data |
 | Selected scale (validation) | 10 | 1 | 0 | 1 | 1 | 13 | combinatorial search (phase 2.2) |
+
+The paper (`tab:item-flow`, `tab:item-flow-changes`) and `item-history.html` report 6 of these stages (`PAPER_STAGES` in `item_tracking.py`): the merged pool (95), rated in expert survey 2 (83), after expert survey 2 (65), after the cognitive interviews and the final team revision (66), after the EFA screening (49) and the selected scale (13). The other stages are kept in `item-flow.csv`, in the `--check` and in `item_lookup.py`; on the page, their decisions appear under the reported stage that follows them, labelled with the detailed step (e.g. "Interview round 2: Remove; Final team revision: bring back"). P0-15, not shown in the exploratory survey by an error, is listed with the items removed at the EFA screening.
+
+In "Items Historic", the columns "Results Round 1 -> Round 2", "Round 2 -> Round 3" and "Round 3 -> Round 4" are versions of the questionnaire, not interview rounds: the changes after cognitive interview round 1, after round 2, and the final team revision before the exploratory survey (typos, reversed-item tags removed, P0-31 and P2-08 restored, attention checks). There were two rounds of interviews.
 
 In the sheet "Items Historic", the stage columns of the interview rounds have their own item-code column; the script uses it, because in those columns the text of P3-05 is on the row of P3-03.
 

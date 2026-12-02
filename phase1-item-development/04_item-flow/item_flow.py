@@ -46,7 +46,8 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from item_tracking import STAGE_LABELS, available_stages, presence, trajectory  # noqa: E402
+from item_tracking import (PAPER_STAGE_LABELS, STAGE_LABELS, available_stages, paper_stages, presence,  # noqa: E402
+                           trajectory)
 
 STEP_DIR = Path(__file__).resolve().parent
 PHASE_DIR = STEP_DIR.parent
@@ -56,19 +57,15 @@ STEP03_REMOVED = PHASE_DIR / "03_expert-survey-2" / "output" / "removed-statemen
 
 SOURCES = ["P0", "P1", "P2", "P3", "P4", "P9"]
 
-# Section of the paper that describes each stage (last column of table-item-flow.tex). Labels
-# marked "assumed" are not yet in the draft of 2026-11-24: create them in the paper or change them here.
+# Section of the paper that describes each reported stage (last column of table-item-flow.tex).
+# Change the labels here if the paper uses others.
 STAGE_SECTIONS = {
     1: "sec:comb_fontes",          # Sources combination for item generation (P0+P1+P2+P3)
-    2: "sec:comb_fontes",          # internal review: "Reducing the number of items and standardizing the format"
-    3: "sec:content_validity",     # pilot of the second expert survey (label referenced in the draft)
-    4: "sec:content_validity",     # second expert survey, relevance analysis
-    5: "sec:cognitive_interviews",  # assumed
-    6: "sec:cognitive_interviews",  # assumed
-    7: "sec:cognitive_interviews",  # assumed (final team revision before the survey)
-    8: "sec:scale_development",    # assumed: exploratory survey and EFA (phase 2.1)
-    9: "sec:item_reduction",       # assumed: EFA screening (phase 2.2)
-    10: "sec:scale_validation",    # validated 13-item scale (phase 3), label in the paper
+    3: "sec:comb_fontes",          # internal review and final review during the pilot of expert survey 2
+    4: "sec:2nd_expert_survey",    # second expert survey (content validity)
+    7: "sec:cognitive_interviews", # cognitive interviews (2 rounds) and final team revision
+    9: "sec:item_reduction",       # EFA screening (phase 2.2)
+    10: "sec:validation",          # selected 13-item scale (phase 3)
 }
 
 # Counts of scale items (attention checks excluded) recorded on 2026-11-17 from the sheet
@@ -78,18 +75,18 @@ EXPECTED_SCALE_ITEMS = {1: 95, 2: 84, 3: 83, 4: 65, 5: 67, 6: 64, 7: 66, 8: 65, 
 
 # --- appendix tables -----------------------------------------------------------------
 
-# Short reason for each transition (summary of the team's decision labels in "Items Historic",
-# of step 03 and of the phase 2.2 screening). Key: stage reached.
+# Short reason for each transition between reported stages (summary of the team's decision labels in
+# "Items Historic", of step 03 and of the phase 2.2 screening). Key: stage reached.
 TRANSITION_REASONS = {
-    2: "Internal review: near-identical items, optional items (not applicable to all users) and items "
-       "with an unclear meaning removed; wording changed to the past tense",
-    3: "P2-10 removed after the pilot: it requires the participant to have seen error messages",
-    4: "Mode of the relevance ratings $\\leq$ 3 in the second expert survey (Section~\\ref{sec:content_validity})",
-    5: "P0-87 redundant with P0-26; P2-09 restored with a new wording; P40-26-A and P40-26-B derived from P0-26",
-    6: "Items that remained problematic in the interviews",
-    7: "P0-31 and P2-08 restored (items are removed only if rewording was tried and they stayed problematic)",
-    8: "P0-15 was not shown to the participants by an error in the survey",
-    9: "Cross-loading $>$ .32 or more than 3\\% missing answers in a system (item reduction)",
+    3: "Internal review: near-identical items, optional items that not all users can answer and items with an "
+       "unclear meaning removed, wording changed to the past tense; after the pilot, P2-10 removed (it requires "
+       "the participant to have seen error messages)",
+    4: "Mode of the relevance ratings $\\leq$ 3 in the second expert survey (Section~\\ref{sec:2nd_expert_survey})",
+    7: "Two rounds of cognitive interviews and a final team revision: items that remained problematic after "
+       "rewording removed (P0-42), P0-87 redundant with P0-26, P40-26-A and P40-26-B derived from P0-26, "
+       "P2-09 brought back reworded",
+    9: "Cross-loading $>$ .32 or more than 3\\% missing answers in a system (item reduction); P0-15 was not "
+       "shown to the participants of the exploratory survey by an error in the survey, so it was not analysed",
     10: "Not selected by the reliability and CFA-based search of the item reduction",
 }
 MAX_CODES_LISTED = 20
@@ -128,11 +125,13 @@ def latex_changes(changes: pd.DataFrame, traj: pd.DataFrame) -> str:
             out = traj[traj["item"].isin(str(r["removed"]).split())]
             cross = out[out["screening_reason"].str.startswith("cross", na=False)]["item"].tolist()
             miss = out[out["screening_reason"].str.startswith("missing", na=False)]["item"].tolist()
+            hidden = [i for i in out["item"] if i not in cross + miss]
             removed = (f"Cross-loading ({len(cross)}): {tex(', '.join(cross))}; "
-                       f"missing data ({len(miss)}): {tex(', '.join(miss))}")
+                       f"missing data ({len(miss)}): {tex(', '.join(miss))}"
+                       + (f"; not shown in the survey ({len(hidden)}): {tex(', '.join(hidden))}" if hidden else ""))
         n_removed = f" ({r['n_removed']})" if 0 < r["n_removed"] <= MAX_CODES_LISTED and k != 9 else ""
         lines.append(f"{tex(r['to_stage'])} & {removed}{n_removed} & {code_list(r['added'], r['n_added'])} & "
-                     f"{r['n_reworded'] if k <= 8 else '--'} & {TRANSITION_REASONS.get(k, '')} \\\\")
+                     f"{r['n_reworded'] if k <= 7 else '--'} & {TRANSITION_REASONS.get(k, '')} \\\\")
     lines += [r"\bottomrule", r"\end{tabular}", r"\end{table*}", ""]
     return "\n".join(lines)
 
@@ -392,21 +391,26 @@ def main() -> None:
                10: {}}
 
     changes = []
-    sets = {k: set(pres.loc[(pres["stage_order"] == k) & pres["source"].ne("P9"), "item"]) |
-               set(pres.loc[(pres["stage_order"] == k) & pres["source"].eq("P9"), "item"]) for k in stages}
-    for k in stages[1:]:
-        prev = sets[k - 1] - ({i for i in sets[k - 1] if i.startswith("P9")} if k >= 9 else set())
-        out_items, in_items = sorted(prev - sets[k]), sorted(sets[k] - sets[k - 1])
-        if k <= 8:
-            dec = hist[(hist["stage_order"] == k) & hist["item"].isin(out_items)].set_index("item")["decision"].to_dict()
-            reworded = int(((hist["stage_order"] == k) & hist["present"] &
+    sets = {k: set(pres.loc[(pres["stage_order"] == k) & pres["source"].ne("P9"), "item"]) for k in stages}
+    shown = paper_stages()
+    for a, b in zip(shown, shown[1:]):
+        between = [d for d in stages if a < d <= b]
+        out_items, in_items = sorted(sets[a] - sets[b]), sorted(sets[b] - sets[a])
+        if b <= 7:
+            dec = {}
+            for i in out_items:  # decision recorded at the detailed stage where the item disappeared
+                gone = next(d for d in between if i not in sets[d])
+                d_hist = hist[(hist["stage_order"] == gone) & (hist["item"] == i)]["decision"].dropna()
+                dec[i] = str(d_hist.iloc[0]) if len(d_hist) else ""
+            reworded = int(((hist["stage_order"].isin(between)) & hist["present"] &
                             hist["decision"].fillna("").str.lower().str.startswith("chang")).sum())
         else:
-            dec = {i: reasons[k].get(i, "") for i in out_items}
-            if k == 10:
+            dec = {i: reasons[b].get(i, "") if i in sets[8] else "not shown in the exploratory survey (error)"
+                   for i in out_items}
+            if b == 10:
                 dec = {i: "not selected in the item reduction (combinatorial search)" for i in out_items}
             reworded = 0
-        changes.append({"to_stage_order": k, "from_stage": STAGE_LABELS[k - 1], "to_stage": STAGE_LABELS[k],
+        changes.append({"to_stage_order": b, "from_stage": PAPER_STAGE_LABELS[a], "to_stage": PAPER_STAGE_LABELS[b],
                         "n_removed": len(out_items), "removed": " ".join(out_items),
                         "n_added": len(in_items), "added": " ".join(in_items), "n_reworded": reworded,
                         "removal_labels": "; ".join(f"{i}: {d}" for i, d in dec.items() if isinstance(d, str) and d)})
@@ -452,14 +456,16 @@ def main() -> None:
              r"\label{tab:item-flow}", r"\small", r"\resizebox{\columnwidth}{!}{%",
              r"\begin{tabular}{lrrrrrrl}", r"\toprule",
              r"Stage & P0 & P1 & P2 & P3 & P4 & Total & Section \\", r"\midrule"]
-    for i, r in flow.iterrows():
+    for i, r in flow.loc[paper_stages()].iterrows():
+        r = r.copy()
+        r["stage"] = PAPER_STAGE_LABELS[i]
         section = rf"\ref{{{STAGE_SECTIONS[i]}}}" if STAGE_SECTIONS.get(i) else ""
         lines.append(f"{r['stage']} & {r['P0']} & {r['P1']} & {r['P2']} & {r['P3']} & {r['P4']} & "
                      f"{r['scale_items']} & {section} \\\\")
     lines += [r"\bottomrule", r"\end{tabular}}", r"\end{table}", ""]
     (OUT_DIR / "table-item-flow.tex").write_text("\n".join(lines), encoding="utf-8")
     print("table-item-flow.tex uses these labels; they must exist in the paper: "
-          + ", ".join(dict.fromkeys(v for k, v in STAGE_SECTIONS.items() if k in flow.index and v)))
+          + ", ".join(dict.fromkeys(v for k, v in STAGE_SECTIONS.items() if k in paper_stages() and v)))
 
     # --- screen ---------------------------------------------------------------------
     print(pd.DataFrame(rows)[["source", "material", "items_in_pool"]].to_string(index=False))
