@@ -31,6 +31,8 @@ From the repository root:
 ```
 python phase1-item-development/data/prepare_literature.py                   # only if the team sheets change
 python phase1-item-development/01_literature-search/literature_review.py --check
+python phase1-item-development/data/prepare_llm_classification.py          # only if the LLM files change
+python phase1-item-development/01_literature-search/llm_classification.py --check
 ```
 
 `--check` compares the counts with the values recorded during the review (slide of 14 November 2024; control sheet), updated on 30 November 2026 (see below): 206 VAST, 29 BELIV and 77 journal papers screened; 312 decided; 175 included; 124 excluded; 2,600 term occurrences; 2,072 P3 terms, all traced to a screened source.
@@ -46,6 +48,8 @@ python phase1-item-development/01_literature-search/literature_review.py --check
 | `terms-by-theme.csv`, `table-literature-themes.tex` | Term occurrences per theme (13 themes) and source (`tab:literature-themes`) |
 | `p3-terms-by-source.csv` | The 2,072 P3 terms by source |
 | `figure-literature-flow.pdf` / `.png` | Flow of the papers from the search to pool P3 (PRISMA-like) |
+| `llm-run-agreement.csv`, `llm-run-differences.csv` | LLM classification: terms classified in both runs and agreement (887 of 887), and the differences |
+| `llm-manual-review.csv`, `llm-review-by-theme.csv`, `llm-review-changes.csv` | Manual review of the LLM classification: status counts, terms reviewed per theme, changes to another topic or concept |
 
 ## Results
 
@@ -53,7 +57,7 @@ python phase1-item-development/01_literature-search/literature_review.py --check
 |---|---|---|---|---|
 | VAST (2006–2020) | 206 | 185 | 206 | 122 |
 | InfoVis, SciVis, Vis | 429 | 151 | 0 | 0 |
-| TVCG/VIS journal (2020–2023) | 129 | 77 | 77 | 43 |
+| TVCG papers presented at VIS (2011–2022) | 129 | 77 | 77 | 43 |
 | EuroVis and workshops | 229 | 101 | 0 | 0 |
 | BELIV (2006–2020) | 68 | 29 | 29 | 10 |
 | **Total** | **1,061** | **543** | **312** | **175** |
@@ -62,11 +66,15 @@ Screening: 312 papers, 175 included, 124 excluded (five or fewer participants 59
 
 **Update of 30 November 2026.** Seven journal papers (no. 61 and 72–77 of the sheet "Journal Papers", the end of the list) had no decision in the control sheet. No. 61 had its terms extracted and was included; Eliane screened no. 72–77 from the full texts: 72, 73 and 75 excluded (five or fewer participants: 4, 5, 5), 74 excluded (no users), 76 and 77 included (24 and 23 participants). The decisions are applied by DOI in `DECISION_CORRECTIONS` (`data/prepare_literature.py`), so the recorded copy of the sheet is unchanged. The terms of no. 76 and 77 were not extracted, because pool P3 had already been built. Counts: 305 decided / 172 included / 120 excluded in the 2024 records → 312 / 175 / 124.
 
+**TVCG papers presented at VIS.** The result list of these papers (`VisJournalNumPapersUXandVA`) comes from two folders of the NAS: `TVCG-up-to-2021` (93 papers, labelled "TVCG" and given the year 2021 in the sheet) and `2022-journal-talks` (36 papers, labelled "Vis"). Both hold TVCG papers presented at IEEE VIS, so the scripts report them as one venue, "TVCG (presented at VIS)", and take the year from the TVCG DOI (10.1109/tvcg.YYYY.…): 2011–2022. Before 1 December 2026 the selection table showed them as two rows ("TVCG" 93/56, "Vis (journal)" 36/21) with the folder year.
+
 **Differences from the 2024 slides.** The slides count 333–355 VisWeek papers mentioning VA (here 336, plus the 21 VAST papers that do not mention VA but were screened because VAST is a VA venue) and 94 EuroVis papers (here 101, counted by file path in the two result lists; the team count may exclude front matter or late duplicates). These counts do not affect the screened papers.
 
 **Open point (to confirm with Emanuele).** Whether EuroVis papers were screened directly in the catalogue tool (`crabvis01.dc.ufc.br/uxinva`) without being exported to the control sheet. Their terms are not in pool P3 in any case.
 
 ## Other files
+
+- [`llm-classification/`](llm-classification/README.md): the LLM classification of the 2,072 terms into the topic–concepts of the item pool (pool P3): prompt (original and English translation), the list of topics and concepts and the definitions given to the model, and how the results, the second run and the manual review are recorded.
 
 - [`word-tree/`](word-tree/README.md): the word tree of "experience" used to refine the search string (record of May 2024).
 - [`extraction-procedure.md`](extraction-procedure.md): the screening and extraction protocol.

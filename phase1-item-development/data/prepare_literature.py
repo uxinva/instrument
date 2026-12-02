@@ -193,12 +193,29 @@ def terms() -> tuple[pd.DataFrame, pd.DataFrame]:
     return t, pd.DataFrame(out)
 
 
+JOURNAL = "IEEE VIS journal (TVCG)"
+
+
+def journal_years(df: pd.DataFrame, forum_col: str) -> pd.DataFrame:
+    """TVCG papers presented at IEEE VIS: one venue, and the year of the TVCG DOI (10.1109/tvcg.YYYY.*).
+
+    The result list keeps them in two NAS folders, "TVCG-up-to-2021" (sheet value "TVCG", year 2021 for all) and
+    "2022-journal-talks" (sheet value "Vis"); both hold TVCG papers presented at VIS, so the folder is not a venue.
+    """
+    j = df[forum_col] == JOURNAL
+    doi_year = pd.to_numeric(df["doi"].astype(str).str.extract(r"tvcg\.(\d{4})\.")[0], errors="coerce")
+    df.loc[j, "venue"] = "TVCG"
+    df.loc[j & doi_year.notna(), "year"] = doi_year[j & doi_year.notna()]
+    return df
+
+
 def main() -> None:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    hits = search_hits()
+    hits = journal_years(search_hits(), "forum")
     hits.to_csv(RAW_DIR / "literature-search-hits.csv", index=False)
     print(f"literature-search-hits.csv: {len(hits)} papers found by the UX search, {int(hits['mentions_va'].sum())} also mention VA")
     scr, calib = screening()
+    scr = journal_years(scr, "source")
     scr.to_csv(RAW_DIR / "literature-screening.csv", index=False)
     calib.to_csv(RAW_DIR / "literature-calibration.csv", index=False)
     print(f"literature-screening.csv: {len(scr)} papers ({int((scr.decision != 'not screened').sum())} screened); literature-calibration.csv: {len(calib)} papers")

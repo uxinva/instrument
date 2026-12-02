@@ -36,7 +36,7 @@ STEP_DIR = Path(__file__).resolve().parent
 RAW = STEP_DIR.parent / "data" / "raw"
 OUT = STEP_DIR / "output"
 
-VENUE_ORDER = ["VAST", "InfoVis", "SciVis", "Vis", "TVCG", "Vis (journal)", "EuroVis", "EuroVis workshops", "BELIV"]
+VENUE_ORDER = ["VAST", "InfoVis", "SciVis", "Vis", "TVCG (presented at VIS)", "EuroVis", "EuroVis workshops", "BELIV"]
 SOURCE_ORDER = ["VAST", "IEEE VIS journal (TVCG)", "BELIV"]
 SHORT_CRITERIA = {
     "The study involve the feedback of five or less participants.": "Five or fewer participants",
@@ -61,7 +61,7 @@ EXPECTED = {"screened VAST": 206, "screened BELIV": 29, "screened IEEE VIS journ
 
 def venue_label(row) -> str:
     if row["forum"] == "IEEE VIS journal (TVCG)":
-        return "TVCG" if row["venue"] == "TVCG" else "Vis (journal)"
+        return "TVCG (presented at VIS)"
     if row["forum"] == "EuroVis" and row["venue"] != "EuroVis":
         return "EuroVis workshops"
     return row["venue"]
@@ -76,7 +76,7 @@ def selection(hits: pd.DataFrame, scr: pd.DataFrame) -> pd.DataFrame:
     g = hits.groupby("v").agg(year_from=("year", "min"), year_to=("year", "max"), found=("title", "size"),
                               mentions_va=("mentions_va", "sum"))
     scr = scr.assign(v=scr.apply(lambda r: r["venue"] if r["source"] != "IEEE VIS journal (TVCG)"
-                                 else ("TVCG" if r["venue"] == "TVCG" else "Vis (journal)"), axis=1))
+                                 else "TVCG (presented at VIS)", axis=1))
     g["screened"] = scr[scr["decision"] != "not screened"].groupby("v").size()
     g["included"] = scr[scr["decision"] == "included"].groupby("v").size()
     g = g.reindex([v for v in VENUE_ORDER if v in g.index]).fillna(0)
@@ -248,7 +248,7 @@ def main() -> None:
                "included": int(summ["included"].sum()), "excluded": int(summ["excluded"].sum()),
                "P3 terms": len(p3), "theme occurrences": int(themes["total"].sum()),
                "BELIV mentioning VA": int(sel.set_index("venue").at["BELIV", "mentions_va"]),
-               "journal mentioning VA": int(sel.set_index("venue").loc[["TVCG", "Vis (journal)"], "mentions_va"].sum())}
+               "journal mentioning VA": int(sel.set_index("venue").at["TVCG (presented at VIS)", "mentions_va"])}
         bad = {k: (got[k], v) for k, v in EXPECTED.items() if got[k] != v}
         not_traced = int((p3["source_sheet"] == "not found").sum())
         if bad or not_traced:

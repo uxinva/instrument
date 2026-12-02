@@ -634,122 +634,122 @@ IEEE VIS conference,Vis,2023,Character-Oriented Design for Visual Data Storytell
 IEEE VIS conference,Vis,2023,EVM: Incorporating Model Checking into Exploratory Visual Analysis,,True
 IEEE VIS conference,Vis,2023,The Urban Toolkit: A Grammar-based Framework for Urban Visual Analytics,,True
 IEEE VIS conference,Vis,2023,NL2Color: Refining Color Palettes for Charts with Natural Language,,True
-IEEE VIS journal (TVCG),Vis,2020,Multi-level Area Balancing of Clustered Graphs,10.1109/tvcg.2020.3038154,False
-IEEE VIS journal (TVCG),Vis,2021,CARTOLABE: A Web-Based Scalable Visualization of Large Document Collections,10.1109/mcg.2020.3033401,True
-IEEE VIS journal (TVCG),Vis,2021,Activity Worksheets for Teaching and Learning Data Visualization,10.1109/mcg.2021.3115396,True
-IEEE VIS journal (TVCG),Vis,2022,VERTIGo: A Visual Platform for Querying and Exploring Large Multilayer Networks,10.1109/tvcg.2021.3067820,False
-IEEE VIS journal (TVCG),Vis,2022,Designing With Pictographs: Envision Topics Without Sacrificing Understanding,10.1109/tvcg.2021.3092680,False
-IEEE VIS journal (TVCG),Vis,2022,Interpretable Anomaly Detection in Event Sequences via Sequence Matching and Visual Comparison,10.1109/tvcg.2021.3093585,True
-IEEE VIS journal (TVCG),Vis,2022,DeHumor: Visual Analytics for Decomposing Humor,10.1109/tvcg.2021.3097709,True
-IEEE VIS journal (TVCG),Vis,2022,A Survey of Perception-Based Visualization Studies by Task,10.1109/tvcg.2021.3098240,True
-IEEE VIS journal (TVCG),Vis,2022,Outcome-Explorer: A Causality Guided Interactive Visual Interface for Interpretable Algorithmic Decision Making,10.1109/tvcg.2021.3102051,True
-IEEE VIS journal (TVCG),Vis,2022,Vivern-A Virtual Environment for Multiscale Visualization and Modeling of DNA Nanostructures,10.1109/tvcg.2021.3106328,False
-IEEE VIS journal (TVCG),Vis,2022,A Survey on ML4VIS: Applying Machine Learning Advances to Data Visualization,10.1109/tvcg.2021.3106142,True
-IEEE VIS journal (TVCG),Vis,2022,GEViTRec: Data Reconnaissance Through Recommendation Using a Domain-Specific Visualization Prevalence Design Space,10.1109/tvcg.2021.3107749,False
-IEEE VIS journal (TVCG),Vis,2022,NeuroConstruct: 3D Reconstruction and Visualization of Neurites in Optical Microscopy Brain Images,10.1109/tvcg.2021.3109460,False
-IEEE VIS journal (TVCG),Vis,2022,Towards Better Caption Supervision for Object Detection,10.1109/tvcg.2021.3138933,False
-IEEE VIS journal (TVCG),Vis,2022,FeatureEnVi: Visual Analytics for Feature Engineering Using Stepwise Selection and Semi-Automatic Extraction Approaches,10.1109/tvcg.2022.3141040,True
-IEEE VIS journal (TVCG),Vis,2022,Visualizing Graph Neural Networks With CorGIE: Corresponding a Graph to Its Embedding,10.1109/tvcg.2022.3148197,True
-IEEE VIS journal (TVCG),Vis,2022,A Framework for Evaluating Dashboards in Healthcare,10.1109/tvcg.2022.3147154,False
-IEEE VIS journal (TVCG),Vis,2022,Situated Visual Analysis and Live Monitoring for Manufacturing,10.1109/mcg.2022.3157961,True
-IEEE VIS journal (TVCG),Vis,2022,CosmoVis: An Interactive Visual Analysis Tool for Exploring Hydrodynamic Cosmological Simulations,10.1109/tvcg.2022.3159630,False
-IEEE VIS journal (TVCG),Vis,2022,Diagnosing Ensemble Few-Shot Classifiers,10.1109/tvcg.2022.3182488,True
-IEEE VIS journal (TVCG),Vis,2022,A Unified Understanding of Deep NLP Models for Text Classification,10.1109/tvcg.2022.3184186,True
-IEEE VIS journal (TVCG),Vis,2023,DXplorer: A Unified Visualization Framework for Interactive Dendritic Spine Analysis Using 3D Morphological Features,10.1109/tvcg.2021.3116656,False
-IEEE VIS journal (TVCG),Vis,2023,Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations,10.1109/tvcg.2021.3119212,True
-IEEE VIS journal (TVCG),Vis,2023,Molecumentary: Adaptable Narrated Documentaries Using Molecular Visualization,10.1109/tvcg.2021.3130670,False
-IEEE VIS journal (TVCG),Vis,2023,Labeling Out-of-View Objects in Immersive Analytics to Support Situated Visual Searching,10.1109/tvcg.2021.3133511,True
-IEEE VIS journal (TVCG),Vis,2023,Nanotilus: Generator of Immersive Guided-Tours in Crowded 3D Environments,10.1109/tvcg.2021.3133592,False
-IEEE VIS journal (TVCG),Vis,2023,Visualizing Ensemble Predictions of Music Mood,10.1109/tvcg.2022.3209379,True
-IEEE VIS journal (TVCG),Vis,2022,GNNLens: A Visual Analytics Approach for Prediction Error Diagnosis of Graph Neural Networks,10.1109/tvcg.2022.3148107,True
-IEEE VIS journal (TVCG),Vis,2022,VividGraph: Learning to Extract and Redesign Network Graphs from Visualization Images,10.1109/tvcg.2022.3153514,False
-IEEE VIS journal (TVCG),Vis,2022,Visual Exploration of Relationships and Structure in Low-Dimensional Embeddings,10.1109/tvcg.2022.3156760,True
-IEEE VIS journal (TVCG),Vis,2022,RagRug: A Toolkit for Situated Analytics,10.1109/tvcg.2022.3157058,False
-IEEE VIS journal (TVCG),Vis,2022,SD 2 : Slicing and Dicing Scholarly Data for Interactive Evaluation of Academic Performance,10.1109/tvcg.2022.3163727,True
-IEEE VIS journal (TVCG),Vis,2022,EpiMob: Interactive Visual Analytics of Citywide Human Mobility Restrictions for Epidemic Control,10.1109/tvcg.2022.3165385,True
-IEEE VIS journal (TVCG),Vis,2022,Visual Assistance in Development and Validation of Bayesian Networks for Clinical Decision Support,10.1109/tvcg.2022.3166071,False
-IEEE VIS journal (TVCG),Vis,2022,GestureLens: Visual Analysis of Gestures in Presentation Videos,10.1109/tvcg.2022.3169175,True
-IEEE VIS journal (TVCG),Vis,2022,ClinicalPath: a Visualization tool to Improve the Evaluation of Electronic Health Records in Clinical Decision-Making,10.1109/tvcg.2022.3175626,True
-IEEE VIS journal (TVCG),TVCG,2021,Model-Driven Design for the Visual Analysis of Heterogeneous Data,10.1109/tvcg.2011.108,True
-IEEE VIS journal (TVCG),TVCG,2021,Empirical Studies in Information Visualization: Seven Scenarios,10.1109/tvcg.2011.279,True
-IEEE VIS journal (TVCG),TVCG,2021,"Toward Visualization for Games: Theory, Design Space, and Patterns",10.1109/tvcg.2012.77,False
-IEEE VIS journal (TVCG),TVCG,2021,Similarity Measures for Enhancing Interactive Streamline Seeding,10.1109/tvcg.2012.150,False
-IEEE VIS journal (TVCG),TVCG,2021,The Five Ws for Information Visualization with Application to Healthcare Informatics,10.1109/tvcg.2013.89,True
-IEEE VIS journal (TVCG),TVCG,2021,The Impact of Interactivity on Comprehending 2D and 3D Visualizations of Movement Data,10.1109/tvcg.2014.2329308,False
+IEEE VIS journal (TVCG),TVCG,2020,Multi-level Area Balancing of Clustered Graphs,10.1109/tvcg.2020.3038154,False
+IEEE VIS journal (TVCG),TVCG,2021,CARTOLABE: A Web-Based Scalable Visualization of Large Document Collections,10.1109/mcg.2020.3033401,True
+IEEE VIS journal (TVCG),TVCG,2021,Activity Worksheets for Teaching and Learning Data Visualization,10.1109/mcg.2021.3115396,True
+IEEE VIS journal (TVCG),TVCG,2021,VERTIGo: A Visual Platform for Querying and Exploring Large Multilayer Networks,10.1109/tvcg.2021.3067820,False
+IEEE VIS journal (TVCG),TVCG,2021,Designing With Pictographs: Envision Topics Without Sacrificing Understanding,10.1109/tvcg.2021.3092680,False
+IEEE VIS journal (TVCG),TVCG,2021,Interpretable Anomaly Detection in Event Sequences via Sequence Matching and Visual Comparison,10.1109/tvcg.2021.3093585,True
+IEEE VIS journal (TVCG),TVCG,2021,DeHumor: Visual Analytics for Decomposing Humor,10.1109/tvcg.2021.3097709,True
+IEEE VIS journal (TVCG),TVCG,2021,A Survey of Perception-Based Visualization Studies by Task,10.1109/tvcg.2021.3098240,True
+IEEE VIS journal (TVCG),TVCG,2021,Outcome-Explorer: A Causality Guided Interactive Visual Interface for Interpretable Algorithmic Decision Making,10.1109/tvcg.2021.3102051,True
+IEEE VIS journal (TVCG),TVCG,2021,Vivern-A Virtual Environment for Multiscale Visualization and Modeling of DNA Nanostructures,10.1109/tvcg.2021.3106328,False
+IEEE VIS journal (TVCG),TVCG,2021,A Survey on ML4VIS: Applying Machine Learning Advances to Data Visualization,10.1109/tvcg.2021.3106142,True
+IEEE VIS journal (TVCG),TVCG,2021,GEViTRec: Data Reconnaissance Through Recommendation Using a Domain-Specific Visualization Prevalence Design Space,10.1109/tvcg.2021.3107749,False
+IEEE VIS journal (TVCG),TVCG,2021,NeuroConstruct: 3D Reconstruction and Visualization of Neurites in Optical Microscopy Brain Images,10.1109/tvcg.2021.3109460,False
+IEEE VIS journal (TVCG),TVCG,2021,Towards Better Caption Supervision for Object Detection,10.1109/tvcg.2021.3138933,False
+IEEE VIS journal (TVCG),TVCG,2022,FeatureEnVi: Visual Analytics for Feature Engineering Using Stepwise Selection and Semi-Automatic Extraction Approaches,10.1109/tvcg.2022.3141040,True
+IEEE VIS journal (TVCG),TVCG,2022,Visualizing Graph Neural Networks With CorGIE: Corresponding a Graph to Its Embedding,10.1109/tvcg.2022.3148197,True
+IEEE VIS journal (TVCG),TVCG,2022,A Framework for Evaluating Dashboards in Healthcare,10.1109/tvcg.2022.3147154,False
+IEEE VIS journal (TVCG),TVCG,2022,Situated Visual Analysis and Live Monitoring for Manufacturing,10.1109/mcg.2022.3157961,True
+IEEE VIS journal (TVCG),TVCG,2022,CosmoVis: An Interactive Visual Analysis Tool for Exploring Hydrodynamic Cosmological Simulations,10.1109/tvcg.2022.3159630,False
+IEEE VIS journal (TVCG),TVCG,2022,Diagnosing Ensemble Few-Shot Classifiers,10.1109/tvcg.2022.3182488,True
+IEEE VIS journal (TVCG),TVCG,2022,A Unified Understanding of Deep NLP Models for Text Classification,10.1109/tvcg.2022.3184186,True
+IEEE VIS journal (TVCG),TVCG,2021,DXplorer: A Unified Visualization Framework for Interactive Dendritic Spine Analysis Using 3D Morphological Features,10.1109/tvcg.2021.3116656,False
+IEEE VIS journal (TVCG),TVCG,2021,Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations,10.1109/tvcg.2021.3119212,True
+IEEE VIS journal (TVCG),TVCG,2021,Molecumentary: Adaptable Narrated Documentaries Using Molecular Visualization,10.1109/tvcg.2021.3130670,False
+IEEE VIS journal (TVCG),TVCG,2021,Labeling Out-of-View Objects in Immersive Analytics to Support Situated Visual Searching,10.1109/tvcg.2021.3133511,True
+IEEE VIS journal (TVCG),TVCG,2021,Nanotilus: Generator of Immersive Guided-Tours in Crowded 3D Environments,10.1109/tvcg.2021.3133592,False
+IEEE VIS journal (TVCG),TVCG,2022,Visualizing Ensemble Predictions of Music Mood,10.1109/tvcg.2022.3209379,True
+IEEE VIS journal (TVCG),TVCG,2022,GNNLens: A Visual Analytics Approach for Prediction Error Diagnosis of Graph Neural Networks,10.1109/tvcg.2022.3148107,True
+IEEE VIS journal (TVCG),TVCG,2022,VividGraph: Learning to Extract and Redesign Network Graphs from Visualization Images,10.1109/tvcg.2022.3153514,False
+IEEE VIS journal (TVCG),TVCG,2022,Visual Exploration of Relationships and Structure in Low-Dimensional Embeddings,10.1109/tvcg.2022.3156760,True
+IEEE VIS journal (TVCG),TVCG,2022,RagRug: A Toolkit for Situated Analytics,10.1109/tvcg.2022.3157058,False
+IEEE VIS journal (TVCG),TVCG,2022,SD 2 : Slicing and Dicing Scholarly Data for Interactive Evaluation of Academic Performance,10.1109/tvcg.2022.3163727,True
+IEEE VIS journal (TVCG),TVCG,2022,EpiMob: Interactive Visual Analytics of Citywide Human Mobility Restrictions for Epidemic Control,10.1109/tvcg.2022.3165385,True
+IEEE VIS journal (TVCG),TVCG,2022,Visual Assistance in Development and Validation of Bayesian Networks for Clinical Decision Support,10.1109/tvcg.2022.3166071,False
+IEEE VIS journal (TVCG),TVCG,2022,GestureLens: Visual Analysis of Gestures in Presentation Videos,10.1109/tvcg.2022.3169175,True
+IEEE VIS journal (TVCG),TVCG,2022,ClinicalPath: a Visualization tool to Improve the Evaluation of Electronic Health Records in Clinical Decision-Making,10.1109/tvcg.2022.3175626,True
+IEEE VIS journal (TVCG),TVCG,2011,Model-Driven Design for the Visual Analysis of Heterogeneous Data,10.1109/tvcg.2011.108,True
+IEEE VIS journal (TVCG),TVCG,2011,Empirical Studies in Information Visualization: Seven Scenarios,10.1109/tvcg.2011.279,True
+IEEE VIS journal (TVCG),TVCG,2012,"Toward Visualization for Games: Theory, Design Space, and Patterns",10.1109/tvcg.2012.77,False
+IEEE VIS journal (TVCG),TVCG,2012,Similarity Measures for Enhancing Interactive Streamline Seeding,10.1109/tvcg.2012.150,False
+IEEE VIS journal (TVCG),TVCG,2013,The Five Ws for Information Visualization with Application to Healthcare Informatics,10.1109/tvcg.2013.89,True
+IEEE VIS journal (TVCG),TVCG,2014,The Impact of Interactivity on Comprehending 2D and 3D Visualizations of Movement Data,10.1109/tvcg.2014.2329308,False
 IEEE VIS journal (TVCG),TVCG,2021,Visual Business Ecosystem Intelligence Lessons from the Field,,False
-IEEE VIS journal (TVCG),TVCG,2021,Personal Visualization and Personal Visual Analytics,10.1109/tvcg.2014.2359887,False
-IEEE VIS journal (TVCG),TVCG,2021,ThemeDelta: Dynamic Segmentations over Temporal Topic Models,10.1109/tvcg.2014.2388208,True
+IEEE VIS journal (TVCG),TVCG,2014,Personal Visualization and Personal Visual Analytics,10.1109/tvcg.2014.2359887,False
+IEEE VIS journal (TVCG),TVCG,2014,ThemeDelta: Dynamic Segmentations over Temporal Topic Models,10.1109/tvcg.2014.2388208,True
 IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics for Early-Phase Complex Engineered System Design Support,,True
-IEEE VIS journal (TVCG),TVCG,2021,VisDock: A Toolkit for Cross-Cutting Interactions in Visualization,10.1109/tvcg.2015.2414454,False
-IEEE VIS journal (TVCG),TVCG,2021,UnTangle Map: Visual Analysis of Probabilistic Multi-Label Data,10.1109/tvcg.2015.2424878,True
+IEEE VIS journal (TVCG),TVCG,2015,VisDock: A Toolkit for Cross-Cutting Interactions in Visualization,10.1109/tvcg.2015.2414454,False
+IEEE VIS journal (TVCG),TVCG,2015,UnTangle Map: Visual Analysis of Probabilistic Multi-Label Data,10.1109/tvcg.2015.2424878,True
 IEEE VIS journal (TVCG),TVCG,2021,Evaluating Shape Alignment via Ensemble Visualization,,False
 IEEE VIS journal (TVCG),TVCG,2021,nan,,False
-IEEE VIS journal (TVCG),TVCG,2021,Comparative Local Quality Assessment of 3D Medical Image Segmentations with Focus on Statistical Shape Model-Based Algorithms,10.1109/tvcg.2015.2501813,True
-IEEE VIS journal (TVCG),TVCG,2021,PeakVizor: Visual Analytics of Peaks in Video Clickstreams from Massive Open Online Courses,10.1109/tvcg.2015.2505305,True
-IEEE VIS journal (TVCG),TVCG,2021,The Elicitation Interview Technique: Capturing People's Experiences of Data Representations,10.1109/tvcg.2015.2511718,True
-IEEE VIS journal (TVCG),TVCG,2021,Analyzing Eye-Tracking Information in Visualization and Data Space: From Where on the Screen to What on the Screen,10.1109/tvcg.2016.2535340,True
-IEEE VIS journal (TVCG),TVCG,2021,Embedding Spatio-Temporal Information into Maps by Route-Zooming,10.1109/tvcg.2016.2535234,False
-IEEE VIS journal (TVCG),TVCG,2021,Validation of SplitVectors Encoding for Quantitative Visualization of Large-Magnitude-Range Vector Fields,10.1109/tvcg.2016.2539949,True
-IEEE VIS journal (TVCG),TVCG,2021,Evaluating Cartogram Effectiveness,10.1109/tvcg.2016.2642109,False
+IEEE VIS journal (TVCG),TVCG,2015,Comparative Local Quality Assessment of 3D Medical Image Segmentations with Focus on Statistical Shape Model-Based Algorithms,10.1109/tvcg.2015.2501813,True
+IEEE VIS journal (TVCG),TVCG,2015,PeakVizor: Visual Analytics of Peaks in Video Clickstreams from Massive Open Online Courses,10.1109/tvcg.2015.2505305,True
+IEEE VIS journal (TVCG),TVCG,2015,The Elicitation Interview Technique: Capturing People's Experiences of Data Representations,10.1109/tvcg.2015.2511718,True
+IEEE VIS journal (TVCG),TVCG,2016,Analyzing Eye-Tracking Information in Visualization and Data Space: From Where on the Screen to What on the Screen,10.1109/tvcg.2016.2535340,True
+IEEE VIS journal (TVCG),TVCG,2016,Embedding Spatio-Temporal Information into Maps by Route-Zooming,10.1109/tvcg.2016.2535234,False
+IEEE VIS journal (TVCG),TVCG,2016,Validation of SplitVectors Encoding for Quantitative Visualization of Large-Magnitude-Range Vector Fields,10.1109/tvcg.2016.2539949,True
+IEEE VIS journal (TVCG),TVCG,2016,Evaluating Cartogram Effectiveness,10.1109/tvcg.2016.2642109,False
 IEEE VIS journal (TVCG),TVCG,2021,Visualizing Rank Time Series of Wikipedia Top-Viewed Pages,,False
-IEEE VIS journal (TVCG),TVCG,2021,RCLens: Interactive Rare Category Exploration and Identification,10.1109/tvcg.2017.2711030,True
-IEEE VIS journal (TVCG),TVCG,2021,Keshif: Rapid and Expressive Tabular Data Exploration for Novices,10.1109/tvcg.2017.2723393,True
-IEEE VIS journal (TVCG),TVCG,2021,An Analysis of Automated Visual Analysis Classification: Interactive Visualization Task Inference of Cancer Genomics Domain Experts,10.1109/tvcg.2017.2734659,False
-IEEE VIS journal (TVCG),TVCG,2021,A Vector Field Design Approach to Animated Transitions,10.1109/tvcg.2017.2750689,True
+IEEE VIS journal (TVCG),TVCG,2017,RCLens: Interactive Rare Category Exploration and Identification,10.1109/tvcg.2017.2711030,True
+IEEE VIS journal (TVCG),TVCG,2017,Keshif: Rapid and Expressive Tabular Data Exploration for Novices,10.1109/tvcg.2017.2723393,True
+IEEE VIS journal (TVCG),TVCG,2017,An Analysis of Automated Visual Analysis Classification: Interactive Visualization Task Inference of Cancer Genomics Domain Experts,10.1109/tvcg.2017.2734659,False
+IEEE VIS journal (TVCG),TVCG,2017,A Vector Field Design Approach to Animated Transitions,10.1109/tvcg.2017.2750689,True
 IEEE VIS journal (TVCG),TVCG,2021,Urban Space Explorer: A Visual Analytics System for Urban Planning,,True
 IEEE VIS journal (TVCG),TVCG,2021,FEATURE ARTICLE: Image-Based Modeling and Rendering ARIES: Enabling Visual Exploration and Organization of Art Image Collections,,False
-IEEE VIS journal (TVCG),TVCG,2021,StreamExplorer: A Multi-Stage System for Visually Exploring Events in Social Streams,10.1109/tvcg.2017.2764459,True
-IEEE VIS journal (TVCG),TVCG,2021,PhotoRecomposer: Interactive Photo Recomposition by Cropping,10.1109/tvcg.2017.2764895,False
-IEEE VIS journal (TVCG),TVCG,2021,Animation Plans for Before-and-After Satellite Images,10.1109/tvcg.2018.2796557,False
-IEEE VIS journal (TVCG),TVCG,2021,Exploration Strategies for Discovery of Interactivity in Visualizations,10.1109/tvcg.2018.2802520,True
-IEEE VIS journal (TVCG),TVCG,2021,KAVAGait: Knowledge-Assisted Visual Analytics for Clinical Gait Analysis,10.1109/tvcg.2017.2785271,True
-IEEE VIS journal (TVCG),TVCG,2021,Exploring Variability within Ensembles of Decadal Climate Predictions,10.1109/tvcg.2018.2810919,True
-IEEE VIS journal (TVCG),TVCG,2021,Precision Risk Analysis of Cancer Therapy with Interactive Nomograms and Survival Plots,10.1109/tvcg.2018.2817557,False
-IEEE VIS journal (TVCG),TVCG,2021,Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges,10.1109/tvcg.2018.2830759,True
-IEEE VIS journal (TVCG),TVCG,2021,Task-Based Effectiveness of Basic Visualizations,10.1109/tvcg.2018.2829750,False
+IEEE VIS journal (TVCG),TVCG,2017,StreamExplorer: A Multi-Stage System for Visually Exploring Events in Social Streams,10.1109/tvcg.2017.2764459,True
+IEEE VIS journal (TVCG),TVCG,2017,PhotoRecomposer: Interactive Photo Recomposition by Cropping,10.1109/tvcg.2017.2764895,False
+IEEE VIS journal (TVCG),TVCG,2018,Animation Plans for Before-and-After Satellite Images,10.1109/tvcg.2018.2796557,False
+IEEE VIS journal (TVCG),TVCG,2018,Exploration Strategies for Discovery of Interactivity in Visualizations,10.1109/tvcg.2018.2802520,True
+IEEE VIS journal (TVCG),TVCG,2017,KAVAGait: Knowledge-Assisted Visual Analytics for Clinical Gait Analysis,10.1109/tvcg.2017.2785271,True
+IEEE VIS journal (TVCG),TVCG,2018,Exploring Variability within Ensembles of Decadal Climate Predictions,10.1109/tvcg.2018.2810919,True
+IEEE VIS journal (TVCG),TVCG,2018,Precision Risk Analysis of Cancer Therapy with Interactive Nomograms and Survival Plots,10.1109/tvcg.2018.2817557,False
+IEEE VIS journal (TVCG),TVCG,2018,Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges,10.1109/tvcg.2018.2830759,True
+IEEE VIS journal (TVCG),TVCG,2018,Task-Based Effectiveness of Basic Visualizations,10.1109/tvcg.2018.2829750,False
 IEEE VIS journal (TVCG),TVCG,2021,"Application-Driven Design: Help Students Understand Employment and See the ""Big Picture""",,False
 IEEE VIS journal (TVCG),TVCG,2021,OpenSpace: Changing the Narrative of Public Dissemination in Astronomical Visualization from What to How,,False
-IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics in Deep Learning: An Interrogative Survey for the Next Frontiers,10.1109/tvcg.2018.2843369,True
-IEEE VIS journal (TVCG),TVCG,2021,COPE: Interactive Exploration of Co-Occurrence Patterns in Spatial Time Series,10.1109/tvcg.2018.2851227,True
-IEEE VIS journal (TVCG),TVCG,2021,Visualization and Visual Analysis of Ensemble Data: A Survey,10.1109/tvcg.2018.2853721,True
-IEEE VIS journal (TVCG),TVCG,2021,The Effect of Edge Bundling and Seriation on Sensemaking of Biclusters in Bipartite Graphs,10.1109/tvcg.2018.2861397,True
-IEEE VIS journal (TVCG),TVCG,2021,Commercial Visual Analytics Systems-Advances in the Big Data Analytics Field,10.1109/tvcg.2018.2859973,True
-IEEE VIS journal (TVCG),TVCG,2021,Feature Level-Sets: Generalizing Iso-Surfaces to Multi-Variate Data,10.1109/tvcg.2018.2867488,False
-IEEE VIS journal (TVCG),TVCG,2021,Topic-Based Exploration and Embedded Visualizations for Research Idea Generation,10.1109/tvcg.2018.2873011,True
-IEEE VIS journal (TVCG),TVCG,2021,ScatterNet: A Deep Subjective Similarity Model for Visual Analysis of Scatterplots,10.1109/tvcg.2018.2875702,True
-IEEE VIS journal (TVCG),TVCG,2021,Semantics-Space-Time Cube: A Conceptual Framework for Systematic Analysis of Texts in Space and Time,10.1109/tvcg.2018.2882449,True
-IEEE VIS journal (TVCG),TVCG,2021,Feature Tracking by Two-Step Optimization,10.1109/tvcg.2018.2883630,False
+IEEE VIS journal (TVCG),TVCG,2018,Visual Analytics in Deep Learning: An Interrogative Survey for the Next Frontiers,10.1109/tvcg.2018.2843369,True
+IEEE VIS journal (TVCG),TVCG,2018,COPE: Interactive Exploration of Co-Occurrence Patterns in Spatial Time Series,10.1109/tvcg.2018.2851227,True
+IEEE VIS journal (TVCG),TVCG,2018,Visualization and Visual Analysis of Ensemble Data: A Survey,10.1109/tvcg.2018.2853721,True
+IEEE VIS journal (TVCG),TVCG,2018,The Effect of Edge Bundling and Seriation on Sensemaking of Biclusters in Bipartite Graphs,10.1109/tvcg.2018.2861397,True
+IEEE VIS journal (TVCG),TVCG,2018,Commercial Visual Analytics Systems-Advances in the Big Data Analytics Field,10.1109/tvcg.2018.2859973,True
+IEEE VIS journal (TVCG),TVCG,2018,Feature Level-Sets: Generalizing Iso-Surfaces to Multi-Variate Data,10.1109/tvcg.2018.2867488,False
+IEEE VIS journal (TVCG),TVCG,2018,Topic-Based Exploration and Embedded Visualizations for Research Idea Generation,10.1109/tvcg.2018.2873011,True
+IEEE VIS journal (TVCG),TVCG,2018,ScatterNet: A Deep Subjective Similarity Model for Visual Analysis of Scatterplots,10.1109/tvcg.2018.2875702,True
+IEEE VIS journal (TVCG),TVCG,2018,Semantics-Space-Time Cube: A Conceptual Framework for Systematic Analysis of Texts in Space and Time,10.1109/tvcg.2018.2882449,True
+IEEE VIS journal (TVCG),TVCG,2018,Feature Tracking by Two-Step Optimization,10.1109/tvcg.2018.2883630,False
 IEEE VIS journal (TVCG),TVCG,2021,Towards Placental Surface Vasculature Exploration in Virtual Reality,10.1109/mcg.2018.2881985,False
-IEEE VIS journal (TVCG),TVCG,2021,MARVisT: Authoring Glyph-Based Visualization in Mobile Augmented Reality,10.1109/tvcg.2019.2892415,True
-IEEE VIS journal (TVCG),TVCG,2021,Aggregated Dendrograms for Visual Comparison between Many Phylogenetic Trees,10.1109/tvcg.2019.2898186,False
+IEEE VIS journal (TVCG),TVCG,2019,MARVisT: Authoring Glyph-Based Visualization in Mobile Augmented Reality,10.1109/tvcg.2019.2892415,True
+IEEE VIS journal (TVCG),TVCG,2019,Aggregated Dendrograms for Visual Comparison between Many Phylogenetic Trees,10.1109/tvcg.2019.2898186,False
 IEEE VIS journal (TVCG),TVCG,2021,Comfortable Immersive Analytics With the VirtualDesk Metaphor Case Studies and Perspectives,10.1109/mcg.2019.2898856,False
-IEEE VIS journal (TVCG),TVCG,2021,LDA Ensembles for Interactive Exploration and Categorization of Behaviors,10.1109/tvcg.2019.2904069,True
-IEEE VIS journal (TVCG),TVCG,2021,An Evaluation of Semantically Grouped Word Cloud Designs,10.1109/tvcg.2019.2904683,False
+IEEE VIS journal (TVCG),TVCG,2019,LDA Ensembles for Interactive Exploration and Categorization of Behaviors,10.1109/tvcg.2019.2904069,True
+IEEE VIS journal (TVCG),TVCG,2019,An Evaluation of Semantically Grouped Word Cloud Designs,10.1109/tvcg.2019.2904683,False
 IEEE VIS journal (TVCG),TVCG,2021,Eiffel: Evolutionary Flow Map for Influence Graph Visualization,,True
 IEEE VIS journal (TVCG),TVCG,2021,QuteVis: Visually Studying Transportation Patterns Using Multisketch Query of Joint Traffic Situations,10.1109/mcg.2019.2911230,True
 IEEE VIS journal (TVCG),TVCG,2021,Evaluating the Readability of Force Directed Graph Layouts: A Deep Learning Approach,10.1109/mcg.2018.2881501,True
 IEEE VIS journal (TVCG),TVCG,2021,Personalized Sketch-Based Brushing in Scatterplots,10.1109/mcg.2018.2881502,True
 IEEE VIS journal (TVCG),TVCG,2021,Analyzing Dynamic Hypergraphs with Parallel Aggregated Ordered Hypergraph Visualization,,False
-IEEE VIS journal (TVCG),TVCG,2021,MineTime Insight: Visualizing Meeting Habits to Promote Informed Scheduling Decisions,10.1109/tvcg.2019.2941208,True
+IEEE VIS journal (TVCG),TVCG,2019,MineTime Insight: Visualizing Meeting Habits to Promote Informed Scheduling Decisions,10.1109/tvcg.2019.2941208,True
 IEEE VIS journal (TVCG),TVCG,2021,Capturing and Visualizing Provenance From Data Wrangling,10.1109/mcg.2019.2941856,True
-IEEE VIS journal (TVCG),TVCG,2021,Phoenixmap: An Abstract Approach to Visualize 2D Spatial Distributions,10.1109/tvcg.2019.2945960,True
-IEEE VIS journal (TVCG),TVCG,2021,ProReveal: Progressive Visual Analytics With Safeguards,10.1109/tvcg.2019.2962404,True
-IEEE VIS journal (TVCG),TVCG,2021,Visualization of Blockchain Data: A Systematic Review,10.1109/tvcg.2019.2963018,True
-IEEE VIS journal (TVCG),TVCG,2021,Vis-a-Vis: Visual Exploration of Visualization Source Code Evolution,10.1109/tvcg.2019.2963651,False
-IEEE VIS journal (TVCG),TVCG,2021,VRIA: A Web-Based Framework for Creating Immersive Analytics Experiences,10.1109/tvcg.2020.2965109,False
+IEEE VIS journal (TVCG),TVCG,2019,Phoenixmap: An Abstract Approach to Visualize 2D Spatial Distributions,10.1109/tvcg.2019.2945960,True
+IEEE VIS journal (TVCG),TVCG,2019,ProReveal: Progressive Visual Analytics With Safeguards,10.1109/tvcg.2019.2962404,True
+IEEE VIS journal (TVCG),TVCG,2019,Visualization of Blockchain Data: A Systematic Review,10.1109/tvcg.2019.2963018,True
+IEEE VIS journal (TVCG),TVCG,2019,Vis-a-Vis: Visual Exploration of Visualization Source Code Evolution,10.1109/tvcg.2019.2963651,False
+IEEE VIS journal (TVCG),TVCG,2020,VRIA: A Web-Based Framework for Creating Immersive Analytics Experiences,10.1109/tvcg.2020.2965109,False
 IEEE VIS journal (TVCG),TVCG,2021,Nano for the Public: An Exploranation Perspective,10.1109/mcg.2020.2973120,False
-IEEE VIS journal (TVCG),TVCG,2021,HyperLabels: Browsing of Dense and Hierarchical Molecular 3D Models,10.1109/tvcg.2020.2975583,False
-IEEE VIS journal (TVCG),TVCG,2021,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,True
-IEEE VIS journal (TVCG),TVCG,2021,Interweaving Multimodal Interaction With Flexible Unit Visualizations for Data Exploration,10.1109/tvcg.2020.2978050,True
+IEEE VIS journal (TVCG),TVCG,2020,HyperLabels: Browsing of Dense and Hierarchical Molecular 3D Models,10.1109/tvcg.2020.2975583,False
+IEEE VIS journal (TVCG),TVCG,2020,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,True
+IEEE VIS journal (TVCG),TVCG,2020,Interweaving Multimodal Interaction With Flexible Unit Visualizations for Data Exploration,10.1109/tvcg.2020.2978050,True
 IEEE VIS journal (TVCG),TVCG,2021,Many Views Are Not Enough: Designing for Synoptic Insights in Cultural Collections,10.1109/mcg.2020.2985368,False
-IEEE VIS journal (TVCG),TVCG,2021,DPVis: Visual Analytics With Hidden Markov Models for Disease Progression Pathways,10.1109/tvcg.2020.2985689,True
-IEEE VIS journal (TVCG),TVCG,2021,t-viSNE: Interactive Assessment and Interpretation of t-SNE Projections,10.1109/tvcg.2020.2986996,True
-IEEE VIS journal (TVCG),TVCG,2021,Visual Analysis of Class Separations With Locally Linear Segments,10.1109/tvcg.2020.3011155,True
-IEEE VIS journal (TVCG),TVCG,2021,Touch and Beyond: Comparing Physical and Virtual Reality Visualizations,10.1109/tvcg.2020.3023336,True
+IEEE VIS journal (TVCG),TVCG,2020,DPVis: Visual Analytics With Hidden Markov Models for Disease Progression Pathways,10.1109/tvcg.2020.2985689,True
+IEEE VIS journal (TVCG),TVCG,2020,t-viSNE: Interactive Assessment and Interpretation of t-SNE Projections,10.1109/tvcg.2020.2986996,True
+IEEE VIS journal (TVCG),TVCG,2020,Visual Analysis of Class Separations With Locally Linear Segments,10.1109/tvcg.2020.3011155,True
+IEEE VIS journal (TVCG),TVCG,2020,Touch and Beyond: Comparing Physical and Virtual Reality Visualizations,10.1109/tvcg.2020.3023336,True
 IEEE VIS journal (TVCG),TVCG,2021,Narrative Physicalization: Supporting Interactive Engagement With Personal Data,10.1109/mcg.2020.3025078,False
 IEEE VIS journal (TVCG),TVCG,2021,Data Clothing and BigBarChart: Designing Physical Data Reports on Indoor Pollutants for Individuals and Communities,10.1109/mcg.2020.3025322,False
-IEEE VIS journal (TVCG),TVCG,2021,Imma Sort by Two or More Attributes With Interpretable Monotonic Multi-Attribute Sorting,10.1109/tvcg.2020.3043487,False
-IEEE VIS journal (TVCG),TVCG,2021,embComp: Visual Interactive Comparison of Vector Embeddings,10.1109/tvcg.2020.3045918,False
+IEEE VIS journal (TVCG),TVCG,2020,Imma Sort by Two or More Attributes With Interpretable Monotonic Multi-Attribute Sorting,10.1109/tvcg.2020.3043487,False
+IEEE VIS journal (TVCG),TVCG,2020,embComp: Visual Interactive Comparison of Vector Embeddings,10.1109/tvcg.2020.3045918,False
 IEEE VIS journal (TVCG),TVCG,2021,Affective Congruence in Visualization Design: Influences on Reading Categorical Maps,10.1109/tvcg.2021.3050118,True
 IEEE VIS journal (TVCG),TVCG,2021,Impact of Cognitive Biases on Progressive Visualization,10.1109/tvcg.2021.3051013,True
 IEEE VIS journal (TVCG),TVCG,2021,DimLift: Interactive Hierarchical Data Exploration Through Dimensional Bundling,10.1109/tvcg.2021.3057519,True

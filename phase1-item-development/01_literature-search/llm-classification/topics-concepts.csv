@@ -1,0 +1,95 @@
+item,topic,concept,statement
+P0-1,Accessibility,__,OPTIONAL for people requiring assistive techonologies -  I consider this system has accessibility issues.
+P0-125,Attractiveness,__,This system is attractive for me.
+P0-6,Clarity,Layout,I find the visual layout of the system clear.
+P0-7,Clarity,Overall design,I find the overall design of the system visually appealing
+P0-5,Clarity,Visual simplicity,I find the visual representations too complex for me.
+P0-10,Collaboration,__,I can easily collaborate with others using this system.
+P0-9,Collaboration,Shareable,I can easily share the analysis results of this system with others.
+P0-12,Dependability,Consistency,The system offers a consistent way of interacting with the data.
+P0-12-A,Dependability,Consistency,The data representations are consistent with how I think about the data
+P2-01,Dependability,Control,I feel in control when using the system
+P2-03,Dependability,Error recovery,The system helped me to overcome any problems I have had in using it
+P0-45-A,Dependability,Predictability,The system understood what I wanted to do and reacted to my input appropriately.
+P0-15,Dependability,Robustness,I did not encounter any bugs or system failures that hindered my data analysis.
+P0-19,Ease of learning,__,I found it easy to learn to use the system.
+P0-18,Ease of learning,Documentation,OPTIONAL The system provided useful help for learning to use it
+P0-24,Ease of learning,Easy / hard to discover feature,I found the system's features intuitive to discover.
+P0-22,Ease of learning,Memorability,I can easily remember how to use the system.
+P0-22-A,Ease of learning,Memorability,I can easily remember how to read the visualizations in the system
+P2-04,Ease of learning,Prerequisites to proficiency,I needed to learn a lot of things before I could get going with this system
+P0-23,Ease of learning,Time to proficiency,I learned to use this system quickly.
+P0-26,Ease of use,__,I find it easy to use this system.
+P0-25,Ease of use,Simple interaction,I find it simple to interact with the data in the system.
+P2-14,Efficiency,Effort,Using the system is effortless for me.
+P2-07,Efficiency,Mental effort / Cognitive load,"I needed a lot of mental and perceptual activity to use this system (e.g., thinking, deciding, calculating, remembering, looking, searching  etr.)"
+P0-27,Efficiency,Number of steps,I can complete my essential tasks efficiently.
+P0-28,Efficiency,Number of steps,I can perform my tasks with a minimal number of actions.
+P0-31,Efficiency,Runtime performance,I have not experienced latency issues with the system.
+P0-33,Efficiency,Runtime performance,I find the system's response time satisfactory.
+P2-13,Efficiency,Time,It saves me time when I use the system.
+P2-02,Flexibility,Adaptability,I can use the system in my own way.
+P2-07,Flexibility,Adaptability,Experienced and inexperienced users’ needs are taken into consideratio
+P0-45,Flexibility,Expressiveness,The system provides rich interaction functionalities to express my analysis goals.
+P0-39,Flexibility,Extensibility,I find the system provides adequate customization options to fit my data analysis needs
+P0-37,Flexibility,External Interoperability,I find the system integrates well into my overall data analysis workflow.
+P0-41,Flexibility,Internal Interoperability,The system’s different components work seamlessly together
+P0-44,Flexibility,Internationalization,OPTIONAL - I have used the multilingual features of this system and have found them consistent and reliable.
+P0-46,Flexibility,Portability,OPTIONAL - I have used the system on different devices and found the experience seamless between the devices.
+P0-36,Flexibility,Responsiveness,OPTIONAL- I have used the system on different devices and found the layout equally effective between the devices.
+P0-42,Flexibility,Specialization/generalization,OPTIONAL - I find the features are tailored to the specific needs of my analysis domain.
+P0-111,Flexibility,Specialization/generalization,DISCUSS
+P0-54,Fluidity,Intuitive workflow,I find it intuitive to interact with the system.
+P0-52,Fluidity,Sense of flow,The system helps me to focus on my tasks.
+P0-49,Fluidity,Smooth workflow,I find the system supports a smooth workflow.
+P0-49-B,Fluidity,Smooth workflow,I find the system provides a smooth interaction flow.
+P0-57,Insightfulness,Knowledge discovery,I find the system helps me to gain knowledge  about the data.
+P0-97,Insightfulness,Knowledge discovery,I find I can easily retrieve information from data.
+P0-4-A,Involvement,Engagement,"I would use this system frequently, if I had a reason to."
+P0-4-A,Involvement,Engagement,"When I use the system, I feal absorved to the extent that I am not aware of my surrondings."
+P0-62,Involvement,Engagement,I find the system encourages me to further explore my data.
+P0-62-A,Involvement,Engagement,The system motivates me to interact with the visualization and manipulate the data.
+P0-62-C,Involvement,Engagement,The system facilitates to form and evaluate hypotheses about my data.
+P2-08,Involvement,Interest,The system is interesting for me to use
+P2-08,Involvement,Interest,The features or interactions provided in this system were interesting to me.
+P0-65,Novelty,__,I find using this system inspires me to consider novel data processing workflows.
+P0-64,Novelty,Creativity,I find using this system encourages creative and critical thinking.
+P0-4,Pleasure,Enjoyment,"I would use this system frequently, if I had a reason to."
+P0-60,Pleasure,Enjoyment,I enjoyed using this system.
+P0-66,Pleasure,Enjoyment,I have fun when I’m using the system
+P0-68,Repeatability,Reproduction of analysis,"I find the system consistent, in that the same actions lead to the same outcomes."
+P0-71,Repeatability,Transferability,I can apply what I learned about using this system across different datasets.
+P0-67,Repeatability,Undo and redo,I felt that I could safely engage in a trial and error analysis process.
+P0-72,Satisfaction,__,I feel satisfied with how the system works and what it produces.
+P0-73,Satisfaction,Rewarding,I feel rewarded when using this system
+P2-15,Satisfaction,Tension,I feel tense when using this system
+P0-74,Satisfaction,"Time pressure, Frustration",I feel frustrated when using this system
+P0-74-A,Satisfaction,"Time pressure, Frustration",I feel tired after using this system.
+P0-79,Scalability,Data processing scalability,I think the system handles increasing amounts of data well.
+P0-83,Stimulation,Arousing / soothing,The experience was stimulating in a way that supported my thinking.
+P0-84,Trust,Confidence,I feel confident that I am using the system correctly.
+P1-01,Trust,Feeling of safety,Using the tool feels safe.
+P0-81,Trust,Privacy,I trust the system with the privacy of my data.
+P1-02,Trust,Reliability,The system worked reliably
+P1-03,Trust,Transparency,It is transparent to me how the system treats my data.
+P1-04,Trust,Trust in the system,I can trust the system with my data.
+P1-05,Trust,Trustworthiness of content,I can trust the insights I generte with the tool
+P1-06,Trust,Trustworthiness of content,The visualizations provided by the system are accurate represetations of my data.
+P0-86,Understandability,Self-explaining,I find the system self-explanatory
+P0-87,Understandability,Simplicity of understanding,I find this system simple to use.
+P0-88,Understandability,Simplicity of understanding,I find the system simple to understand.
+P0-89,Understandability,Simplicity of understanding,I find the visual representations simple to understand.
+P0-29,Usefulness,Fulfillment of a need,The system provides useful information to help me accomplish my tasks.
+P0-14,Usefulness,Task acomplishment,I can perform all the steps of my data analysis with this system.
+P0-30,Usefulness,Task acomplishment,I find the system effective for my task.
+P0-92,User assistance,Guidance,The system provides me with effective guidance to perform my tasks.
+P2-09,User assistance,Support,The system keeps me informed of any automated steps it is performing
+P2-10,User assistance,Support,I found potential error messages to be helpful
+P0-95,Value,Value added,I find this system valuable.
+P2-11,Visualization task,Coordinated View,The system allowed me to look at my data in multiple different ways
+P0-96,Visualization task,Coordinated View,I find the system facilitates establishing connections between multiple visualizations.
+P2-05,Visualization task,Data features,I find data features (...) visible in the visualizations provided by the system
+P2-05,Visualization task,Data reading,I can easily identify relevant information in the visualizations provided by the system
+P0-97-A,Visualization task,Navigation,I can easily navigate between visualizations.
+P2-12,Visualization task,Overview/detail,I was able to closely analyze my data
+P0-98,Visualization task,Visual representation,I find the visual representations provided by the system appropriate

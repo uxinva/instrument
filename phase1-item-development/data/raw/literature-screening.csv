@@ -234,72 +234,72 @@ BELIV,BELIV,2016,Information Visualization Heuristics in Practical Expert Evalua
 BELIV,BELIV,2016,Cognitive Stages in Visual Data Exploration,10.1145/2993901.2993902,included,,5
 BELIV,BELIV,2018,Reflecting on the Evaluation of Visualization Authoring Systems Position Paper,10.1109/beliv.2018.8634297,meta paper,No assessment/evaluation of UX or usability was conducted.,
 BELIV,BELIV,2018,Towards Characterizing Domain Experts as a User Group,10.1109/beliv.2018.8634026,meta paper,,
-IEEE VIS journal (TVCG),Vis,2021,CARTOLABE: A Web-Based Scalable Visualization of Large Document Collections,10.1109/mcg.2020.3033401,included,,7
-IEEE VIS journal (TVCG),Vis,2021,Activity Worksheets for Teaching and Learning Data Visualization,10.1109/mcg.2021.3115396,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),Vis,2022,Interpretable Anomaly Detection in Event Sequences via Sequence Matching and Visual Comparison,10.1109/tvcg.2021.3093585,excluded,The study involve the feedback of five or less participants.,
-IEEE VIS journal (TVCG),Vis,2022,DeHumor: Visual Analytics for Decomposing Humor,10.1109/tvcg.2021.3097709,excluded,The study involve the feedback of five or less participants.,4
-IEEE VIS journal (TVCG),Vis,2022,A Survey of Perception-Based Visualization Studies by Task,10.1109/tvcg.2021.3098240,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),Vis,2022,Outcome-Explorer: A Causality Guided Interactive Visual Interface for Interpretable Algorithmic Decision Making,10.1109/tvcg.2021.3102051,included,,21
-IEEE VIS journal (TVCG),Vis,2022,A Survey on ML4VIS: Applying Machine Learning Advances to Data Visualization,10.1109/tvcg.2021.3106142,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),Vis,2022,FeatureEnVi: Visual Analytics for Feature Engineering Using Stepwise Selection and Semi-Automatic Extraction Approaches,10.1109/tvcg.2022.3141040,excluded,The study involve the feedback of five or less participants.,
-IEEE VIS journal (TVCG),Vis,2022,Visualizing Graph Neural Networks With CorGIE: Corresponding a Graph to Its Embedding,10.1109/tvcg.2022.3148197,excluded,The study involve the feedback of five or less participants.,5
-IEEE VIS journal (TVCG),Vis,2022,Situated Visual Analysis and Live Monitoring for Manufacturing,10.1109/mcg.2022.3157961,excluded,The study involve the feedback of five or less participants.,4
-IEEE VIS journal (TVCG),Vis,2022,Diagnosing Ensemble Few-Shot Classifiers,10.1109/tvcg.2022.3182488,included,,6
-IEEE VIS journal (TVCG),Vis,2022,A Unified Understanding of Deep NLP Models for Text Classification,10.1109/tvcg.2022.3184186,excluded,The study involve the feedback of five or less participants.,5
-IEEE VIS journal (TVCG),Vis,2023,Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations,10.1109/tvcg.2021.3119212,included,,14
-IEEE VIS journal (TVCG),Vis,2023,Labeling Out-of-View Objects in Immersive Analytics to Support Situated Visual Searching,10.1109/tvcg.2021.3133511,included,,15
-IEEE VIS journal (TVCG),Vis,2023,Visualizing Ensemble Predictions of Music Mood,10.1109/tvcg.2022.3209379,included,,6
-IEEE VIS journal (TVCG),Vis,2022,GNNLens: A Visual Analytics Approach for Prediction Error Diagnosis of Graph Neural Networks,10.1145/2442576.2442589,included,,12
-IEEE VIS journal (TVCG),Vis,2022,Visual Exploration of Relationships and Structure in Low-Dimensional Embeddings,10.1109/tvcg.2022.3156760,excluded,The study involve the feedback of five or less participants.,2
-IEEE VIS journal (TVCG),Vis,2022,SD 2 : Slicing and Dicing Scholarly Data for Interactive Evaluation of Academic Performance,10.1109/tvcg.2022.3163727,included,,10
-IEEE VIS journal (TVCG),Vis,2022,EpiMob: Interactive Visual Analytics of Citywide Human Mobility Restrictions for Epidemic Control,10.1145/2669557.2669560,excluded,The study involve the feedback of five or less participants.,3
-IEEE VIS journal (TVCG),Vis,2022,GestureLens: Visual Analysis of Gestures in Presentation Videos,10.1109/tvcg.2022.3169175,excluded,The study involve the feedback of five or less participants.,4
-IEEE VIS journal (TVCG),Vis,2022,ClinicalPath: a Visualization tool to Improve the Evaluation of Electronic Health Records in Clinical Decision-Making,10.1109/tvcg.2022.3175626,included,,15
-IEEE VIS journal (TVCG),TVCG,2021,Model-Driven Design for the Visual Analysis of Heterogeneous Data,10.1109/tvcg.2011.108,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,Empirical Studies in Information Visualization: Seven Scenarios,10.1109/tvcg.2011.279,meta paper,,
-IEEE VIS journal (TVCG),TVCG,2021,The Five Ws for Information Visualization with Application to Healthcare Informatics,10.1109/tvcg.2013.89,included,,8
-IEEE VIS journal (TVCG),TVCG,2021,ThemeDelta: Dynamic Segmentations over Temporal Topic Models,10.1109/tvcg.2014.2388208,excluded,The study involve the feedback of five or less participants.,3
+IEEE VIS journal (TVCG),TVCG,2021,CARTOLABE: A Web-Based Scalable Visualization of Large Document Collections,10.1109/mcg.2020.3033401,included,,7
+IEEE VIS journal (TVCG),TVCG,2021,Activity Worksheets for Teaching and Learning Data Visualization,10.1109/mcg.2021.3115396,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,Interpretable Anomaly Detection in Event Sequences via Sequence Matching and Visual Comparison,10.1109/tvcg.2021.3093585,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2021,DeHumor: Visual Analytics for Decomposing Humor,10.1109/tvcg.2021.3097709,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),TVCG,2021,A Survey of Perception-Based Visualization Studies by Task,10.1109/tvcg.2021.3098240,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2021,Outcome-Explorer: A Causality Guided Interactive Visual Interface for Interpretable Algorithmic Decision Making,10.1109/tvcg.2021.3102051,included,,21
+IEEE VIS journal (TVCG),TVCG,2021,A Survey on ML4VIS: Applying Machine Learning Advances to Data Visualization,10.1109/tvcg.2021.3106142,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2022,FeatureEnVi: Visual Analytics for Feature Engineering Using Stepwise Selection and Semi-Automatic Extraction Approaches,10.1109/tvcg.2022.3141040,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2022,Visualizing Graph Neural Networks With CorGIE: Corresponding a Graph to Its Embedding,10.1109/tvcg.2022.3148197,excluded,The study involve the feedback of five or less participants.,5
+IEEE VIS journal (TVCG),TVCG,2022,Situated Visual Analysis and Live Monitoring for Manufacturing,10.1109/mcg.2022.3157961,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),TVCG,2022,Diagnosing Ensemble Few-Shot Classifiers,10.1109/tvcg.2022.3182488,included,,6
+IEEE VIS journal (TVCG),TVCG,2022,A Unified Understanding of Deep NLP Models for Text Classification,10.1109/tvcg.2022.3184186,excluded,The study involve the feedback of five or less participants.,5
+IEEE VIS journal (TVCG),TVCG,2021,Fuzzy Spreadsheet: Understanding and Exploring Uncertainties in Tabular Calculations,10.1109/tvcg.2021.3119212,included,,14
+IEEE VIS journal (TVCG),TVCG,2021,Labeling Out-of-View Objects in Immersive Analytics to Support Situated Visual Searching,10.1109/tvcg.2021.3133511,included,,15
+IEEE VIS journal (TVCG),TVCG,2022,Visualizing Ensemble Predictions of Music Mood,10.1109/tvcg.2022.3209379,included,,6
+IEEE VIS journal (TVCG),TVCG,2022,GNNLens: A Visual Analytics Approach for Prediction Error Diagnosis of Graph Neural Networks,10.1145/2442576.2442589,included,,12
+IEEE VIS journal (TVCG),TVCG,2022,Visual Exploration of Relationships and Structure in Low-Dimensional Embeddings,10.1109/tvcg.2022.3156760,excluded,The study involve the feedback of five or less participants.,2
+IEEE VIS journal (TVCG),TVCG,2022,SD 2 : Slicing and Dicing Scholarly Data for Interactive Evaluation of Academic Performance,10.1109/tvcg.2022.3163727,included,,10
+IEEE VIS journal (TVCG),TVCG,2022,EpiMob: Interactive Visual Analytics of Citywide Human Mobility Restrictions for Epidemic Control,10.1145/2669557.2669560,excluded,The study involve the feedback of five or less participants.,3
+IEEE VIS journal (TVCG),TVCG,2022,GestureLens: Visual Analysis of Gestures in Presentation Videos,10.1109/tvcg.2022.3169175,excluded,The study involve the feedback of five or less participants.,4
+IEEE VIS journal (TVCG),TVCG,2022,ClinicalPath: a Visualization tool to Improve the Evaluation of Electronic Health Records in Clinical Decision-Making,10.1109/tvcg.2022.3175626,included,,15
+IEEE VIS journal (TVCG),TVCG,2011,Model-Driven Design for the Visual Analysis of Heterogeneous Data,10.1109/tvcg.2011.108,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2011,Empirical Studies in Information Visualization: Seven Scenarios,10.1109/tvcg.2011.279,meta paper,,
+IEEE VIS journal (TVCG),TVCG,2013,The Five Ws for Information Visualization with Application to Healthcare Informatics,10.1109/tvcg.2013.89,included,,8
+IEEE VIS journal (TVCG),TVCG,2014,ThemeDelta: Dynamic Segmentations over Temporal Topic Models,10.1109/tvcg.2014.2388208,excluded,The study involve the feedback of five or less participants.,3
 IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics for Early-Phase Complex Engineered System Design Support,,included,,
-IEEE VIS journal (TVCG),TVCG,2021,UnTangle Map: Visual Analysis of Probabilistic Multi-Label Data,10.1109/tvcg.2015.2424878,included,,10
-IEEE VIS journal (TVCG),TVCG,2021,Comparative Local Quality Assessment of 3D Medical Image Segmentations with Focus on Statistical Shape Model-Based Algorithms,10.1109/tvcg.2015.2501813,excluded,The study involve the feedback of five or less participants.,2
-IEEE VIS journal (TVCG),TVCG,2021,PeakVizor: Visual Analytics of Peaks in Video Clickstreams from Massive Open Online Courses,10.1109/tvcg.2015.2505305,included,,12
-IEEE VIS journal (TVCG),TVCG,2021,The Elicitation Interview Technique: Capturing People's Experiences of Data Representations,10.1109/tvcg.2015.2511718,included,,10
-IEEE VIS journal (TVCG),TVCG,2021,Analyzing Eye-Tracking Information in Visualization and Data Space: From Where on the Screen to What on the Screen,10.1109/tvcg.2016.2535340,excluded,No assessment/evaluation of UX or usability was conducted.,9
-IEEE VIS journal (TVCG),TVCG,2021,Validation of SplitVectors Encoding for Quantitative Visualization of Large-Magnitude-Range Vector Fields,10.1109/tvcg.2016.2539949,included,,20
-IEEE VIS journal (TVCG),TVCG,2021,RCLens: Interactive Rare Category Exploration and Identification,10.1109/tvcg.2017.2711030,excluded,The study involve the feedback of five or less participants.,
-IEEE VIS journal (TVCG),TVCG,2021,Keshif: Rapid and Expressive Tabular Data Exploration for Novices,10.1109/tvcg.2017.2723393,included,,6
-IEEE VIS journal (TVCG),TVCG,2021,A Vector Field Design Approach to Animated Transitions,10.1109/tvcg.2017.2750689,included,,24
+IEEE VIS journal (TVCG),TVCG,2015,UnTangle Map: Visual Analysis of Probabilistic Multi-Label Data,10.1109/tvcg.2015.2424878,included,,10
+IEEE VIS journal (TVCG),TVCG,2015,Comparative Local Quality Assessment of 3D Medical Image Segmentations with Focus on Statistical Shape Model-Based Algorithms,10.1109/tvcg.2015.2501813,excluded,The study involve the feedback of five or less participants.,2
+IEEE VIS journal (TVCG),TVCG,2015,PeakVizor: Visual Analytics of Peaks in Video Clickstreams from Massive Open Online Courses,10.1109/tvcg.2015.2505305,included,,12
+IEEE VIS journal (TVCG),TVCG,2015,The Elicitation Interview Technique: Capturing People's Experiences of Data Representations,10.1109/tvcg.2015.2511718,included,,10
+IEEE VIS journal (TVCG),TVCG,2016,Analyzing Eye-Tracking Information in Visualization and Data Space: From Where on the Screen to What on the Screen,10.1109/tvcg.2016.2535340,excluded,No assessment/evaluation of UX or usability was conducted.,9
+IEEE VIS journal (TVCG),TVCG,2016,Validation of SplitVectors Encoding for Quantitative Visualization of Large-Magnitude-Range Vector Fields,10.1109/tvcg.2016.2539949,included,,20
+IEEE VIS journal (TVCG),TVCG,2017,RCLens: Interactive Rare Category Exploration and Identification,10.1109/tvcg.2017.2711030,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2017,Keshif: Rapid and Expressive Tabular Data Exploration for Novices,10.1109/tvcg.2017.2723393,included,,6
+IEEE VIS journal (TVCG),TVCG,2017,A Vector Field Design Approach to Animated Transitions,10.1109/tvcg.2017.2750689,included,,24
 IEEE VIS journal (TVCG),TVCG,2021,Urban Space Explorer: A Visual Analytics System for Urban Planning,10.1109/mcg.2017.3621223,included,,21
-IEEE VIS journal (TVCG),TVCG,2021,StreamExplorer: A Multi-Stage System for Visually Exploring Events in Social Streams,10.1109/tvcg.2017.2764459,included,,13
-IEEE VIS journal (TVCG),TVCG,2021,Exploration Strategies for Discovery of Interactivity in Visualizations,10.1109/tvcg.2018.2802520,included,,24
-IEEE VIS journal (TVCG),TVCG,2021,KAVAGait: Knowledge-Assisted Visual Analytics for Clinical Gait Analysis,10.1109/tvcg.2017.2785271,included,,6
-IEEE VIS journal (TVCG),TVCG,2021,Exploring Variability within Ensembles of Decadal Climate Predictions,10.1109/tvcg.2018.2810919,excluded,The study involve the feedback of five or less participants.,
-IEEE VIS journal (TVCG),TVCG,2021,Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges,10.1109/tvcg.2018.2830759,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,Visual Analytics in Deep Learning: An Interrogative Survey for the Next Frontiers,10.1109/tvcg.2018.2843369,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,COPE: Interactive Exploration of Co-Occurrence Patterns in Spatial Time Series,10.1109/tvcg.2018.2851227,included,,12
-IEEE VIS journal (TVCG),TVCG,2021,Visualization and Visual Analysis of Ensemble Data: A Survey,10.1109/tvcg.2018.2853721,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,The Effect of Edge Bundling and Seriation on Sensemaking of Biclusters in Bipartite Graphs,10.1109/tvcg.2018.2861397,included,,20
-IEEE VIS journal (TVCG),TVCG,2021,Commercial Visual Analytics Systems-Advances in the Big Data Analytics Field,10.1109/tvcg.2018.2859973,included,,
-IEEE VIS journal (TVCG),TVCG,2021,Topic-Based Exploration and Embedded Visualizations for Research Idea Generation,10.1109/tvcg.2018.2873011,included,,9
-IEEE VIS journal (TVCG),TVCG,2021,ScatterNet: A Deep Subjective Similarity Model for Visual Analysis of Scatterplots,10.1109/tvcg.2018.2875702,included,,40
-IEEE VIS journal (TVCG),TVCG,2021,Semantics-Space-Time Cube: A Conceptual Framework for Systematic Analysis of Texts in Space and Time,10.1109/tvcg.2018.2882449,excluded,The study involve the feedback of five or less participants.,1
-IEEE VIS journal (TVCG),TVCG,2021,MARVisT: Authoring Glyph-Based Visualization in Mobile Augmented Reality,10.1109/tvcg.2019.2892415,included,,14
-IEEE VIS journal (TVCG),TVCG,2021,LDA Ensembles for Interactive Exploration and Categorization of Behaviors,10.1109/tvcg.2019.2904069,excluded,The study involve the feedback of five or less participants.,
-IEEE VIS journal (TVCG),TVCG,2021,Eiffel: Evolutionary Flow Map for Influence Graph Visualization,10.1109/tvcg.2019.2906900,included,,24
+IEEE VIS journal (TVCG),TVCG,2017,StreamExplorer: A Multi-Stage System for Visually Exploring Events in Social Streams,10.1109/tvcg.2017.2764459,included,,13
+IEEE VIS journal (TVCG),TVCG,2018,Exploration Strategies for Discovery of Interactivity in Visualizations,10.1109/tvcg.2018.2802520,included,,24
+IEEE VIS journal (TVCG),TVCG,2017,KAVAGait: Knowledge-Assisted Visual Analytics for Clinical Gait Analysis,10.1109/tvcg.2017.2785271,included,,6
+IEEE VIS journal (TVCG),TVCG,2018,Exploring Variability within Ensembles of Decadal Climate Predictions,10.1109/tvcg.2018.2810919,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2018,Visualization of Cultural Heritage Collection Data: State of the Art and Future Challenges,10.1109/tvcg.2018.2830759,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2018,Visual Analytics in Deep Learning: An Interrogative Survey for the Next Frontiers,10.1109/tvcg.2018.2843369,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2018,COPE: Interactive Exploration of Co-Occurrence Patterns in Spatial Time Series,10.1109/tvcg.2018.2851227,included,,12
+IEEE VIS journal (TVCG),TVCG,2018,Visualization and Visual Analysis of Ensemble Data: A Survey,10.1109/tvcg.2018.2853721,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2018,The Effect of Edge Bundling and Seriation on Sensemaking of Biclusters in Bipartite Graphs,10.1109/tvcg.2018.2861397,included,,20
+IEEE VIS journal (TVCG),TVCG,2018,Commercial Visual Analytics Systems-Advances in the Big Data Analytics Field,10.1109/tvcg.2018.2859973,included,,
+IEEE VIS journal (TVCG),TVCG,2018,Topic-Based Exploration and Embedded Visualizations for Research Idea Generation,10.1109/tvcg.2018.2873011,included,,9
+IEEE VIS journal (TVCG),TVCG,2018,ScatterNet: A Deep Subjective Similarity Model for Visual Analysis of Scatterplots,10.1109/tvcg.2018.2875702,included,,40
+IEEE VIS journal (TVCG),TVCG,2018,Semantics-Space-Time Cube: A Conceptual Framework for Systematic Analysis of Texts in Space and Time,10.1109/tvcg.2018.2882449,excluded,The study involve the feedback of five or less participants.,1
+IEEE VIS journal (TVCG),TVCG,2019,MARVisT: Authoring Glyph-Based Visualization in Mobile Augmented Reality,10.1109/tvcg.2019.2892415,included,,14
+IEEE VIS journal (TVCG),TVCG,2019,LDA Ensembles for Interactive Exploration and Categorization of Behaviors,10.1109/tvcg.2019.2904069,excluded,The study involve the feedback of five or less participants.,
+IEEE VIS journal (TVCG),TVCG,2019,Eiffel: Evolutionary Flow Map for Influence Graph Visualization,10.1109/tvcg.2019.2906900,included,,24
 IEEE VIS journal (TVCG),TVCG,2021,QuteVis: Visually Studying Transportation Patterns Using Multisketch Query of Joint Traffic Situations,10.1109/mcg.2019.2911230,included,,
 IEEE VIS journal (TVCG),TVCG,2021,Evaluating the Readability of Force Directed Graph Layouts: A Deep Learning Approach,10.1109/mcg.2018.2881501,excluded,The study did not involve users.,
 IEEE VIS journal (TVCG),TVCG,2021,Personalized Sketch-Based Brushing in Scatterplots,10.1109/mcg.2018.2881502,included,,8
-IEEE VIS journal (TVCG),TVCG,2021,MineTime Insight: Visualizing Meeting Habits to Promote Informed Scheduling Decisions,10.1109/tvcg.2019.2941208,included,,65
+IEEE VIS journal (TVCG),TVCG,2019,MineTime Insight: Visualizing Meeting Habits to Promote Informed Scheduling Decisions,10.1109/tvcg.2019.2941208,included,,65
 IEEE VIS journal (TVCG),TVCG,2021,Capturing and Visualizing Provenance From Data Wrangling,10.1109/mcg.2019.2941856,included,,6
-IEEE VIS journal (TVCG),TVCG,2021,Phoenixmap: An Abstract Approach to Visualize 2D Spatial Distributions,10.1109/tvcg.2019.2945960,included,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,ProReveal: Progressive Visual Analytics With Safeguards,10.1109/tvcg.2019.2962404,included,,14
-IEEE VIS journal (TVCG),TVCG,2021,Visualization of Blockchain Data: A Systematic Review,10.1109/tvcg.2019.2963018,excluded,No assessment/evaluation of UX or usability was conducted.,
-IEEE VIS journal (TVCG),TVCG,2021,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,included,,14
-IEEE VIS journal (TVCG),TVCG,2021,Interweaving Multimodal Interaction With Flexible Unit Visualizations for Data Exploration,10.1109/tvcg.2020.2978050,included,,6
-IEEE VIS journal (TVCG),TVCG,2021,DPVis: Visual Analytics With Hidden Markov Models for Disease Progression Pathways,10.1109/tvcg.2020.2985689,included,,9
-IEEE VIS journal (TVCG),TVCG,2021,t-viSNE: Interactive Assessment and Interpretation of t-SNE Projections,10.1109/tvcg.2020.2986996,included,,28
-IEEE VIS journal (TVCG),TVCG,2021,Visual Analysis of Class Separations With Locally Linear Segments,10.1109/tvcg.2020.3011155,excluded,The study involve the feedback of five or less participants.,1
-IEEE VIS journal (TVCG),TVCG,2021,Touch and Beyond: Comparing Physical and Virtual Reality Visualizations,10.1109/tvcg.2020.3023336,excluded,"The experience was evaluated in a specific type of display (large display, mobile)",
+IEEE VIS journal (TVCG),TVCG,2019,Phoenixmap: An Abstract Approach to Visualize 2D Spatial Distributions,10.1109/tvcg.2019.2945960,included,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2019,ProReveal: Progressive Visual Analytics With Safeguards,10.1109/tvcg.2019.2962404,included,,14
+IEEE VIS journal (TVCG),TVCG,2019,Visualization of Blockchain Data: A Systematic Review,10.1109/tvcg.2019.2963018,excluded,No assessment/evaluation of UX or usability was conducted.,
+IEEE VIS journal (TVCG),TVCG,2020,Characterizing the Quality of Insight by Interactions: A Case Study,10.1109/tvcg.2020.2977634,included,,14
+IEEE VIS journal (TVCG),TVCG,2020,Interweaving Multimodal Interaction With Flexible Unit Visualizations for Data Exploration,10.1109/tvcg.2020.2978050,included,,6
+IEEE VIS journal (TVCG),TVCG,2020,DPVis: Visual Analytics With Hidden Markov Models for Disease Progression Pathways,10.1109/tvcg.2020.2985689,included,,9
+IEEE VIS journal (TVCG),TVCG,2020,t-viSNE: Interactive Assessment and Interpretation of t-SNE Projections,10.1109/tvcg.2020.2986996,included,,28
+IEEE VIS journal (TVCG),TVCG,2020,Visual Analysis of Class Separations With Locally Linear Segments,10.1109/tvcg.2020.3011155,excluded,The study involve the feedback of five or less participants.,1
+IEEE VIS journal (TVCG),TVCG,2020,Touch and Beyond: Comparing Physical and Virtual Reality Visualizations,10.1109/tvcg.2020.3023336,excluded,"The experience was evaluated in a specific type of display (large display, mobile)",
 IEEE VIS journal (TVCG),TVCG,2021,Affective Congruence in Visualization Design: Influences on Reading Categorical Maps,10.1109/tvcg.2021.3050118,included,,200
 IEEE VIS journal (TVCG),TVCG,2021,Impact of Cognitive Biases on Progressive Visualization,10.1109/tvcg.2021.3051013,included,,
 IEEE VIS journal (TVCG),TVCG,2021,DimLift: Interactive Hierarchical Data Exploration Through Dimensional Bundling,10.1109/tvcg.2021.3057519,excluded,The study involve the feedback of five or less participants.,2
