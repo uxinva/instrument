@@ -6,7 +6,10 @@ Reads the records written by data/prepare_literature.py (data/raw/literature-*.c
     screening-summary.csv            per source: selected, screened, included, excluded, meta-papers, heuristics, not screened
     exclusion-criteria.csv           excluded papers per exclusion criterion
     calibration-agreement.csv        agreement of the researchers on the calibration sample
-    terms-by-theme.csv               term occurrences per theme and source (team table)
+    terms-by-theme.csv               the 2,072 extracted terms (input of the LLM classification) by the theme
+                                     coded during the extraction and by source (Table tab:literature-themes)
+    team-terms-by-theme.csv          the team table "TotalTermsByTheme" (2,600 theme labels recorded in
+                                     Nov 2024; not reproducible from the current sheets, not reported)
     p3-terms-by-source.csv           the 2,072 terms of pool P3 by the source they were extracted from
     table-literature-selection.tex   LaTeX table tab:literature-selection
     table-literature-exclusion.tex   LaTeX table tab:literature-exclusion
@@ -55,7 +58,7 @@ TERM_SOURCE = {"Vast Papers": "VAST", "Journal Papers": "IEEE VIS journal (TVCG)
 # 2026-11-30 when the last seven journal papers were screened (no. 61 included, no. 72-77: 4 excluded,
 # 2 included): 305 -> 312 decided, 172 -> 175 included, 120 -> 124 excluded.
 EXPECTED = {"screened VAST": 206, "screened BELIV": 29, "screened IEEE VIS journal (TVCG)": 77,
-            "decided": 312, "included": 175, "excluded": 124, "P3 terms": 2072, "theme occurrences": 2600,
+            "decided": 312, "included": 175, "excluded": 124, "P3 terms": 2072, "terms with text": 2013, "distinct terms": 1563,
             "BELIV mentioning VA": 29, "journal mentioning VA": 77}
 
 
@@ -121,22 +124,57 @@ def latex_exclusion(exc: pd.DataFrame, summ: pd.DataFrame) -> str:
     return "\n".join(lines)
 
 
-def latex_themes(th: pd.DataFrame) -> str:
-    th = th.sort_values("total", ascending=False)
-    cols = ["VAST", "BELIV", "IEEE VIS journal (TVCG)"]
+THEME_COLS = ["VAST", "IEEE VIS journal (TVCG)", "BELIV", "Meta-papers"]
+NO_THEME = "No theme recorded"
+
+
+def has_term(term: pd.Series) -> pd.Series:
+    """Rows of the LLM input that hold a term: 58 rows had an empty term cell and one (term 1519) the
+    column header "Extracted terms"; the LLM classified them as empty."""
+    t = term.fillna("").astype(str).str.strip()
+    return t.ne("") & t.str.lower().ne("extracted terms")
+
+
+def terms_by_theme(p3: pd.DataFrame, llm: pd.DataFrame, themes13: list[str]) -> pd.DataFrame:
+    """The 2,072 P3 terms by the theme coded during the extraction (as given to the LLM) and by source.
+    Labels that are not one of the 13 themes (empty, "Exclude", "Fac3", a header row) are grouped."""
+    m = p3.merge(llm[["term_id", "term", "original_theme"]], on="term_id", how="left")
+    m = m[has_term(m["term"])]
+    th = m["original_theme"].fillna("").str.strip()
+    norm = {t.strip().lower(): t.strip() for t in themes13}
+    m["theme"] = th.str.lower().map(norm).fillna(NO_THEME)
+    m["source"] = m["source_sheet"].map(TERM_SOURCE).fillna(m["source_sheet"])
+    out = m.pivot_table(index="theme", columns="source", values="term_id", aggfunc="size", fill_value=0)
+    out = out.reindex(columns=THEME_COLS, fill_value=0)
+    out["total"] = out.sum(axis=1)
+    order = out.drop(index=NO_THEME, errors="ignore").sort_values("total", ascending=False).index.tolist()
+    return out.reindex(order + ([NO_THEME] if NO_THEME in out.index else [])).rename_axis("theme").reset_index()
+
+
+def latex_themes(th: pd.DataFrame, n_distinct: int, n_rows: int) -> str:
     lines = [r"\begin{table}[tbp]", r"\centering",
-             r"\caption{Occurrences of the extracted terms per theme and source.}",
+             r"\caption{Terms extracted from the screened papers, by the theme coded during the extraction and by "
+             r"source. Each term was extracted together with the excerpt in which it appears, so a term found in "
+             rf"several excerpts is counted once per excerpt ({int(th['total'].sum()):,} terms, {n_distinct:,} "
+             rf"distinct). These terms, plus {n_rows - int(th['total'].sum())} rows of the extraction sheets without "
+             rf"a term, were the {n_rows:,} inputs of the LLM classification (pool P3). No theme recorded: the theme "
+             r"cell was empty or held another label (e.g., ``Exclude'').}",
              r"\label{tab:literature-themes}", r"\footnotesize",
-             r"\begin{tabular}{lrrrr}", r"\toprule", r"Theme & VAST & BELIV & TVCG/VIS & Total \\", r"\midrule"]
+             r"\begin{tabular}{lrrrrr}", r"\toprule", r"Theme & VAST & TVCG/VIS & BELIV & Meta-papers & Total \\",
+             r"\midrule"]
     for _, r in th.iterrows():
-        lines.append(f"{tex(r['theme'])} & " + " & ".join(str(r[c]) for c in cols) + f" & {r['total']} \\\\")
-    t = th[cols + ["total"]].sum()
-    lines += [r"\midrule", "Total & " + " & ".join(str(t[c]) for c in cols) + f" & {t['total']} \\\\",
+        if r["theme"] == NO_THEME:
+            lines.append(r"\midrule")
+        lines.append(f"{tex(r['theme'])} & " + " & ".join(f"{int(r[c]):,}" for c in THEME_COLS)
+                     + f" & {int(r['total']):,} \\\\")
+    t = th[THEME_COLS + ["total"]].sum()
+    lines += [r"\midrule", "Total & " + " & ".join(f"{int(t[c]):,}" for c in THEME_COLS) + f" & {int(t['total']):,} \\\\",
               r"\bottomrule", r"\end{tabular}", r"\end{table}", ""]
     return "\n".join(lines)
 
 
-def flow_figure(sel: pd.DataFrame, summ: pd.DataFrame, p3: pd.DataFrame, themes: pd.DataFrame) -> None:
+def flow_figure(sel: pd.DataFrame, summ: pd.DataFrame, p3: pd.DataFrame, n_terms: int, n_distinct: int,
+                n_meta: int) -> None:
     s = sel.set_index("venue")
     found, va = int(s["found"].sum()), int(s["mentions_va"].sum())
     screened = int(summ["screened"].sum())
@@ -156,8 +194,8 @@ def flow_figure(sel: pd.DataFrame, summ: pd.DataFrame, p3: pd.DataFrame, themes:
         (f"Screened (VAST: all papers; BELIV and\nTVCG/VIS journal: papers mentioning VA)\n{screened} papers",
          f"Excluded {exc}\nMeta-papers / heuristics {meta}"),
         (f"Included: terms and excerpts extracted\n{inc} papers", None),
-        (f"Terms coded in {len(themes)} themes: {int(themes['total'].sum()):,} occurrences\n"
-         f"{len(p3):,} terms reclassified with an LLM (pool P3)", None),
+        (f"{n_terms:,} terms extracted with their excerpts ({n_distinct:,} distinct;\n"
+         f"{n_meta} from meta-papers), coded in 13 themes;\nclassified with an LLM (pool P3)", None),
     ]
     fig, ax = plt.subplots(figsize=(7.2, 6.4))
     ax.set_xlim(0, 10)
@@ -193,6 +231,7 @@ def main() -> None:
     cal = pd.read_csv(RAW / "literature-calibration.csv")
     themes = pd.read_csv(RAW / "literature-terms-by-theme.csv")
     p3 = pd.read_csv(RAW / "literature-p3-term-sources.csv")
+    llm = pd.read_csv(RAW / "literature-llm-classification.csv")
 
     sel = selection(hits, scr)
     sel.to_csv(OUT / "selection-by-venue.csv", index=False)
@@ -221,14 +260,20 @@ def main() -> None:
     agree = pd.DataFrame(pairs)
     agree.to_csv(OUT / "calibration-agreement.csv", index=False)
 
-    themes.to_csv(OUT / "terms-by-theme.csv", index=False)
+    themes.to_csv(OUT / "team-terms-by-theme.csv", index=False)
+    by_theme = terms_by_theme(p3, llm, themes["theme"].tolist())
+    by_theme.to_csv(OUT / "terms-by-theme.csv", index=False)
+    terms_p3 = p3.merge(llm[["term_id", "term"]], on="term_id", how="left")["term"]
+    terms_p3 = terms_p3[has_term(terms_p3)].astype(str).str.strip().str.lower()
+    n_terms, n_distinct = len(terms_p3), int(terms_p3.nunique())
     p3s = p3["source_sheet"].map(TERM_SOURCE).fillna(p3["source_sheet"]).value_counts().rename_axis("source")
     p3s.reset_index(name="terms").to_csv(OUT / "p3-terms-by-source.csv", index=False)
 
     (OUT / "table-literature-selection.tex").write_text(latex_selection(sel), encoding="utf-8")
     (OUT / "table-literature-exclusion.tex").write_text(latex_exclusion(exc, summ), encoding="utf-8")
-    (OUT / "table-literature-themes.tex").write_text(latex_themes(themes), encoding="utf-8")
-    flow_figure(sel, summ, p3, themes)
+    (OUT / "table-literature-themes.tex").write_text(latex_themes(by_theme, n_distinct, len(p3)), encoding="utf-8")
+    flow_figure(sel, summ, p3, n_terms, n_distinct,
+                int(by_theme["Meta-papers"].sum()))
 
     print(sel.to_string(index=False))
     print()
@@ -239,6 +284,8 @@ def main() -> None:
     print(agree.to_string(index=False))
     print()
     print(p3s.to_string())
+    print()
+    print(by_theme.to_string(index=False))
 
     if args.check:
         got = {"screened VAST": int(summ.set_index("source").at["VAST", "screened"]),
@@ -246,7 +293,7 @@ def main() -> None:
                "screened IEEE VIS journal (TVCG)": int(summ.set_index("source").at["IEEE VIS journal (TVCG)", "screened"]),
                "decided": int(summ[["included", "excluded", "meta paper", "heuristic"]].to_numpy().sum()),
                "included": int(summ["included"].sum()), "excluded": int(summ["excluded"].sum()),
-               "P3 terms": len(p3), "theme occurrences": int(themes["total"].sum()),
+               "P3 terms": len(p3), "terms with text": n_terms, "distinct terms": n_distinct,
                "BELIV mentioning VA": int(sel.set_index("venue").at["BELIV", "mentions_va"]),
                "journal mentioning VA": int(sel.set_index("venue").at["TVCG (presented at VIS)", "mentions_va"])}
         bad = {k: (got[k], v) for k, v in EXPECTED.items() if got[k] != v}

@@ -1,6 +1,6 @@
 # LLM classification of the literature terms (pool P3)
 
-The 2,072 terms extracted in the literature review had been coded in 13 themes of an earlier phase. To combine them with the item pool, a large language model (**Gemini**, institutional license, June 2025) reclassified each term into the topic–concepts of P0+P1+P2 (see the paper, Section "Sources combination for item generation"). The terms it could not assign were examined by the team; three new concepts and two topic-level items entered pool P3.
+The terms extracted in the literature review (2,072 rows of the extraction sheets; 2,013 hold a term, the others are empty cells and one copied header) had been coded in 13 themes of an earlier phase. To combine them with the item pool, a large language model (**Gemini**, institutional license, June 2025) reclassified each term into the topic–concepts of P0+P1+P2 (see the paper, Section "Sources combination for item generation"). The terms it could not assign were examined by the team; three new concepts and two topic-level items entered pool P3.
 
 ## What the model received
 
@@ -9,7 +9,7 @@ The 2,072 terms extracted in the literature review had been coded in 13 themes o
 | [`prompt_pt.md`](prompt_pt.md) | The prompt, in Portuguese, as used. [`prompt_en.md`](prompt_en.md) is an English translation for readers. |
 | [`topics-concepts.csv`](topics-concepts.csv) | `TopicsConcepts.txt`: 94 rows in 24 topics, each with a topic, a concept and the identifier and statement of the item of P0+P1+P2 that exemplifies it (`concept` "\_\_" = item addressing the topic as a whole). |
 | [`concepts-definition.csv`](concepts-definition.csv) | `ConceptsDefinition.txt`: definitions of 57 topics and concepts (29 filled), with their sources. Six definitions longer than 300 characters are passages quoted from papers and web pages; they are withheld here (`definition_withheld` = yes) and kept in the restricted copy. |
-| — | `TermsLiterature.txt`: the 2,072 terms, each with the excerpt of the paper in which it appears. Not published (the excerpts are copyrighted); the term IDs and terms are in the results below. |
+| — | `TermsLiterature.txt`: the 2,072 rows (2,013 terms), each with the excerpt of the paper in which it appears. Not published (the excerpts are copyrighted); the term IDs and terms are in the results below. |
 
 The model was asked to return, for each term, a topic, a concept, a justification and, when no topic–concept fitted, "NOT FOUND" with a suggested new topic or concept.
 

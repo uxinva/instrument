@@ -189,6 +189,8 @@ def terms() -> tuple[pd.DataFrame, pd.DataFrame]:
         if len(key) < 15:
             key, by = norm_text(term), "term"
         found = [s for s, b in blobs.items() if key and key in b]
+        if int(term_id) == 62 and str(term).strip().lower() == "awareness":
+            term_id = 662  # typo in the team sheet: term 662 ("awareness") carries the ID 62
         out.append({"term_id": int(term_id), "source_sheet": found[0] if found else "not found", "matched_by": by})
     return t, pd.DataFrame(out)
 

@@ -58,7 +58,7 @@ python phase1-item-development/04_item-flow/item_history_page.py   # the HTML pa
 - P0: 105 Task 2 answers coded into 136 topic-concept assignments; 2 were coded invalid, the other 134 fall in 25 topics (23 with items) and 46 concepts; 62 became items, 6 optional items, 66 did not lead to a separate item (37 repeated a concept that already had an item, 29 other) → **68 items**. 16 of the 25 topics are not UEQ+ topics. The 68 items cover 46 named concepts; 6 items address a topic as a whole (concept "__" in the sheet; the team's "47 concepts" counts these as one more concept). The sheet "Suggested Items List" has the 104 valid answers.
 - P1: 62 UEQ+ items of the 15 scales; related to P0 29, irrelevant 20, ignore 8, new concept or topic 5 → **6 items**.
 - P2: 472 items of 23 questionnaires; include 341, maybe 79, exclude 52 → **16 items**.
-- P3: 2,072 literature terms classified into 90 topic-concepts → **5 items**.
+- P3: 2,013 literature terms (2,072 rows, 59 without a term) classified into 90 topic-concepts → **5 items**.
 
 **Item flow (scale items; attention checks not counted):**
 

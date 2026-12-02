@@ -244,6 +244,15 @@ def stage_counts(pool: pd.DataFrame, items) -> dict:
             "topic_level": int((x["concept"] == "__").sum()), "topics": x["topic"].nunique()}
 
 
+def n_literature_terms() -> int:
+    """Terms extracted in the literature review: the inputs of the LLM classification that hold a term (58
+    rows had an empty term cell and one the column header; see 01_literature-search, tab:literature-themes)."""
+    llm = pd.read_csv(RAW / "literature-llm-classification.csv")
+    ids = set(pd.read_csv(RAW / "literature-p3-term-sources.csv")["term_id"])
+    t = llm.loc[llm["term_id"].isin(ids), "term"].fillna("").astype(str).str.strip()
+    return int((t.ne("") & t.str.lower().ne("extracted terms")).sum())
+
+
 def latex_merge_pools(pool: pd.DataFrame, hist: pd.DataFrame, p1: pd.DataFrame, p2: pd.DataFrame,
                       p3: pd.DataFrame) -> tuple[str, pd.DataFrame]:
     p2_n = p2["scale"].map(p2_label).nunique()
@@ -251,7 +260,7 @@ def latex_merge_pools(pool: pd.DataFrame, hist: pd.DataFrame, p1: pd.DataFrame, 
         ("P0: experts' suggestions", "104 valid answers of Task 2", ["P0"]),
         ("+ P1: UEQ+ scales", f"{len(p1)} items of {p1['ueqplus_scale'].nunique()} scales", ["P0", "P1"]),
         ("+ P2: standardized questionnaires", f"{len(p2)} items of {p2_n} questionnaires", ["P0", "P1", "P2"]),
-        ("+ P3: VA literature", f"{len(p3):,} terms", ["P0", "P1", "P2", "P3"]),
+        ("+ P3: VA literature", f"{n_literature_terms():,} terms", ["P0", "P1", "P2", "P3"]),
     ]
     rows, prev = [], None
     for label, material, srcs in steps:

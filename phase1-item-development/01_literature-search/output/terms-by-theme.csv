@@ -1,14 +1,15 @@
-theme,total,VAST,BELIV,IEEE VIS journal (TVCG)
-Understandability,715,551,97,67
-Satisfaction,297,233,14,50
-Effectiveness,246,202,11,33
-Insights,244,153,44,47
-Efficiency,352,264,23,65
-Ease of Use,201,155,13,33
-Visualization tasks,172,109,12,51
-Ease of Learning,121,83,6,32
-Flexibility,99,65,24,10
-Visual Quality,67,47,3,17
-Trust in the data ,33,23,1,9
-Trust in the system,32,26,2,4
-Collaboration,21,16,1,4
+theme,VAST,IEEE VIS journal (TVCG),BELIV,Meta-papers,total
+Understandability,307,66,33,11,417
+Insights,153,47,44,14,258
+Satisfaction,174,47,10,4,235
+Effectiveness,155,33,10,8,206
+Visualization tasks,108,51,12,27,198
+Efficiency,103,34,8,11,156
+Ease of Use,99,32,7,1,139
+Ease of Learning,78,31,6,5,120
+Visual Quality,47,17,3,11,78
+Flexibility,41,9,12,5,67
+Trust in the system,29,5,2,4,40
+Trust in the data,22,9,1,6,38
+Collaboration,13,4,1,9,27
+No theme recorded,14,0,2,18,34

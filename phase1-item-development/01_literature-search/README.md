@@ -16,7 +16,7 @@ The review reused and adapted the protocol of the team's earlier systematic revi
 
 ## Screening and extraction (2024–2025)
 
-The papers were screened and their terms extracted following the [extraction procedure](extraction-procedure.md) (exclusion criteria, five or fewer participants, terms, excerpts and themes). The extraction covered all **VAST** papers found by the search (206), and the **BELIV** (29) and **TVCG/VIS journal** (77) papers that mention VA. The InfoVis, SciVis, Vis and EuroVis papers that mention VA were selected but not screened: no term of pool P3 comes from them (all 2,072 P3 terms are traced to VAST, BELIV, journal or meta-papers by `data/prepare_literature.py`).
+The papers were screened and their terms extracted following the [extraction procedure](extraction-procedure.md) (exclusion criteria, five or fewer participants, terms, excerpts and themes). The extraction covered all **VAST** papers found by the search (206), and the **BELIV** (29) and **TVCG/VIS journal** (77) papers that mention VA. The InfoVis, SciVis, Vis and EuroVis papers that mention VA were selected but not screened: no term of pool P3 comes from them (all 2,072 rows of pool P3 are traced to VAST, BELIV, journal or meta-papers by `data/prepare_literature.py`).
 
 Calibration: before the extraction, the researchers screened the same sample of papers (sheets "Eliane", "Petra", "Emanuele" of the control sheet). Eliane and Petra both decided 12 papers and agreed on all 12 (`output/calibration-agreement.csv`).
 
@@ -35,7 +35,7 @@ python phase1-item-development/data/prepare_llm_classification.py          # onl
 python phase1-item-development/01_literature-search/llm_classification.py --check
 ```
 
-`--check` compares the counts with the values recorded during the review (slide of 14 November 2024; control sheet), updated on 30 November 2026 (see below): 206 VAST, 29 BELIV and 77 journal papers screened; 312 decided; 175 included; 124 excluded; 2,600 term occurrences; 2,072 P3 terms, all traced to a screened source.
+`--check` compares the counts with the values recorded during the review (slide of 14 November 2024; control sheet), updated on 30 November 2026 (see below): 206 VAST, 29 BELIV and 77 journal papers screened; 312 decided; 175 included; 124 excluded; 2,072 inputs of the LLM classification (pool P3), all traced to a screened source, of which 2,013 hold a term (1,563 distinct).
 
 ## Outputs (`output/`)
 
@@ -45,8 +45,9 @@ python phase1-item-development/01_literature-search/llm_classification.py --chec
 | `screening-summary.csv` | Per source: selected, screened, included, excluded, meta-papers, heuristics, not screened |
 | `exclusion-criteria.csv`, `table-literature-exclusion.tex` | Decisions and reasons for exclusion (`tab:literature-exclusion`) |
 | `calibration-agreement.csv` | Papers decided by two researchers and agreement |
-| `terms-by-theme.csv`, `table-literature-themes.tex` | Term occurrences per theme (13 themes) and source (`tab:literature-themes`) |
-| `p3-terms-by-source.csv` | The 2,072 P3 terms by source |
+| `terms-by-theme.csv`, `table-literature-themes.tex` | The 2,013 extracted terms by the theme coded during the extraction (13 themes) and by source (`tab:literature-themes`) |
+| `team-terms-by-theme.csv` | The team table "TotalTermsByTheme" (2,600 theme labels; not reported, see below) |
+| `p3-terms-by-source.csv` | The 2,072 rows of pool P3 (2,013 terms) by source |
 | `figure-literature-flow.pdf` / `.png` | Flow of the papers from the search to pool P3 (PRISMA-like) |
 | `llm-run-agreement.csv`, `llm-run-differences.csv` | LLM classification: terms classified in both runs and agreement (887 of 887), and the differences |
 | `llm-manual-review.csv`, `llm-review-by-theme.csv`, `llm-review-changes.csv` | Manual review of the LLM classification: status counts, terms reviewed per theme, changes to another topic or concept |
@@ -62,7 +63,9 @@ python phase1-item-development/01_literature-search/llm_classification.py --chec
 | BELIV (2006–2020) | 68 | 29 | 29 | 10 |
 | **Total** | **1,061** | **543** | **312** | **175** |
 
-Screening: 312 papers, 175 included, 124 excluded (five or fewer participants 59, no UX or usability evaluation 49, no users 7, other 9), 13 meta-papers or heuristics. Terms: 2,600 occurrences in 13 themes (Understandability 715, Efficiency 352, Satisfaction 297, …); 2,072 terms reclassified into pool P3 (VAST 1,402, journal 385, BELIV 151, meta-papers 134).
+Screening: 312 papers, 175 included, 124 excluded (five or fewer participants 59, no UX or usability evaluation 49, no users 7, other 9), 13 meta-papers or heuristics. Terms: the LLM classification (pool P3) received 2,072 rows of the extraction sheets (VAST 1,402, journal 385, BELIV 151, meta-papers 134); 58 rows had an empty term cell and one held the column header, so **2,013 terms** were extracted (1,563 distinct: a term is recorded once per excerpt). By the theme coded during the extraction: Understandability 417, Insights 258, Satisfaction 235, …; 34 without one of the 13 themes.
+
+**Why Table `tab:literature-themes` no longer reports 2,600.** The team table "TotalTermsByTheme" (2,600 theme labels: VAST 1,927, BELIV 251, journal 422; recorded on the slide of 14 November 2024) counts the "Theme" column of the extraction sheets with `COUNTIF`. The same formulas on the current sheets give 1,832 (VAST 1,302, BELIV 148, journal 382), and the rows sent to the LLM in 2025 do not match the current sheets either; the sheets were reorganized after November 2024 and the change is not recorded. Since the 2,600 cannot be reproduced, the paper counts one unit throughout: the 2,013 terms given to the LLM, by their coded theme.
 
 **Update of 30 November 2026.** Seven journal papers (no. 61 and 72–77 of the sheet "Journal Papers", the end of the list) had no decision in the control sheet. No. 61 had its terms extracted and was included; Eliane screened no. 72–77 from the full texts: 72, 73 and 75 excluded (five or fewer participants: 4, 5, 5), 74 excluded (no users), 76 and 77 included (24 and 23 participants). The decisions are applied by DOI in `DECISION_CORRECTIONS` (`data/prepare_literature.py`), so the recorded copy of the sheet is unchanged. The terms of no. 76 and 77 were not extracted, because pool P3 had already been built. Counts: 305 decided / 172 included / 120 excluded in the 2024 records → 312 / 175 / 124.
 
@@ -74,7 +77,7 @@ Screening: 312 papers, 175 included, 124 excluded (five or fewer participants 59
 
 ## Other files
 
-- [`llm-classification/`](llm-classification/README.md): the LLM classification of the 2,072 terms into the topic–concepts of the item pool (pool P3): prompt (original and English translation), the list of topics and concepts and the definitions given to the model, and how the results, the second run and the manual review are recorded.
+- [`llm-classification/`](llm-classification/README.md): the LLM classification of the 2,072 rows (2,013 terms) into the topic–concepts of the item pool (pool P3): prompt (original and English translation), the list of topics and concepts and the definitions given to the model, and how the results, the second run and the manual review are recorded.
 
 - [`word-tree/`](word-tree/README.md): the word tree of "experience" used to refine the search string (record of May 2024).
 - [`extraction-procedure.md`](extraction-procedure.md): the screening and extraction protocol.
