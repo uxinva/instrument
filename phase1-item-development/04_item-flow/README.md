@@ -37,7 +37,7 @@ python phase1-item-development/04_item-flow/item_history_page.py   # the HTML pa
 | `source-p0-by-topic.csv` | P0: coded suggestions per topic and their outcome (item, optional item, removed) |
 | `source-p2-by-scale.csv` | P2: items reviewed per questionnaire and their classification |
 | `source-p3-by-topic.csv` | P3: literature terms per final topic |
-| `concept-coverage.csv` | Topic-concepts: occurrences in P0–P3 and items in the pool |
+| `concept-coverage.csv` | Topic-concepts: occurrences in P0–P3 and items in the pool. The team sheet "Concept Occurences" has no row for Collaboration-\_\_ (item P0-10, from the experts' suggestions); its source is taken from the pool item |
 | `item-flow.csv` | Items per stage and source |
 | `item-flow-changes.csv` | Items removed and added between consecutive stages, number reworded, the team's labels |
 | `items-by-topic.csv` | Items per topic in the pool, after expert survey 2, in the exploratory survey, after the screening and in the validated scale |

@@ -4,7 +4,7 @@ Accessibility-__,1.0,0.0,0.0,3.0,x 1 + few P3 Optional,1.0,2
 Clarity-Layout,1.0,5.0,7.0,24.0,,1.0,4
 Clarity-Visual simplicity,1.0,0.0,2.0,33.0,,1.0,3
 Collaboration-Shareable,1.0,0.0,0.0,17.0,,1.0,2
-Collaboration-__,,,,,,1.0,0
+Collaboration-__,1.0,0.0,0.0,0.0,not in the team sheet; source of the pool items,1.0,1
 Dependability-Consistency,2.0,1.0,7.0,35.0,,2.0,4
 Dependability-Control,0.0,0.0,1.0,5.0,,1.0,2
 Dependability-Error recovery,0.0,0.0,1.0,10.0,,1.0,2
