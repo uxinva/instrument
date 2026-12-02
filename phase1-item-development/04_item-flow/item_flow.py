@@ -370,14 +370,6 @@ def main() -> None:
 
     pool_tc = (pool["topic"] + "-" + pool["concept"]).value_counts().rename("items_in_pool")
     cov = conc.set_index("topic_concept").join(pool_tc, how="outer").fillna({"items_in_pool": 0})
-    # Topic-concepts of the pool that are missing from the team sheet "Concept Occurences" (Collaboration-__,
-    # item P0-10 from the experts' suggestions): count the source of their items.
-    missing = cov[["p0", "p1", "p2", "p3"]].isna().all(axis=1)
-    for tc in cov.index[missing]:
-        srcs = pool.loc[(pool["topic"] + "-" + pool["concept"]) == tc, "source"].str.lower()
-        for src in srcs:
-            cov.loc[tc, src] = (cov.loc[tc, src] if pd.notna(cov.loc[tc, src]) else 0) + 1
-        cov.loc[tc, "note"] = "not in the team sheet; source of the pool items"
     cov[["p0", "p1", "p2", "p3"]] = cov[["p0", "p1", "p2", "p3"]].fillna(0)
     cov["sources_with_occurrence"] = cov[["p0", "p1", "p2", "p3"]].gt(0).sum(axis=1)
     cov.reset_index().rename(columns={"index": "topic_concept"}).to_csv(OUT_DIR / "concept-coverage.csv", index=False)

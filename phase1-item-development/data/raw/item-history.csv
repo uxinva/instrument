@@ -99,7 +99,7 @@ P40-26-B,1,pool,False,False,,
 P9-01,1,pool,False,False,,
 P9-02,1,pool,False,False,,
 P0-1,2,internal-review,False,False,,remove
-P0-10,2,internal-review,False,False,,remove
+P0-10,2,internal-review,False,False,,remove - not every VA system offers collaboration features (editing)
 P0-12,2,internal-review,True,False,The system offered a consistent way of interacting with the data,
 P0-12-A,2,internal-review,True,False,The data representations were consistent with how I think about the data,
 P0-14,2,internal-review,True,False,I was able to perform all my data analysis steps with this system,
