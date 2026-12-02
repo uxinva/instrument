@@ -84,7 +84,8 @@ TRANSITION_REASONS = {
     4: "Mode of the relevance ratings $\\leq$ 3 in the second expert survey (Section~\\ref{sec:2nd_expert_survey})",
     7: "Two rounds of cognitive interviews and a final team revision: items that remained problematic after "
        "rewording removed (P0-42), P0-87 redundant with P0-26, P40-26-A and P40-26-B derived from P0-26, "
-       "P2-09 brought back reworded",
+       "P2-09 brought back reworded; P0-31 and P2-08 removed after round 2 and restored in the final revision "
+       "(items are removed only if rewording was tried and they stayed problematic)",
     9: "Cross-loading $>$ .32 or more than 3\\% missing answers in a system (item reduction); P0-15 was not "
        "shown to the participants of the exploratory survey by an error in the survey, so it was not analysed",
     10: "Not selected by the reliability and CFA-based search of the item reduction",
@@ -114,7 +115,7 @@ def latex_changes(changes: pd.DataFrame, traj: pd.DataFrame) -> str:
              r"\caption{Items removed, added and reworded between consecutive stages, from the merged pool to the "
              r"validated scale. Item codes as in the team spreadsheets; the first two characters give the source "
              r"(P0--P4, see Table~\ref{tab:item-flow}). Attention checks are not counted. "
-             r"Reworded: items whose wording the team changed at that stage.}",
+             r"Reworded: number of items whose wording the team changed between the two stages.}",
              r"\label{tab:item-flow-changes}", r"\footnotesize",
              r"\begin{tabular}{p{3.3cm}p{5.2cm}p{2.0cm}rp{4.6cm}}", r"\toprule",
              r"Stage reached & Removed & Added & Reworded & Reason \\", r"\midrule"]
@@ -402,8 +403,9 @@ def main() -> None:
                 gone = next(d for d in between if i not in sets[d])
                 d_hist = hist[(hist["stage_order"] == gone) & (hist["item"] == i)]["decision"].dropna()
                 dec[i] = str(d_hist.iloc[0]) if len(d_hist) else ""
-            reworded = int(((hist["stage_order"].isin(between)) & hist["present"] &
-                            hist["decision"].fillna("").str.lower().str.startswith("chang")).sum())
+            changed = hist["stage_order"].isin(between) & hist["present"] & \
+                hist["decision"].fillna("").str.lower().str.startswith("chang")
+            reworded = int(hist.loc[changed & ~hist["item"].str.startswith("P9"), "item"].nunique())  # distinct items
         else:
             dec = {i: reasons[b].get(i, "") if i in sets[8] else "not shown in the exploratory survey (error)"
                    for i in out_items}
