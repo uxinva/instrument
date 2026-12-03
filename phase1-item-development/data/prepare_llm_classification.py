@@ -20,6 +20,9 @@ Outputs (committed):
     data/raw/literature-llm-classification.csv   one row per term: term ID, term, original theme of the
                                                  literature review, first run, manual review, final classification
     data/raw/literature-llm-run2.csv             one row per term of the second run
+    data/raw/literature-term-papers.csv          the paper of each term (title or reference, venue, year, DOI);
+                                                 DOI, venue and year from data/raw/literature-screening.csv
+                                                 (run data/prepare_literature.py first)
     01_literature-search/llm-classification/topics-concepts.csv     input list given to the model
     01_literature-search/llm-classification/concepts-definition.csv input definitions given to the model; the
                                                  definitions longer than 300 characters (passages quoted from papers
@@ -103,6 +106,29 @@ def run2() -> pd.DataFrame:
     return out.sort_values("term_id").reset_index(drop=True)
 
 
+def term_papers() -> pd.DataFrame:
+    """Paper of each term: in sheet "P3 TopicsConcepts" the title is written on the first term of each paper."""
+    import re
+    path = restricted_data.require(PHASE_DIR, f"{SRC}/250622AnalysisOfTermsLiterature400.xlsx")
+    x = pd.read_excel(path, sheet_name="P3 TopicsConcepts")
+    x = x[x["Term ID"].notna()].copy()
+    header = x["Lit Rev paper"].astype(str).str.fullmatch(r"\s*BELIV PAPERS\s*")  # section row, no term
+    x["paper"] = x["Lit Rev paper"].where(~header).ffill().map(lambda t: " ".join(str(t).split()) if pd.notna(t) else "")
+    x.loc[header, "paper"] = ""
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", str(t).lower())  # noqa: E731
+    scr = pd.read_csv(RAW_DIR / "literature-screening.csv")
+    scr = scr.assign(key=scr["title"].map(norm)).drop_duplicates("key").set_index("key")
+    rows = []
+    for tid, paper in zip(x["Term ID"].astype(int), x["paper"]):
+        k = norm(paper)
+        hit = scr.loc[k] if k in scr.index else None
+        rows.append({"term_id": tid, "paper": paper,
+                     "venue": "" if hit is None else hit["venue"], "year": "" if hit is None else str(int(hit["year"])),
+                     "doi": "" if hit is None or pd.isna(hit["doi"]) else hit["doi"],
+                     "kind": "screened paper" if hit is not None else "meta-paper or reference"})
+    return pd.DataFrame(rows)
+
+
 def inputs() -> tuple[pd.DataFrame, pd.DataFrame]:
     tc = pd.read_csv(restricted_data.require(PHASE_DIR, f"{SRC}/TopicsConcepts.txt"))
     tc.columns = ["item", "topic", "concept", "statement"]
@@ -128,6 +154,10 @@ def main() -> None:
     r1, r2 = run1(), run2()
     r1.to_csv(RAW_DIR / "literature-llm-classification.csv", index=False)
     r2.to_csv(RAW_DIR / "literature-llm-run2.csv", index=False)
+    tp = term_papers()
+    tp.to_csv(RAW_DIR / "literature-term-papers.csv", index=False)
+    print(f"literature-term-papers.csv: {len(tp)} terms, {tp['paper'].nunique()} papers, "
+          f"{(tp.drop_duplicates('paper')['kind'] == 'screened paper').sum()} matched to the screening")
     tc, cd = inputs()
     tc.to_csv(LLM_DIR / "topics-concepts.csv", index=False)
     cd.to_csv(LLM_DIR / "concepts-definition.csv", index=False)

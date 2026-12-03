@@ -25,6 +25,7 @@ From the repository root (step 03 first, for the check):
 python phase1-item-development/data/prepare_item_sources.py     # only if the spreadsheets change
 python phase1-item-development/04_item-flow/item_flow.py --check
 python phase1-item-development/04_item-flow/item_history_page.py   # the HTML page of the item histories
+python phase1-item-development/04_item-flow/item_history_page.py --team   # team version, see below
 ```
 
 `--check` compares the number of scale items per stage with the counts recorded from "Items Historic" on 2026-11-17 (and 49 and 13 for the last two stages), and the 18 items removed after expert survey 2 with the output of step 03.
@@ -86,3 +87,7 @@ In the sheet "Items Historic", the stage columns of the interview rounds have th
 ## Looking up one item
 
 [`../item_lookup.py`](../item_lookup.py) shows the path of any item through the 10 stages (see the phase README).
+
+## Team version of the item-history page (not published)
+
+`item_history_page.py --team` writes `phase1-item-development/tmp-data/item-history-team.html`: the same page with, for each item, where it came from — the expert's suggestion and the Task 2 answer number (P0), the UEQ+ scale, item and adjective pair (P1), the questionnaire, subscale and item (P2), and the literature terms with their papers (title, venue, year and DOI link; P3); P4 items show the origin of P0-26. The excerpts of the papers are never shown. It needs `tmp-data/item-origins-team.csv` (written by `data/prepare_item_sources.py` from the restricted team sheets). The page carries a "Research team only – do not publish" banner; `tmp-data/` is in `.gitignore`. Share it with the team by e-mail or the restricted Drive folder, not through the repository site, until the team decides whether the experts' suggestions can be published (consent terms of expert survey 1).

@@ -18,6 +18,13 @@ Outputs (committed), in phase1-item-development/data/raw/:
     source-p2-scales.csv        items of other standardized scales compared with P0+P1 (P2<>P1+P0)
     source-p3-literature.csv    terms extracted from the VA literature and their final topic-concept
     concept-occurrences.csv     number of occurrences of each topic-concept in P0, P1, P2 and P3
+
+Output for the research team only (not committed; tmp-data/ is in .gitignore):
+    phase1-item-development/tmp-data/item-origins-team.csv   origin of each item of the merged pool (sheet
+                                "P0+P1+P2+P3"): topic, concept, the origin text of the team sheet (the expert
+                                suggestion of P0, the questionnaire item of P2), the Task 2 answers behind a P0 item,
+                                the UEQ+ scale, item and pair (P1), the questionnaire and subscale (P2), the
+                                literature terms behind a P3 item; read by 04_item-flow/item_history_page.py --team
     expert-survey-1_comment-coding.csv   open coding of the Task 1 comments of expert survey 1: one row
                                 per coded segment, topic, rating, one 0/1 column per code category
                                 (comment texts not included)
@@ -251,6 +258,71 @@ def concept_occurrences() -> pd.DataFrame:
                          for r in rows])
 
 
+P2_SCALES = ["AttrakDiff", "SUMI", "SUS", "USE", "NASA-TLX", "PXI", "VisEngage", "QUIS", "Presence", "PREVis",
+             "PSSUQ", "UEQ", "meCUE", "SUPR-Q", "BEAUVis", "IPQ"]
+TMP_DIR = PHASE_DIR / "tmp-data"
+
+
+def _split_scale(origin: str, subscales: dict[str, set[str]]) -> tuple[str, str, str]:
+    """'SUS-Usability-I needed to learn ...' -> ('SUS', 'Usability', 'I needed to learn ...')."""
+    scale = next((n for n in sorted(P2_SCALES, key=len, reverse=True) if origin.startswith(n + "-")), "")
+    rest = origin[len(scale) + 1:] if scale else origin
+    known = set().union(*(v for k, v in subscales.items() if k.startswith(scale))) if scale else set()
+    sub = next((k for k in sorted(known, key=len, reverse=True) if rest.startswith(k + "-")), "")
+    return scale, sub, rest[len(sub) + 1:] if sub else rest
+
+
+def item_origins() -> pd.DataFrame:
+    """Origin of each of the 95 items of the merged pool (team only: contains the restricted texts)."""
+    rows = [r for r in sheet(ITEMS_HISTORIC, "P0+P1+P2+P3")[1:] if r[1] and re.match(r"P\d", text(r[1]))]
+    p0 = p0_suggestions()
+    p1 = p1_ueqplus()
+    p2 = p2_scales()
+    p3 = p3_literature()
+    subs = {k: {str(x) for x in v if pd.notna(x)} for k, v in p2.groupby("scale")["subscale"].unique().items()}
+    p2_items, sc, sb = {}, "", ""  # questionnaire item text -> (scale, subscale), from sheet P2<>P1+P0
+    for r in sheet(ITEMS_HISTORIC, "P2<>P1+P0")[2:]:
+        if not r[2] and not r[3]:
+            continue
+        sc = text(r[0]) or sc
+        sb = text(r[1]) if r[0] or r[1] else sb
+        p2_items.setdefault(" ".join(text(r[2]).split()).lower(), (sc, sb))
+    out = []
+    for r in rows:
+        item, origin = normalise_code(r[1]), " ".join(text(r[5]).split())
+        rec = {"item": item, "topic": text(r[2]), "concept": text(r[3]), "item_type": text(r[6]),
+               "origin_text": origin, "questionnaire_item": "",
+               "task2_answers": "", "ueqplus_scale": "", "ueqplus_item": "", "ueqplus_pair": "",
+               "questionnaire": "", "subscale": "", "literature_terms": "", "literature_rule": ""}
+        if item.startswith("P0"):
+            base = re.match(r"P0-\d+", item).group(0)
+            ans = p0.loc[p0["item"] == base, "task2_answer"].dropna().astype(int).astype(str).unique()
+            rec["task2_answers"] = " ".join(ans)
+        elif item.startswith("P1"):
+            ueq = origin.split("-", 2)
+            hit = p1[p1["ueqplus_item"].str.strip().str.lower() == ueq[-1].strip().lower()] if len(ueq) == 3 else p1[:0]
+            if len(hit):
+                h = hit.iloc[0]
+                rec.update(ueqplus_scale=h["ueqplus_scale"], ueqplus_item=h["ueqplus_item"], ueqplus_pair=h["ueqplus_pair"])
+            else:
+                rec.update(ueqplus_scale=ueq[1] if len(ueq) == 3 else "", ueqplus_item=ueq[-1])
+        elif item.startswith("P2"):
+            scale, sub, item_text = _split_scale(origin, subs)
+            key = item_text.lower()
+            hit = p2_items.get(key) or next((v for k, v in p2_items.items() if k and (k.startswith(key[:40]))), None)
+            rec.update(questionnaire=scale, subscale=sub or (hit[1] if hit else ""), questionnaire_item=item_text)
+        elif item.startswith("P3"):
+            listed = re.findall(r"\d+", origin.split(":", 1)[1]) if ":" in origin else []
+            if listed:
+                rec.update(literature_terms=" ".join(listed), literature_rule="terms listed by the team")
+            else:  # topic-level items: all terms the review classified at the topic level
+                key = f"{rec['topic']}-__"
+                ids = p3.loc[p3["final_topic_concept"] == key, "term_id"].astype(int).astype(str)
+                rec.update(literature_terms=" ".join(ids), literature_rule=f"all terms classified as {key}")
+        out.append(rec)
+    return pd.DataFrame(out)
+
+
 def main() -> None:
     need(ITEMS_HISTORIC)
     need(TASK2)
@@ -271,6 +343,10 @@ def main() -> None:
         df = build()
         df.to_csv(RAW_DIR / name, index=False)
         print(f"{name}: {len(df)} rows", flush=True)
+    TMP_DIR.mkdir(exist_ok=True)
+    orig = item_origins()
+    orig.to_csv(TMP_DIR / "item-origins-team.csv", index=False)
+    print(f"tmp-data/item-origins-team.csv: {len(orig)} rows (team only, not committed)")
 
 
 if __name__ == "__main__":

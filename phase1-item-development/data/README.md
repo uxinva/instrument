@@ -25,6 +25,7 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 | `raw/literature-p3-term-sources.csv` | `term_id` of each P3 term and the sheet (source) its excerpt comes from |
 | `raw/literature-llm-classification.csv` | LLM classification of the terms (built by `prepare_llm_classification.py`): `term_id`, `term`, `original_theme`, first run (`run1_topic`, `run1_concept`, `run1_justification`, `run1_new_topic`, `run1_new_concept`), manual review (`review_status`, `review_topic_concept`), `final_topic_concept` |
 | `raw/literature-llm-run2.csv` | Second run of the LLM classification (terms 1–891): `term_id`, `term`, `topic`, `concept`, `justification`, `new_topic`, `new_concept` |
+| `raw/literature-term-papers.csv` | Paper of each literature term: `term_id`, `paper` (title, or the reference of a meta-paper source), `venue`, `year`, `doi` (from `literature-screening.csv`), `kind`; written by `prepare_llm_classification.py` (run `prepare_literature.py` first) |
 | `codebook/expert-survey-1_topics.csv` | `topic` (S01–S15), LimeSurvey code, `name`, the wording shown to the experts |
 | `codebook/ueqplus-items.csv` | Adjective pairs of the UEQ+ scales rated in survey 1 (English translation): `scale`, `frame`, `negative`, `positive`, `team_positive` (wording of the team sheet when it differs), `source`, `note`. From the UEQ+ Handbook, version 5 (2023), except two Attractiveness items of the original UEQ (unattractive / attractive, unlikable / pleasing) that the team used and showed to the experts in survey 1. The team sheet writes Novelty "cutting edge" where the handbook and survey 1 have "leading edge". Efficiency "cluttered / organized" and Perspicuity "confusing / clear" are printed with the poles reversed in version 5; the German originals confirm the order used here |
 | `raw/expert-survey-1_ratings.csv` | `expert` and one column per topic, 1 = never … 5 = always relevant |
@@ -56,3 +57,7 @@ python phase1-item-development/data/prepare_literature.py
 python phase1-item-development/data/prepare_expert_data.py
 python phase1-item-development/data/prepare_item_sources.py
 ```
+
+## Team-only file (not committed)
+
+`prepare_item_sources.py` also writes `../tmp-data/item-origins-team.csv`: the origin of each of the 95 items of the merged pool (sheet "P0+P1+P2+P3" of "Items Historic"), with the texts that are not published (the experts' suggestions, the items of copyrighted questionnaires). It is read by `04_item-flow/item_history_page.py --team`. `tmp-data/` is in `.gitignore`; do not move these files elsewhere.

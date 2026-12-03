@@ -12,10 +12,19 @@ Reads the same files as item_flow.py and item_lookup.py (see item_tracking.py).
 
 Run from the repository root (after data/prepare_item_sources.py):
     python phase1-item-development/04_item-flow/item_history_page.py
+
+Team version (not published): with --team, the page also shows the origin of each item: the expert
+suggestion (P0), the UEQ+ item (P1), the questionnaire, subscale and item (P2), and the literature terms and
+their papers (P3). It reads tmp-data/item-origins-team.csv (written by data/prepare_item_sources.py from the
+restricted team sheets) and data/raw/literature-term-papers.csv, and writes
+phase1-item-development/tmp-data/item-history-team.html, which is not committed (tmp-data/ is in .gitignore).
+The excerpts of the papers are never shown.
+    python phase1-item-development/04_item-flow/item_history_page.py --team
 """
 
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import sys
@@ -29,6 +38,8 @@ from item_tracking import (FACTOR_NAMES, PAPER_STAGE_LABELS, RAW, SOURCE_NAMES, 
                            available_stages, paper_stages, trajectory)
 
 OUT = Path(__file__).resolve().parent / "output" / "item-history.html"
+TMP = Path(__file__).resolve().parent.parent / "tmp-data"
+OUT_TEAM = TMP / "item-history-team.html"
 DERIVED_FROM = {"P40-26-A": "P0-26", "P40-26-B": "P0-26"}
 # Short names of the detailed steps (item_tracking.STAGE_LABELS), used to label the decisions grouped
 # under a reported stage.
@@ -125,6 +136,45 @@ def build_records() -> tuple[list[dict], list[int]]:
     return records, list(range(1, len(shown) + 1))
 
 
+def _s(v) -> str:
+    return "" if v is None or (isinstance(v, float) and pd.isna(v)) else str(v).strip()
+
+
+def origins() -> dict[str, dict]:
+    """Origin of each item for the team version (restricted texts included; excerpts never)."""
+    path = TMP / "item-origins-team.csv"
+    if not path.exists():
+        sys.exit(f"Missing {path}: run data/prepare_item_sources.py first (needs the restricted team sheets).")
+    o = pd.read_csv(path, dtype=str).fillna("")
+    papers = pd.read_csv(RAW / "literature-term-papers.csv", dtype=str).fillna("")
+    terms = pd.read_csv(RAW / "literature-llm-classification.csv", dtype=str).fillna("")[["term_id", "term"]]
+    lit = papers.merge(terms, on="term_id", how="left").set_index("term_id")
+    out = {}
+    for _, r in o.iterrows():
+        src = r["item"][:2]
+        rec = {"kind": src, "text": r["origin_text"]}
+        if src == "P0":
+            rec["answers"] = r["task2_answers"]
+        elif src == "P1":
+            rec.update(scale=r["ueqplus_scale"], item=r["ueqplus_item"], pair=r["ueqplus_pair"])
+        elif src == "P2":
+            rec.update(scale=r["questionnaire"], sub=r["subscale"], item=r["questionnaire_item"])
+        elif src == "P3":
+            ids = [i for i in r["literature_terms"].split() if i in lit.index]
+            by_paper: dict[str, dict] = {}
+            for i in ids:
+                x = lit.loc[i]
+                key = x["paper"] or "(paper not recorded)"
+                p = by_paper.setdefault(key, {"title": key, "venue": x["venue"], "year": x["year"],
+                                              "doi": x["doi"], "terms": []})
+                if _s(x["term"]):
+                    p["terms"].append(_s(x["term"]))
+            rec.update(n=len(ids), rule=r["literature_rule"],
+                       papers=sorted(by_paper.values(), key=lambda p: (-len(p["terms"]), p["title"])))
+        out[r["item"]] = rec
+    return out
+
+
 PAGE = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -177,6 +227,8 @@ tr.detail td{background:var(--card);padding:14px 16px 18px}
 .steps tr.no td{color:var(--muted)}
 .dec{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-left:6px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.fact.origin{grid-column:1/-1}.papers{margin:6px 0 0 18px;padding:0}.papers li{margin:4px 0}
+.team{background:#fff4e5;border:1px solid #f0b46c;padding:8px 12px;border-radius:6px;margin:8px 0;font-size:14px}
 .fact{border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13.5px}
 .fact h4{margin:0 0 3px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 mark{background:var(--mark);color:inherit;border-radius:2px}
@@ -233,7 +285,9 @@ function hl(text){
 function matches(d){
   const q = $("#q").value.trim(); if (!q) return true;
   if (/^p\\s*\\d[\\d\\s-]*[a-z]?$/i.test(q)) { const k = key(q); return d.key === k || d.key.startsWith(k); }
-  const hay = [d.item, d.topic, d.concept, d.wording, ...d.steps.map(s => s.text), ...d.steps.map(s => s.dec)].join(" ").toLowerCase();
+  const o = d.origin || {};
+  const hay = [d.item, d.topic, d.concept, d.wording, ...d.steps.map(s => s.text), ...d.steps.map(s => s.dec),
+    o.text || "", o.item || "", o.scale || "", ...(o.papers || []).map(p => p.title + " " + p.terms.join(" "))].join(" ").toLowerCase();
   return terms().every(w => hay.includes(w));
 }
 function resultOf(d){
@@ -246,6 +300,21 @@ function track(d){
   return `<div class="track" aria-label="present at stages ${d.steps.filter(s=>s.in).map(s=>s.s).join(', ')}">` +
     d.steps.map(s => `<span class="dot ${s.in ? "in" : ""} ${s.in && d.final ? "last-final" : ""}" title="${s.s}. ${esc(STAGES[s.s])}: ${s.in ? "present" : "absent"}"></span>`).join("") + `</div>`;
 }
+function q(t){ return `“${hl(t)}”`; }
+function originFact(d){
+  const o = d.origin; let h = "";
+  if (o.kind === "P0") h = `Expert suggestion (expert survey 1, Task 2${o.answers ? ", answer " + esc(o.answers) : ""}):<br>${q(o.text)}`;
+  else if (o.kind === "P1") h = `UEQ+ scale <b>${esc(o.scale)}</b>, item:<br>${q(o.item)}${o.pair ? `<br>Adjective pair: ${esc(o.pair)}` : ""}`;
+  else if (o.kind === "P2") h = `Questionnaire <b>${esc(o.scale)}</b>${o.sub ? `, subscale ${esc(o.sub)}` : ""}, item:<br>${q(o.item)}`;
+  else if (o.kind === "P3") {
+    const ps = o.papers.map(p => `<li>${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}` +
+      `${p.venue ? ` <span class="topic">(${esc(p.venue)} ${esc(p.year)})</span>` : ""}${p.terms.length ? `<br><span class="topic">terms: ${p.terms.map(esc).join("; ")}</span>` : ""}</li>`).join("");
+    h = `${o.n} literature terms (${esc(o.rule)}), from ${o.papers.length} paper${o.papers.length === 1 ? "" : "s"}:` +
+      `<details${o.papers.length <= 8 ? " open" : ""}><summary>Papers and terms</summary><ul class="papers">${ps}</ul></details>`;
+  }
+  else if (o.kind === "P9") h = "Attention check written by the team (not a scale item).";
+  return `<div class="fact origin"><h4>Where the item came from</h4>${h}</div>`;
+}
 function detail(d){
   const rows = d.steps.map(s => {
     let note = s.text ? `“${hl(s.text)}”` : (s.same ? `<span class="topic">same wording</span>` : "");
@@ -253,8 +322,9 @@ function detail(d){
     return `<tr class="${s.in ? "" : "no"}"><td class="st">${s.s}. ${esc(STAGES[s.s])}</td><td class="pr">${s.in ? "yes" : "–"}</td><td>${note}</td></tr>`;
   }).join("");
   const facts = [];
-  facts.push(`<div class="fact"><h4>Origin</h4>${esc(d.src)} – ${esc(d.srcName)}${d.derived ? `, derived from ${esc(d.derived)}` : ""}` +
-    (d.topic ? `<br>Topic: ${hl(d.topic)}${d.concept ? ` · concept: ${hl(d.concept)}` : ""}` : "") +
+  if (d.origin) facts.push(originFact(d));
+  facts.push(`<div class="fact"><h4>${d.origin ? "Source and concept" : "Origin"}</h4>${esc(d.src)} – ${esc(d.srcName)}${d.derived ? `, derived from ${esc(d.derived)}` : ""}` +
+    (d.topic ? `<br>Topic: ${hl(d.topic)}<br>Concept: ${d.concept ? hl(d.concept) : "none (topic-level item)"}` : "") +
     (d.optional ? `<br>Marked optional in the pool` : "") + `<br>Code in the surveys and phases 2–3: <span class="code">${esc(d.key)}</span></div>`);
   if (d.es2) facts.push(`<div class="fact"><h4>Expert survey 2</h4>Mode ${d.es2.mode} (${LEVEL[d.es2.mode]} relevant)${d.es2.tie ? ", two modes (first in expert order)" : ""}` +
     `<br>Median ${d.es2.median}, mean ${d.es2.mean.toFixed(2)}, ${d.es2.comments} comment${d.es2.comments === 1 ? "" : "s"}` +
@@ -293,7 +363,19 @@ render();
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--team", action="store_true",
+                    help="team version with the origin of each item (restricted texts; written to tmp-data/)")
+    team = ap.parse_args().team
     records, stages = build_records()
+    if team:
+        orig = origins()
+        for r in records:
+            src_item = r["derived"] or r["item"]
+            if src_item in orig:
+                r["origin"] = orig[src_item]
+            elif r["src"] == "P9":
+                r["origin"] = {"kind": "P9"}
     sources = sorted({r["src"] for r in records})
     src_options = "".join(f'<option value="{s}">{s} – {html.escape(SOURCE_NAMES.get(s, s))}</option>' for s in sources)
     labels = {n: PAPER_STAGE_LABELS[p] for n, p in enumerate(paper_stages(), start=1)}
@@ -306,9 +388,14 @@ def main() -> None:
                 .replace("__SRC_OPTIONS__", src_options).replace("__RES_OPTIONS__", res_options)
                 .replace("__LEGEND__", legend).replace("__S__", str(stages[-1]))
                 .replace("__N__", str(len(records))).replace("__DATE__", date.today().isoformat()))
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(page, encoding="utf-8")
-    print(f"Written {OUT} ({len(records)} items, {len(stages)} stages).")
+    out = OUT_TEAM if team else OUT
+    if team:
+        page = page.replace("<body>", "<body>\n<div class=\"team\"><b>Research team only – do not publish.</b> "
+                            "This version shows the experts' suggestions and the items of copyrighted questionnaires.</div>", 1)
+        page = page.replace("<title>", "<title>[TEAM] ", 1)
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(page, encoding="utf-8")
+    print(f"Written {out} ({len(records)} items, {len(stages)} stages{', team version' if team else ''}).")
 
 
 if __name__ == "__main__":

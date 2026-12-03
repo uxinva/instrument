@@ -50,6 +50,8 @@ tr.detail td{background:var(--card);padding:14px 16px 18px}
 .steps tr.no td{color:var(--muted)}
 .dec{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-left:6px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.fact.origin{grid-column:1/-1}.papers{margin:6px 0 0 18px;padding:0}.papers li{margin:4px 0}
+.team{background:#fff4e5;border:1px solid #f0b46c;padding:8px 12px;border-radius:6px;margin:8px 0;font-size:14px}
 .fact{border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13.5px}
 .fact h4{margin:0 0 3px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 mark{background:var(--mark);color:inherit;border-radius:2px}
@@ -82,7 +84,7 @@ validated 13-item scale. Search by item code (with or without hyphens, e.g. <spa
 <tbody id="rows"></tbody>
 </table>
 </main>
-<footer>Generated on 2026-12-02 by <span class="code">phase1-item-development/04_item-flow/item_history_page.py</span>
+<footer>Generated on 2026-12-03 by <span class="code">phase1-item-development/04_item-flow/item_history_page.py</span>
 from the files of the repository. Sources: P0 experts' suggestions (expert survey 1), P1 UEQ+ scales, P2 other
 standardized questionnaires, P3 VA literature, P4 added in the cognitive interviews, P9 attention checks.
 Expert survey 2: relevance from 1 = never to 5 = always relevant (32 experts); statements with mode ≤ 3 were removed.
@@ -106,7 +108,9 @@ function hl(text){
 function matches(d){
   const q = $("#q").value.trim(); if (!q) return true;
   if (/^p\s*\d[\d\s-]*[a-z]?$/i.test(q)) { const k = key(q); return d.key === k || d.key.startsWith(k); }
-  const hay = [d.item, d.topic, d.concept, d.wording, ...d.steps.map(s => s.text), ...d.steps.map(s => s.dec)].join(" ").toLowerCase();
+  const o = d.origin || {};
+  const hay = [d.item, d.topic, d.concept, d.wording, ...d.steps.map(s => s.text), ...d.steps.map(s => s.dec),
+    o.text || "", o.item || "", o.scale || "", ...(o.papers || []).map(p => p.title + " " + p.terms.join(" "))].join(" ").toLowerCase();
   return terms().every(w => hay.includes(w));
 }
 function resultOf(d){
@@ -119,6 +123,21 @@ function track(d){
   return `<div class="track" aria-label="present at stages ${d.steps.filter(s=>s.in).map(s=>s.s).join(', ')}">` +
     d.steps.map(s => `<span class="dot ${s.in ? "in" : ""} ${s.in && d.final ? "last-final" : ""}" title="${s.s}. ${esc(STAGES[s.s])}: ${s.in ? "present" : "absent"}"></span>`).join("") + `</div>`;
 }
+function q(t){ return `“${hl(t)}”`; }
+function originFact(d){
+  const o = d.origin; let h = "";
+  if (o.kind === "P0") h = `Expert suggestion (expert survey 1, Task 2${o.answers ? ", answer " + esc(o.answers) : ""}):<br>${q(o.text)}`;
+  else if (o.kind === "P1") h = `UEQ+ scale <b>${esc(o.scale)}</b>, item:<br>${q(o.item)}${o.pair ? `<br>Adjective pair: ${esc(o.pair)}` : ""}`;
+  else if (o.kind === "P2") h = `Questionnaire <b>${esc(o.scale)}</b>${o.sub ? `, subscale ${esc(o.sub)}` : ""}, item:<br>${q(o.item)}`;
+  else if (o.kind === "P3") {
+    const ps = o.papers.map(p => `<li>${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}` +
+      `${p.venue ? ` <span class="topic">(${esc(p.venue)} ${esc(p.year)})</span>` : ""}${p.terms.length ? `<br><span class="topic">terms: ${p.terms.map(esc).join("; ")}</span>` : ""}</li>`).join("");
+    h = `${o.n} literature terms (${esc(o.rule)}), from ${o.papers.length} paper${o.papers.length === 1 ? "" : "s"}:` +
+      `<details${o.papers.length <= 8 ? " open" : ""}><summary>Papers and terms</summary><ul class="papers">${ps}</ul></details>`;
+  }
+  else if (o.kind === "P9") h = "Attention check written by the team (not a scale item).";
+  return `<div class="fact origin"><h4>Where the item came from</h4>${h}</div>`;
+}
 function detail(d){
   const rows = d.steps.map(s => {
     let note = s.text ? `“${hl(s.text)}”` : (s.same ? `<span class="topic">same wording</span>` : "");
@@ -126,8 +145,9 @@ function detail(d){
     return `<tr class="${s.in ? "" : "no"}"><td class="st">${s.s}. ${esc(STAGES[s.s])}</td><td class="pr">${s.in ? "yes" : "–"}</td><td>${note}</td></tr>`;
   }).join("");
   const facts = [];
-  facts.push(`<div class="fact"><h4>Origin</h4>${esc(d.src)} – ${esc(d.srcName)}${d.derived ? `, derived from ${esc(d.derived)}` : ""}` +
-    (d.topic ? `<br>Topic: ${hl(d.topic)}${d.concept ? ` · concept: ${hl(d.concept)}` : ""}` : "") +
+  if (d.origin) facts.push(originFact(d));
+  facts.push(`<div class="fact"><h4>${d.origin ? "Source and concept" : "Origin"}</h4>${esc(d.src)} – ${esc(d.srcName)}${d.derived ? `, derived from ${esc(d.derived)}` : ""}` +
+    (d.topic ? `<br>Topic: ${hl(d.topic)}<br>Concept: ${d.concept ? hl(d.concept) : "none (topic-level item)"}` : "") +
     (d.optional ? `<br>Marked optional in the pool` : "") + `<br>Code in the surveys and phases 2–3: <span class="code">${esc(d.key)}</span></div>`);
   if (d.es2) facts.push(`<div class="fact"><h4>Expert survey 2</h4>Mode ${d.es2.mode} (${LEVEL[d.es2.mode]} relevant)${d.es2.tie ? ", two modes (first in expert order)" : ""}` +
     `<br>Median ${d.es2.median}, mean ${d.es2.mean.toFixed(2)}, ${d.es2.comments} comment${d.es2.comments === 1 ? "" : "s"}` +
