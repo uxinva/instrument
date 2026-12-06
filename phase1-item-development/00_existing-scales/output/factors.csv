@@ -1,0 +1,121 @@
+questionnaire,sheet_questionnaire,factor,item_rows,vote_A,vote_F,vote_EL,vote_EM,vote_P,votes_given,split,consensus,discussion,status,decision,basis
+SUS,SUS,Usability,10,R,,R,R,,3,False,INCLUDE,ok,factor,INCLUDE,consensus in the sheet
+UEQ,UEQ,Attractiveness,6,R,R,R,R,R,5,False,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+UEQ,UEQ,Dependability,4,R,R,R,R,P,5,True,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+UEQ,UEQ,Efficiency,4,R,R,R,R,R,5,False,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+UEQ,UEQ,Novelty,4,N,,N,R,P,4,True,MAYBE,,factor,MAYBE,consensus in the sheet
+UEQ,UEQ,Perspicuity,4,R,R,R,R,R,5,False,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+UEQ,UEQ,Stimulation,4,R,,R,R,P,4,True,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+NASA-TLX,NASA-TLX,Mental demand,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+NASA-TLX,NASA-TLX,Physical demand,1,N,N,N,N,P,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+NASA-TLX,NASA-TLX,Temporal demand,1,N,N,N,R,R,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+NASA-TLX,NASA-TLX,Performance,1,P,R,R,R,R,5,True,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+NASA-TLX,NASA-TLX,Effort,1,P,R,R,R,R,5,True,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+NASA-TLX,NASA-TLX,Frustration level,1,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+USE,USE,Usefulness,8,R,R,R,R,R,5,False,INCLUDE,Usefulness-Fulfillment of a need,factor,INCLUDE,consensus in the sheet
+USE,USE,Ease of Use,11,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+USE,USE,Ease of Learning,4,R,,R,R,R,4,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+USE,USE,Satisfaction,7,P,R,R,R,R,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+Power User Scale,Power User Scale,Attitude toward content,13,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+AttrakDiff,AttrakDiff,Ergonomic quality,7,P,R,,R,R,4,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+AttrakDiff,With the help of the word pairs please enter what you consider the most appropriate description for <the product> Comprehensible Incomprehensible,Ergonomic quality,1,,,,,,0,False,,,not a factor: AttrakDiff row with the instruction text in the scale cell,,
+AttrakDiff,AttrakDiff,Hedonic quality,7,P,,,R,P,3,True,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+AttrakDiff,AttrakDiff,Appealingness,8,P,R,R,R,R,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+IMI (Intrinsic Motivation Inventory),Intrinsic Motivation,Perceived competence,5,R,R,,R,,3,False,,,factor,INCLUDE,team decision 2026-12-06
+IMI (Intrinsic Motivation Inventory),Intrinsic Motivation,Effort-importance,4,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+IMI (Intrinsic Motivation Inventory),Intrinsic Motivation,Interest-enjoyment,5,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+IMI (Intrinsic Motivation Inventory),Intrinsic Motivation,Tension-pressure,1,N,,N,R,P,4,True,EXCLUDE,NOK - changed,factor,EXCLUDE,consensus in the sheet
+IMI (Intrinsic Motivation Inventory),Intrinsic Motivation,,3,,,,,,0,False,,,not a factor: item rows without a factor name,,
+IPQ (igroup Presence Questionnaire),IPQ (igroup presence questionnaire),Presence (general),1,N,N,,N,N,4,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+IPQ (igroup Presence Questionnaire),IPQ (igroup presence questionnaire),,9,,,,,,0,False,,,not a factor: item rows without a factor name,,
+IPQ (igroup Presence Questionnaire),IPQ (igroup presence questionnaire),Spatial presence,1,N,N,N,N,N,5,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+IPQ (igroup Presence Questionnaire),IPQ (igroup presence questionnaire),Involvement,4,N,R,R,R,N,5,True,MAYBE,NOK,factor,MAYBE,consensus in the sheet
+IPQ (igroup Presence Questionnaire),IPQ (igroup presence questionnaire),Realness,1,N,R,N,N,N,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Trust between People and Automation,Trust betwee People and Automation Scale,(single factor),12,R,R,R,N,R,5,True,INCLUDE,NOK,factor,INCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence,Focus,1,,R,R,R,P,4,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),Focus,5,,,,,,0,False,,,not a factor: repeated entry of the Presence Questionnaire,,
+Presence and Immersive Tendency (PQ/ITQ),Presence,Games,1,N,N,N,N,P,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),,4,,,,,,0,False,,,not a factor: item rows without a factor name,,
+Presence and Immersive Tendency (PQ/ITQ),Presence,Involvement,1,N,R,,R,P,4,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),Involvement,7,,,,,,0,False,,,not a factor: repeated entry of the Presence Questionnaire,,
+Presence and Immersive Tendency (PQ/ITQ),Presence,Auditory,1,N,N,N,N,N,5,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence,Haptic,1,N,N,N,N,N,5,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence,Interface Quality,1,R,R,R,,R,4,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),Interface Quality,3,,,,,,0,False,,,not a factor: repeated entry of the Presence Questionnaire,,
+Presence and Immersive Tendency (PQ/ITQ),Presence,Involvement/Control,1,P,R,R,R,P,5,True,MAYBE,NOK,factor,MAYBE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),Involvement/Control,9,,,,,,0,False,,,not a factor: repeated entry of the Presence Questionnaire,,
+Presence and Immersive Tendency (PQ/ITQ),Presence,Natural,1,N,R,R,N,R,5,True,INCLUDE,NOK - changed,factor,INCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),Natural,2,,,,,,0,False,,,not a factor: repeated entry of the Presence Questionnaire,,
+Presence and Immersive Tendency (PQ/ITQ),Presence,Resolution,1,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+Presence and Immersive Tendency (PQ/ITQ),Presence (include Presence and Immersive tendency questionnaires below),Resolution,2,,,,,,0,False,,,not a factor: repeated entry of the Presence Questionnaire,,
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Meaning,3,R,,R,,P,3,True,MAYBE,NOK,factor,MAYBE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Mastery,6,R,N,R,,P,4,True,MAYBE,OK,factor,MAYBE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Autonomy,4,R,R,R,R,P,5,True,INCLUDE,NOK,factor,INCLUDE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Curiosity,3,P,R,N,R,P,5,True,MAYBE,,factor,MAYBE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Ease of control,3,P,R,R,R,P,5,True,MAYBE,,factor,MAYBE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Challenge,1,N,N,N,R,N,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),,2,,,,,,0,False,,,not a factor: item rows without a factor name,,
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Progress feedback,3,N,R,R,R,P,5,True,MAYBE,OK,factor,MAYBE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Audiovisual appeal,3,R,R,N,R,R,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+PXI (Player Experience Inventory),PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Goals and rules,3,,R,N,R,N,4,True,MAYBE,OK,factor,MAYBE,consensus in the sheet
+SAM (Self-Assessment Manikin),Emotions - SAM non-verbal pictorial X Semantic Differential scale),Pleasure,6,P,R,R,R,P,5,True,MAYBE,NOK - change?,factor,MAYBE,consensus in the sheet
+SAM (Self-Assessment Manikin),Emotions - SAM non-verbal pictorial X Semantic Differential scale),Arousal,6,N,R,,R,N,4,True,MAYBE,NOK - change?,factor,MAYBE,consensus in the sheet
+SAM (Self-Assessment Manikin),Emotions - SAM non-verbal pictorial X Semantic Differential scale),Dominance,6,N,R,R,R,N,5,True,MAYBE,NOK - change?,factor,MAYBE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,Perceived recommendation quality,1,N,N,N,R,N,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,,14,,,,,,0,False,,,not a factor: item rows without a factor name,,
+Recommender systems (user-centric evaluation),Recommender Systems,Effort to use the system,4,P,R,R,R,P,5,True,INCLUDE,!,factor,INCLUDE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,Perceived system effectiveness and fun,10,P,R,N,R,P,5,True,MAYBE,,factor,MAYBE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,Choice satisfaction,1,N,N,N,N,N,5,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,Intention to provide feedback,1,N,R,N,R,N,5,True,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,General trust in technology,4,N,R,R,N,P,5,True,MAYBE,,factor,MAYBE,consensus in the sheet
+Recommender systems (user-centric evaluation),Recommender Systems,System-specific privacy concern,1,N,N,N,N,N,5,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+meCUE,meCUE,,3,N,,,,,1,False,,,not a factor: item rows without a factor name,,
+meCUE,meCUE,"Usefulness (F),",4,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+meCUE,meCUE,Usability (U),4,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+meCUE,meCUE,"Visual aesthetics (A),",3,P,R,R,R,R,5,True,INCLUDE,OK,factor,INCLUDE,consensus in the sheet
+meCUE,meCUE,"Status (S),",1,N,N,N,N,N,5,False,EXCLUDE,OK,factor,EXCLUDE,consensus in the sheet
+meCUE,meCUE,Commitment (C),3,N,R,N,N,N,5,True,INCLUDE,NOK,factor,INCLUDE,consensus in the sheet
+meCUE,meCUE,"Positive Emotions (PA, PD),",6,N,R,N,R,P,5,True,INCLUDE,NOK,factor,INCLUDE,consensus in the sheet
+meCUE,meCUE,"Negative Emotions (NA, ND)",6,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+meCUE,meCUE,"Intention to use (IN),",3,R,,R,R,P,4,True,MAYBE,,factor,MAYBE,consensus in the sheet
+meCUE,meCUE,Product loyalty (L),3,R,,N,N,N,4,True,MAYBE,,factor,MAYBE,consensus in the sheet
+meCUE,meCUE,Overall attractiveness,5,R,R,R,R,N,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+QUIS,QUIS,,1,,,,,,0,False,,,not a factor: item rows without a factor name,,
+QUIS,QUIS,Overall reactions to the software,6,P,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+QUIS,QUIS,Screen,4,P,R,R,R,N,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+QUIS,QUIS,Terminology and system information,8,R,,R,R,P,4,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+QUIS,QUIS,Learning,6,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+QUIS,QUIS,System capabilities,4,P,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUMI,SUMI,Global,1,,,,,,0,False,,,factor,,"global score, not assessed"
+SUMI,SUMI,Efficiency,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUMI,SUMI,Affect,1,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUMI,SUMI,Helpfulness,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUMI,SUMI,Control,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUMI,SUMI,Learnability,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUMI,SUMI,,49,,,,,,0,False,,,not a factor: item rows without a factor name,,
+PSSUQ,PSSUQ,,1,,,,,,0,False,,,not a factor: item rows without a factor name,,
+PSSUQ,PSSUQ,System Quality,6,R,R,,R,R,4,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+PSSUQ,PSSUQ,Information Quality,6,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+PSSUQ,PSSUQ,Interface Quality,3,R,R,R,R,P,5,True,INCLUDE,,factor,INCLUDE,consensus in the sheet
+PSSUQ,PSSUQ,Overall Quality,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUPR-Q,SUPR-Q,Overall Quality,1,,,,,,0,False,,,factor,,"global score, not assessed"
+SUPR-Q,SUPR-Q,Usability,2,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+SUPR-Q,SUPR-Q,Trust,2,N,R,R,N,R,5,True,INCLUDE,NOK,factor,INCLUDE,consensus in the sheet
+SUPR-Q,SUPR-Q,Loyalty,2,R,,,N,N,3,True,MAYBE,,factor,MAYBE,consensus in the sheet
+SUPR-Q,SUPR-Q,Appearance,1,R,R,R,R,R,5,False,INCLUDE,,factor,INCLUDE,consensus in the sheet
+PREVis,PREVis,Understand,3,,,,,,0,False,,,factor,,assessed at item level only
+PREVis,PREVis,Layout,3,,,,,,0,False,,,factor,,assessed at item level only
+PREVis,PREVis,DataFeat,2,,,,,,0,False,,,factor,,assessed at item level only
+PREVis,PREVis,DataRead,3,,,,,,0,False,,,factor,,assessed at item level only
+BeauVis,BEAUVis,Aesthetic Pleasure,5,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Aesthetics,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Captivation,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Challenge,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Control,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Discovery,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Exploration,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Creativity,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Attention,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Interest,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Novelty,2,,,,,,0,False,,,factor,,assessed at item level only
+VisEngage,VisEngage,Autotelism,2,,,,,,0,False,,,factor,,assessed at item level only

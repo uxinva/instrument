@@ -1,0 +1,10 @@
+status,basis,decision,factors
+factor,assessed at item level only,-,16
+factor,consensus in the sheet,EXCLUDE,15
+factor,consensus in the sheet,INCLUDE,53
+factor,consensus in the sheet,MAYBE,17
+factor,"global score, not assessed",-,2
+factor,team decision 2026-12-06,INCLUDE,1
+not a factor: AttrakDiff row with the instruction text in the scale cell,-,-,1
+not a factor: item rows without a factor name,-,-,9
+not a factor: repeated entry of the Presence Questionnaire,-,-,6

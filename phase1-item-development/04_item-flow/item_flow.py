@@ -222,6 +222,8 @@ def latex_final_items(traj: pd.DataFrame, hist: pd.DataFrame) -> str:
 
 P2_LABELS = {  # display names of the questionnaires of P2 (as written in the team sheet → paper)
     "Presence (include Presence and Immersive tendency questionnaires below)": "Presence and Immersive Tendency",
+    # The sheet lists the Presence Questionnaire twice (PQ and ITQ items, Witmer & Singer 1998): one questionnaire.
+    "Presence": "Presence and Immersive Tendency",
     "PXI Player Experience Inventory (Funcional and Psychosocial Consequences)": "PXI (Player Experience Inventory)",
     "Emotions - SAM non-verbal pictorial X Semantic Differential scale)": "SAM (Self-Assessment Manikin)",
     "IPQ (igroup presence questionnaire)": "IPQ (igroup Presence Questionnaire)",
@@ -232,7 +234,9 @@ P2_LABELS = {  # display names of the questionnaires of P2 (as written in the te
 
 def p2_label(name: str) -> str:
     if str(name).startswith("With the help of the word pairs"):
-        return "UEQ"  # the UEQ instruction text leaked into the scale column of one row
+        # The AttrakDiff instruction text leaked into the scale column of one row (factor "Ergonomic
+        # quality", next to the AttrakDiff rows; corrected 2026-12-06, it was counted as UEQ before).
+        return "AttrakDiff"
     return P2_LABELS.get(name, name)
 
 
@@ -353,7 +357,7 @@ def main() -> None:
                  "classification": "; ".join(f"{k}: {v}" for k, v in p1["recommendation"].value_counts().items()),
                  "items_in_pool": int(pool_by_source.get("P1", 0)), "optional_items": int(optional.get("P1", 0))})
     rows.append({"source": "P2", "description": "Items of other standardized questionnaires, compared with P0+P1",
-                 "material": f"{len(p2)} items of {p2['scale'].nunique()} questionnaires",
+                 "material": f"{len(p2)} items of {p2['scale'].map(p2_label).nunique()} questionnaires",
                  "classification": "; ".join(f"{k}: {v}" for k, v in p2["classification"].value_counts().items()),
                  "items_in_pool": int(pool_by_source.get("P2", 0)), "optional_items": int(optional.get("P2", 0))})
     p3_final = p3["final_topic_concept"].fillna("")

@@ -1,0 +1,121 @@
+questionnaire,factor,item_rows,rating_A,rating_F,rating_EL,rating_EM,rating_P,consensus,discussion
+SUS,Usability,10,Relevant,,Relevant,Relevant,,INCLUDE,ok
+UEQ,Attractiveness,6,Relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,OK
+UEQ,Dependability,4,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,OK
+UEQ,Efficiency,4,Relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,OK
+UEQ,Novelty,4,Not relevant for VIS,See comments,Not relevant for VIS,Relevant,Partially relevant,MAYBE,
+UEQ,Perspicuity,4,Relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,OK
+UEQ,Stimulation,4,Relevant,See comments,Relevant,Relevant,Partially relevant,INCLUDE,OK
+NASA-TLX,Mental demand,1,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+NASA-TLX,Physical demand,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Partially relevant,EXCLUDE,OK
+NASA-TLX,Temporal demand,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Relevant,Relevant - need adaptations,EXCLUDE,OK
+NASA-TLX,Performance,1,Partially relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,OK
+NASA-TLX,Effort,1,Partially relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,OK
+NASA-TLX,Frustration level,1,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+USE,Usefulness,8,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,Usefulness-Fulfillment of a need
+USE,Ease of Use,11,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+USE,Ease of Learning,4,Relevant,See comments,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+USE,Satisfaction,7,Partially relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+Power User Scale,Attitude toward content,13,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+AttrakDiff,Ergonomic quality,7,Partially relevant,Relevant,See comments,Relevant,Relevant - need adaptations,INCLUDE,
+With the help of the word pairs please enter what you consider the most appropriate description for <the product> Comprehensible Incomprehensible,Ergonomic quality,1,,,,,,,
+AttrakDiff,Hedonic quality,7,Partially relevant,See comments,See comments,Relevant,Partially relevant,INCLUDE,OK
+AttrakDiff,Appealingness,8,Partially relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+Intrinsic Motivation,Perceived competence,5,Relevant,Relevant,,Relevant,,,
+Intrinsic Motivation,Effort-importance,4,Relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+Intrinsic Motivation,Interest-enjoyment,5,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+Intrinsic Motivation,Tension-pressure,1,Not relevant for VIS,See comments,Not relevant for VIS,Relevant,Partially relevant,EXCLUDE,NOK - changed
+Intrinsic Motivation,,3,,,,,,,
+IPQ (igroup presence questionnaire),Presence (general),1,Not relevant for VIS,Not relevant for VIS,See comments,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+IPQ (igroup presence questionnaire),,9,,,,,,,
+IPQ (igroup presence questionnaire),Spatial presence,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+IPQ (igroup presence questionnaire),Involvement,4,Not relevant for VIS,Relevant,Relevant,Relevant,Not relevant for VIS,MAYBE,NOK
+IPQ (igroup presence questionnaire),Realness,1,Not relevant for VIS,Relevant,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+Trust betwee People and Automation Scale,,12,Relevant - need adaptations,Relevant,Relevant,Not relevant for VIS,Essential - need detailing,INCLUDE,NOK
+Presence,Focus,1,See comments,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+Presence (include Presence and Immersive tendency questionnaires below),Focus,5,,,,,,,
+Presence,Games,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Partially relevant,EXCLUDE,OK
+Presence (include Presence and Immersive tendency questionnaires below),,4,,,,,,,
+Presence,Involvement,1,Not relevant for VIS,Relevant,See comments,Relevant,Partially relevant,INCLUDE,
+Presence (include Presence and Immersive tendency questionnaires below),Involvement,7,,,,,,,
+Presence,Auditory,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+Presence,Haptic,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+Presence,Interface Quality,1,Relevant,Relevant,Relevant,See comments,Relevant - need adaptations,INCLUDE,
+Presence (include Presence and Immersive tendency questionnaires below),Interface Quality,3,,,,,,,
+Presence,Involvement/Control,1,Partially relevant,Relevant,Relevant,Relevant,Partially relevant,MAYBE,NOK
+Presence (include Presence and Immersive tendency questionnaires below),Involvement/Control,9,,,,,,,
+Presence,Natural,1,Not relevant for VIS,Relevant,Relevant,Not relevant for VIS,Relevant - need adaptations,INCLUDE,NOK - changed
+Presence (include Presence and Immersive tendency questionnaires below),Natural,2,,,,,,,
+Presence,Resolution,1,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+Presence (include Presence and Immersive tendency questionnaires below),Resolution,2,,,,,,,
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Meaning,3,Relevant - need adaptations,See comments,Relevant,See comments,Partially relevant,MAYBE,NOK
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Mastery,6,Relevant - need adaptations,Not relevant for VIS,Relevant,See comments,Partially relevant,MAYBE,OK
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Autonomy,4,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,NOK
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Curiosity,3,Partially relevant,Relevant,Not relevant for VIS,Relevant,Partially relevant,MAYBE,
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Ease of control,3,Partially relevant,Relevant,Relevant,Relevant,Partially relevant,MAYBE,
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Challenge,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Relevant,Not relevant for VIS,EXCLUDE,OK
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),,2,,,,,,,
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Progress feedback,3,Not relevant for VIS,Relevant,Relevant,Relevant,Partially relevant,MAYBE,OK
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Audiovisual appeal,3,Relevant,Relevant,Not relevant for VIS,Relevant,Relevant - need adaptations,INCLUDE,
+PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Goals and rules,3,See comments,Relevant,Not relevant for VIS,Relevant,Not relevant for VIS,MAYBE,OK
+Emotions - SAM non-verbal pictorial X Semantic Differential scale),Pleasure,6,Partially relevant,Relevant,Relevant,Relevant,Partially relevant,MAYBE,NOK - change?
+Emotions - SAM non-verbal pictorial X Semantic Differential scale),Arousal,6,Not relevant for VIS,Relevant,See comments,Relevant,Not relevant for VIS,MAYBE,NOK - change?
+Emotions - SAM non-verbal pictorial X Semantic Differential scale),Dominance,6,Not relevant for VIS,Relevant,Relevant,Relevant,Not relevant for VIS,MAYBE,NOK - change?
+Recommender Systems,Perceived recommendation quality,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Relevant,Not relevant for VIS,EXCLUDE,OK
+Recommender Systems,,14,,,,,,,
+Recommender Systems,Effort to use the system,4,Partially relevant,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,!
+Recommender Systems,Perceived system effectiveness and fun,10,Partially relevant,Relevant,Not relevant for VIS,Relevant,Partially relevant,MAYBE,
+Recommender Systems,Choice satisfaction,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+Recommender Systems,Intention to provide feedback,1,Not relevant for VIS,Relevant,Not relevant for VIS,Relevant,Not relevant for VIS,EXCLUDE,OK
+Recommender Systems,General trust in technology,4,Not relevant for VIS,Relevant,Relevant,Not relevant for VIS,Partially relevant,MAYBE,
+Recommender Systems,System-specific privacy concern,1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+meCUE,,3,Not relevant for VIS,,,,,,
+meCUE,"Usefulness (F),",4,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+meCUE,Usability (U),4,Relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+meCUE,"Visual aesthetics (A),",3,Partially relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,OK
+meCUE,"Status (S),",1,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,EXCLUDE,OK
+meCUE,Commitment (C),3,Not relevant for VIS,Relevant,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,INCLUDE,NOK
+meCUE,"Positive Emotions (PA, PD),",6,Not relevant for VIS,Relevant,Not relevant for VIS,Relevant,Partially relevant,INCLUDE,NOK
+meCUE,"Negative Emotions (NA, ND)",6,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+meCUE,"Intention to use (IN),",3,Relevant - need adaptations,See comments,Relevant,Relevant,Partially relevant,MAYBE,
+meCUE,Product loyalty (L),3,Relevant - need adaptations,See comments,Not relevant for VIS,Not relevant for VIS,Not relevant for VIS,MAYBE,
+meCUE,Overall attractiveness,5,Relevant - need adaptations,Relevant,Relevant,Relevant,Not relevant for VIS,INCLUDE,
+QUIS,,1,,,,,,,
+QUIS,Overall reactions to the software,6,Partially relevant,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+QUIS,Screen,4,Partially relevant,Relevant,Relevant,Relevant,Not relevant for VIS,INCLUDE,
+QUIS,Terminology and system information,8,Relevant - need adaptations,See comments,Relevant,Relevant,Partially relevant,INCLUDE,
+QUIS,Learning,6,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+QUIS,System capabilities,4,Partially relevant,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+SUMI,Global,1,,,,,,,
+SUMI,Efficiency,1,Relevant,Relevant,Relevant,Relevant,Relevant,INCLUDE,
+SUMI,Affect,1,Relevant,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+SUMI,Helpfulness,1,Relevant,Relevant,Relevant,Relevant,Relevant,INCLUDE,
+SUMI,Control,1,Relevant,Relevant,Relevant,Relevant,Relevant,INCLUDE,
+SUMI,Learnability,1,Relevant,Relevant,Relevant,Relevant,Relevant,INCLUDE,
+SUMI,,49,,,,,,,
+PSSUQ,,1,,,,,,,
+PSSUQ,System Quality,6,Relevant,Relevant,Similar to other,Relevant,Relevant - need adaptations,INCLUDE,
+PSSUQ,Information Quality,6,Relevant - need adaptations,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+PSSUQ,Interface Quality,3,Relevant,Relevant,Relevant,Relevant,Partially relevant,INCLUDE,
+PSSUQ,Overall Quality,1,Relevant,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+SUPR-Q,Overall Quality,1,,,,,,,
+SUPR-Q,Usability,2,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+SUPR-Q,Trust,2,Not relevant for VIS,Relevant,Relevant,Not relevant for VIS,Relevant - need adaptations,INCLUDE,NOK
+SUPR-Q,Loyalty,2,Relevant - need adaptations,See comments,See comments,Not relevant for VIS,Not relevant for VIS,MAYBE,
+SUPR-Q,Appearance,1,Relevant - need adaptations,Relevant,Relevant,Relevant,Relevant - need adaptations,INCLUDE,
+PREVis,Understand,3,,,,,,,
+PREVis,Layout,3,,,,,,,
+PREVis,DataFeat,2,,,,,,,
+PREVis,DataRead,3,,,,,,,
+BEAUVis,Aesthetic Pleasure,5,,,,,,,
+VisEngage,Aesthetics,2,,,,,,,
+VisEngage,Captivation,2,,,,,,,
+VisEngage,Challenge,2,,,,,,,
+VisEngage,Control,2,,,,,,,
+VisEngage,Discovery,2,#REF!,#REF!,#REF!,#REF!,#REF!,,
+VisEngage,Exploration,2,#REF!,#REF!,#REF!,#REF!,#REF!,,
+VisEngage,Creativity,2,#REF!,#REF!,#REF!,#REF!,#REF!,,
+VisEngage,Attention,2,#REF!,#REF!,#REF!,#REF!,#REF!,,
+VisEngage,Interest,2,#REF!,#REF!,#REF!,#REF!,#REF!,,
+VisEngage,Novelty,2,#REF!,#REF!,#REF!,#REF!,#REF!,,
+VisEngage,Autotelism,2,#REF!,#REF!,#REF!,#REF!,#REF!,,

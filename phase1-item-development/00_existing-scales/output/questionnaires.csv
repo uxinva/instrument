@@ -1,0 +1,22 @@
+questionnaire,source,factors,INCLUDE,MAYBE,EXCLUDE,not_assessed,p2_items,p2_include,p2_maybe,p2_exclude
+SUS,Perrig et al. 2024,1,1,0,0,0,10,10,0,0
+UEQ,Perrig et al. 2024 and Darin et al. 2019,6,5,1,0,0,26,22,4,0
+NASA-TLX,Perrig et al. 2024,6,4,0,2,0,8,5,0,3
+USE,Perrig et al. 2024 and Darin et al. 2019,4,4,0,0,0,30,30,0,0
+Power User Scale,Perrig et al. 2024,1,1,0,0,0,13,13,0,0
+AttrakDiff,Perrig et al. 2024 and Darin et al. 2019,3,3,0,0,0,23,23,0,0
+IMI (Intrinsic Motivation Inventory),Perrig et al. 2024 and Darin et al. 2019,4,3,0,1,0,18,14,0,4
+IPQ (igroup Presence Questionnaire),Perrig et al. 2024 and Darin et al. 2019,4,0,1,3,0,17,0,4,13
+Trust between People and Automation,Perrig et al. 2024 and Darin et al. 2019,1,1,0,0,0,12,12,0,0
+Presence and Immersive Tendency (PQ/ITQ),Perrig et al. 2024 and Darin et al. 2019,9,5,1,3,0,41,24,10,7
+PXI (Player Experience Inventory),Perrig et al. 2024,9,2,6,1,0,31,7,21,3
+SAM (Self-Assessment Manikin),Perrig et al. 2024 and Darin et al. 2019,3,0,3,0,0,18,0,18,0
+Recommender systems (user-centric evaluation),Perrig et al. 2024,7,1,2,4,0,36,4,14,18
+QUIS,Darin et al. 2019,5,5,0,0,0,29,29,0,0
+SUMI,Darin et al. 2019,6,5,0,0,1,55,55,0,0
+PSSUQ,Darin et al. 2019,4,4,0,0,0,17,17,0,0
+SUPR-Q,Darin et al. 2019,5,3,1,0,1,9,7,2,0
+meCUE,Prior work; van Willigen 2019,10,7,2,1,0,41,31,6,4
+PREVis,Visualization research,4,0,0,0,4,11,11,0,0
+BeauVis,Visualization research,1,0,0,0,1,5,5,0,0
+VisEngage,Visualization research,11,0,0,0,11,22,22,0,0

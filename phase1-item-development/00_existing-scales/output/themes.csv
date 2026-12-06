@@ -1,0 +1,14 @@
+theme,questionnaire_factors,questionnaires,questionnaire_list,heuristic_elements,heuristics_list,note
+Ease of Use,5,5,SUS; USE; AttrakDiff; SUPR-Q; meCUE,1,Scholtz; Adagha et al.,
+Ease of Learning,4,4,USE; QUIS; SUMI; PSSUQ,2,Scapin and Bastien; Freitas et al.,
+Satisfaction,26,15,UEQ; NASA-TLX; USE; AttrakDiff; IMI (Intrinsic Motivation Inventory); IPQ (igroup Presence Questionnaire); Presence and Immersive Tendency (PQ/ITQ); PXI (Player Experience Inventory); SAM (Self-Assessment Manikin); Recommender systems (user-centric evaluation); QUIS; SUMI; PSSUQ; SUPR-Q; meCUE,0,,
+Understandability,4,4,UEQ; NASA-TLX; AttrakDiff; Presence and Immersive Tendency (PQ/ITQ),6,Scholtz; Adagha et al.; Wall et al.; Scapin and Bastien; Freitas et al.,
+Effectiveness,3,3,USE; SUMI; meCUE,2,Scholtz; Adagha et al.,
+Efficiency,8,7,UEQ; NASA-TLX; IMI (Intrinsic Motivation Inventory); Recommender systems (user-centric evaluation); QUIS; SUMI; PSSUQ,2,Wall et al.; Freitas et al.,
+Trust in the system,12,10,UEQ; AttrakDiff; Trust between People and Automation; Presence and Immersive Tendency (PQ/ITQ); PXI (Player Experience Inventory); SAM (Self-Assessment Manikin); Recommender systems (user-centric evaluation); QUIS; SUMI; SUPR-Q,3,Scholtz; Adagha et al.; Scapin and Bastien,
+Trust in the data,4,4,Power User Scale; Presence and Immersive Tendency (PQ/ITQ); Recommender systems (user-centric evaluation); PSSUQ,2,Scholtz; Adagha et al.; Wall et al.,
+Visual Quality,3,3,Presence and Immersive Tendency (PQ/ITQ); QUIS; meCUE,5,Scapin and Bastien; Freitas et al.,
+Flexibility,4,4,UEQ; AttrakDiff; Trust between People and Automation; PXI (Player Experience Inventory),2,Scholtz; Adagha et al.; Scapin and Bastien,
+Insights,0,0,,1,Wall et al.,WALL 2019 - Value driven
+Collaboration,0,0,,1,Scholtz; Adagha et al.,SCHOLTZ 2006
+Visualization tasks,0,0,,11,Scholtz; Adagha et al.; Freitas et al.; Shneiderman,Many heuristics papers deal with tasks - that is a well studied aspect of visualization

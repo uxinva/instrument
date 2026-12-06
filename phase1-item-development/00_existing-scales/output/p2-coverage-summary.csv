@@ -1,0 +1,7 @@
+classification,mapping,items
+EXCLUDE,other,52
+INCLUDE,existing concept,238
+INCLUDE,new concept,59
+INCLUDE,other,44
+MAYBE,new concept,19
+MAYBE,other,60

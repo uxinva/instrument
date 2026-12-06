@@ -1,0 +1,116 @@
+theme,main_factor,source_type,source,element,sheet_row
+Ease of Use,Ease of Use,questionnaire,SUS,Usability,5
+Ease of Use,Ease of Use,questionnaire,USE,Ease of Use,5
+Ease of Use,Ease of Use,questionnaire,AttrakDiff,Ergonomic quality,5
+Ease of Use,Ease of Use,questionnaire,meCUE,Usability (U),5
+Ease of Use,Ease of Use,questionnaire,SUPR-Q,Usability,5
+Ease of Use,Ease of Use,vis-heuristics,Scholtz + Adagha,Interaction,5
+Ease of Learning,Ease of Learning,questionnaire,USE,Ease of Learning,7
+Ease of Learning,Ease of Learning,questionnaire,QUIS,System Capacilities - Learning,7
+Ease of Learning,Ease of Learning,questionnaire,SUMI,Learnability,7
+Ease of Learning,Ease of Learning,questionnaire,PSSUQ,System Quality,7
+Ease of Learning,Ease of Learning,vis-heuristics,Scapin et al.,Guidance,7
+Ease of Learning,Ease of Learning,vis-heuristics,Freitas et al.,Orientation and help,7
+Satisfaction,Affect,questionnaire,Emotions - SAM non-verbal pictorial X Semantic Differential scale),Pleasure,9
+Satisfaction,Affect,questionnaire,SUMI,Affect,9
+Satisfaction,Focus,questionnaire,Presence (include Presence and Immersive tendency questionnaires below),Focus,10
+Satisfaction,"Stimulation: Motivation,",questionnaire,UEQ,Stimulation,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,NASA-TLX,Frustration level,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,AttrakDiff,Hedonic quality,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,Intrinsic Motivation,Interest-enjoyment,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,IPQ (igroup presence questionnaire),Involvement,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,Presence (include Presence and Immersive tendency questionnaires below),Involvement,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,Emotions - SAM non-verbal pictorial X Semantic Differential scale),Arousal,11
+Satisfaction,"Stimulation: Motivation,",questionnaire,meCUE,,11
+Satisfaction,Satisfaction,questionnaire,USE,Satisfaction,12
+Satisfaction,Satisfaction,questionnaire,Intrinsic Motivation,Interest-enjoyment,12
+Satisfaction,Satisfaction,questionnaire,Recommender Systems,Perceived system effectiveness and fun,12
+Satisfaction,Satisfaction,questionnaire,meCUE,Positive and Negative Emotions,12
+Satisfaction,Satisfaction,questionnaire,QUIS,System capabilities,12
+Satisfaction,Satisfaction,questionnaire,PSSUQ,System and Interface Quality,12
+Satisfaction,Temporal demand - Pressure,questionnaire,NASA-TLX,Temporal Demand - Pressure,13
+Satisfaction,Temporal demand - Pressure,questionnaire,Intrinsic Motivation,Tension - Pressure,13
+Satisfaction,Attractiveness:,questionnaire,UEQ,Attractiveness,14
+Satisfaction,Attractiveness:,questionnaire,AttrakDiff,Appealingness,14
+Satisfaction,Attractiveness:,questionnaire,PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Audiovisual appeal,14
+Satisfaction,Attractiveness:,questionnaire,QUIS,Overall reactions to the software,14
+Satisfaction,Attractiveness:,questionnaire,SUPR-Q,Appearance,14
+Satisfaction,General UX,questionnaire,meCUE,Overall attractiveness,15
+Satisfaction,General UX,questionnaire,PSSUQ,Overall Quality,15
+Understandability,Understandability (Perspicuity),questionnaire,UEQ,Perspicuity,17
+Understandability,Understandability (Perspicuity),questionnaire,AttrakDiff,Ergonomic quality,17
+Understandability,Understandability (Perspicuity),vis-heuristics,Scholtz + Adagha,Utility,17
+Understandability,Understandability (Perspicuity),vis-heuristics,Wall - Value driven heuristic,Essence,17
+Understandability,Understandability (Perspicuity),vis-heuristics,Scapin et al.,Compatibility,17
+Understandability,Understandability (Perspicuity),vis-heuristics,Freitas et al.,Cognitive complexity,17
+Understandability,Mental Load (Mental demand) (NASA-TLX),questionnaire,NASA-TLX,Mental demand,18
+Understandability,Mental Load (Mental demand) (NASA-TLX),questionnaire,Presence (include Presence and Immersive tendency questionnaires below),Natural,18
+Understandability,Mental Load (Mental demand) (NASA-TLX),vis-heuristics,Scholtz + Adagha,Situation Awareness,18
+Understandability,Mental Load (Mental demand) (NASA-TLX),vis-heuristics,Scapin et al.,Workload,18
+Effectiveness,Usefulness,questionnaire,USE,Usefulness,20
+Effectiveness,Usefulness,questionnaire,meCUE,"Usefulness (F),",20
+Effectiveness,Usefulness,questionnaire,SUMI,Helpfulness,20
+Effectiveness,Usefulness,vis-heuristics,Scholtz + Adagha,Utility,20
+Effectiveness,Usefulness,vis-heuristics,Scholtz + Adagha,Interaction,21
+Efficiency,Efficiency (of the user),questionnaire,UEQ,Efficiency,23
+Efficiency,Efficiency (of the user),questionnaire,NASA-TLX,Performance++Effort,23
+Efficiency,Efficiency (of the user),questionnaire,Intrinsic Motivation,Effort-importance,23
+Efficiency,Efficiency (of the user),questionnaire,Recommender Systems,Effort to use the system,23
+Efficiency,Efficiency (of the user),questionnaire,PSSUQ,System Quality,23
+Efficiency,Efficiency (of the user),vis-heuristics,Wall - Value driven heuristic,Time,23
+Efficiency,Efficiency (of the user),vis-heuristics,Freitas et al.,State transition/rebuilding,23
+Efficiency,System perfomance,questionnaire,QUIS,System capabilities,24
+Efficiency,System perfomance,questionnaire,SUMI,Efficiency,24
+Efficiency,Temporal demand - Pace,questionnaire,NASA-TLX,Temporal Demand - Pace,25
+Trust in the system,Ease of control (UEQ),questionnaire,UEQ,Dependability,27
+Trust in the system,Ease of control (UEQ),questionnaire,AttrakDiff,Ergonomic quality,27
+Trust in the system,Ease of control (UEQ),questionnaire,Presence (include Presence and Immersive tendency questionnaires below),Interface quality - control,27
+Trust in the system,Ease of control (UEQ),questionnaire,PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Autonomy,27
+Trust in the system,Ease of control (UEQ),questionnaire,Emotions - SAM non-verbal pictorial X Semantic Differential scale),Dominance,27
+Trust in the system,Ease of control (UEQ),questionnaire,SUMI,Control,27
+Trust in the system,Ease of control (UEQ),vis-heuristics,Scholtz + Adagha,Interaction,27
+Trust in the system,Ease of control (UEQ),vis-heuristics,Scapin et al.,Explicit control,27
+Trust in the system,Trust in the system - Dependability,questionnaire,UEQ,Dependability -,28
+Trust in the system,Trust in the system - Dependability,questionnaire,AttrakDiff,Ergonomic quality,28
+Trust in the system,Trust in the system - Dependability,questionnaire,Trust between People and Automation Scale,Trust,28
+Trust in the system,Trust in the system - Dependability,questionnaire,Recommender Systems,General trust in technology,28
+Trust in the system,Trust in the system - Dependability,questionnaire,QUIS,System capabilities,28
+Trust in the system,Trust in the system - Dependability,questionnaire,SUPR-Q,Trust,28
+Trust in the system,Trust in the system - Dependability,vis-heuristics,Scapin et al.,Error management,28
+Trust in the data,Information Quality,questionnaire,Power User Scale,Attitude toward content,30
+Trust in the data,Information Quality,questionnaire,PSSUQ,Information Quality,30
+Trust in the data,Information Quality,vis-heuristics,Scholtz + Adagha,Trust,30
+Trust in the data,Information Quality,vis-heuristics,Wall - Value driven heuristic,Confidence,30
+Trust in the data,Information Quality - Trust in the data,questionnaire,Presence (include Presence and Immersive tendency questionnaires below),Interface Quality,31
+Trust in the data,Information Quality - Trust in the data,questionnaire,Recommender Systems,Perceived recommendation quality,31
+Visual Quality,Screen - Resolution,questionnaire,Presence (include Presence and Immersive tendency questionnaires below),Resolution,33
+Visual Quality,Screen - Resolution,questionnaire,QUIS,Screen+++ Terminology and system information,33
+Visual Quality,Screen - Resolution,vis-heuristics,Scapin et al.,Consistency,33
+Visual Quality,Screen - Resolution,vis-heuristics,Freitas et al.,Limitations,33
+Visual Quality,Visual aesthetics,questionnaire,meCUE,Visual aesthetics,34
+Visual Quality,Visual aesthetics,vis-heuristics,Scapin et al.,Significance of codes,34
+Visual Quality,Visual aesthetics,vis-heuristics,Freitas et al.,Spatial organization,34
+Visual Quality,Visual aesthetics,vis-heuristics,Freitas et al.,Codification of information,35
+Flexibility,Novelty,questionnaire,UEQ,Novelty,37
+Flexibility,Novelty,questionnaire,AttrakDiff,Ergonomic quality,37
+Flexibility,Novelty,questionnaire,Trust between People and Automation Scale,Trust,37
+Flexibility,Novelty,questionnaire,PXI Player Experience Inventory (Funcional and Psychosocial Consequences),Curiosity,37
+Flexibility,Novelty,vis-heuristics,Scholtz + Adagha,Creativity,37
+Flexibility,Novelty,vis-heuristics,Scapin et al.,Adaptability,37
+Insights,Novelty,vis-heuristics,Wall - Value driven heuristic,Insights,39
+Insights,,note,WALL 2019 - Value driven,,39
+Collaboration,Novelty,vis-heuristics,Scholtz + Adagha,Collaboration,41
+Collaboration,,note,SCHOLTZ 2006,,41
+Visualization tasks,Novelty,vis-heuristics,Scholtz + Adagha,Interaction,43
+Visualization tasks,Novelty,vis-heuristics,Freitas et al.,Navigation and querying,43
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,Overview:,43
+Visualization tasks,,note,Many heuristics papers deal with tasks - that is a well studied aspect of visualization,,43
+Visualization tasks,Novelty,vis-heuristics,Scholtz + Adagha,Logistics and interoperability,44
+Visualization tasks,Novelty,vis-heuristics,Freitas et al.,Data set reduction,44
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,Zoom :,44
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,Filter:,45
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,Details-on-demand:,46
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,Relate:,47
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,History:,48
+Visualization tasks,Novelty,vis-heuristics,Shneiderman,Extract:,49
+Not included,Novelty,vis-heuristics,Scholtz + Adagha,User-oriented design,51

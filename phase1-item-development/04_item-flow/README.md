@@ -6,7 +6,7 @@ This step describes how the candidate items were produced from four sources and 
 |---|---|---|
 | P0 | Experts' suggestions (Task 2 of [expert survey 1](../02_expert-survey-1/README.md)) | Answers coded into topic and concept; one item written per topic-concept |
 | P1 | UEQ+ items of the 15 topics of Task 1 | Each item compared with P0: related, irrelevant, ignore or new concept/topic |
-| P2 | Items of other standardized questionnaires (SUS, UEQ, AttrakDiff, SUMI, meCUE, PSSUQ, PREVis, BEAUVis, …) | Compared with P0+P1: include, maybe or exclude |
+| P2 | Items of other standardized questionnaires (SUS, UEQ, AttrakDiff, SUMI, meCUE, PSSUQ, PREVis, BEAUVis, …), assessed first at factor level in [step 00](../00_existing-scales/README.md) | Compared with P0+P1: include, maybe or exclude |
 | P3 | Terms and excerpts extracted from the VA literature (systematic review) | Classified into the topic-concepts of P0+P1+P2 (first by an AI model, then reviewed) |
 | P4 | Items added in the cognitive interviews | P40-26-A, P40-26-B (derived from P0-26) |
 | P9 | Attention checks | P9-01, P9-02 (not counted as scale items) |
@@ -48,7 +48,7 @@ python phase1-item-development/04_item-flow/item_history_page.py --team   # team
 | `table-item-flow-changes.tex` | LaTeX table for the appendix (`tab:item-flow-changes`): for each reported stage, the items removed and added, the number reworded, and the reason (short reasons in `TRANSITION_REASONS` in `item_flow.py`) |
 | `table-final-items-history.tex` | LaTeX table for the appendix (`tab:final-items-history`): the 13 items of the validated scale by factor, with source, topic and concept, first and final wording, expert survey 2 mean and EFA loading |
 | `merge-pools.csv`, `table-merge-pools.tex` | Combination of the sources (`tab:merge-pools`, `table*`): per step (P0, +P1, +P2, +P3, internal review, final review of the pilot) the items and new concepts added, cumulative items, optional items, named topic-concepts and topics. 68/46/23 → 74/51 → 90/64 → 95/67/23 → 84/61/21 → 83/61/21 |
-| `source-p2-by-questionnaire.csv`, `table-p2-questionnaires.tex` | P2 per questionnaire (`tab:p2-questionnaires`): items and the include / maybe / exclude classification. The row whose "scale" is the leaked UEQ instruction text is counted as UEQ, so there are 22 questionnaires; display names in `P2_LABELS` |
+| `source-p2-by-questionnaire.csv`, `table-p2-questionnaires.tex` | P2 per questionnaire (`tab:p2-questionnaires`): items and the include / maybe / exclude classification. The row whose "scale" cell holds an instruction text ("With the help of the word pairs …") is an AttrakDiff row, and the two Presence entries (PQ and ITQ items) are one questionnaire, so there are 21 questionnaires (corrected 2026-12-06; before, the instruction row was counted as UEQ and Presence twice); display names in `P2_LABELS`. The factor-level assessment of these questionnaires that preceded P2 is [step 00](../00_existing-scales/README.md) |
 | `table-p0-by-topic.tex` | LaTeX table `tab:p0-by-topic`: P0 per topic (assignments, concepts, items, optional; not used split into repeated (concept already had an item) and other; † = topic not among the 15 UEQ+ topics; invalid answers excluded) |
 | `table-item-flow.tex` | LaTeX table of the item flow at the 6 reported stages, with a column "Section" (`\ref` to the section of the paper that describes each stage; the labels are set in `STAGE_SECTIONS` at the top of `item_flow.py`, and the script prints the labels the paper must define) |
 
@@ -58,7 +58,7 @@ python phase1-item-development/04_item-flow/item_history_page.py --team   # team
 
 - P0: 105 Task 2 answers coded into 136 topic-concept assignments; 2 were coded invalid, the other 134 fall in 25 topics (23 with items) and 46 concepts; 62 became items, 6 optional items, 66 did not lead to a separate item (37 repeated a concept that already had an item, 29 other) → **68 items**. 16 of the 25 topics are not UEQ+ topics. The 68 items cover 46 named concepts; 6 items address a topic as a whole (concept "__" in the sheet; the team's "47 concepts" counts these as one more concept). The sheet "Suggested Items List" has the 104 valid answers.
 - P1: 62 UEQ+ items of the 15 scales; related to P0 29, irrelevant 20, ignore 8, new concept or topic 5 → **6 items**.
-- P2: 472 items of 23 questionnaires; include 341, maybe 79, exclude 52 → **16 items**.
+- P2: 472 items of 21 questionnaires; include 341, maybe 79, exclude 52 → **16 items**.
 - P3: 2,013 literature terms (2,072 rows, 59 without a term) classified into 90 topic-concepts → **5 items**.
 
 **Item flow (scale items; attention checks not counted):**

@@ -1,0 +1,14 @@
+item,derived_from,topic,concept,matched_on,equivalent_items,questionnaires,by_questionnaire,by_questionnaire_short
+P0-22-A,,Ease of learning,Memorability,Ease of learning-Memorability,4,4,USE 1; QUIS 1; SUMI 1; PSSUQ 1,"USE 1, QUIS 1, SUMI 1, PSSUQ 1"
+P0-26,,Ease of use,,Ease of use,16,10,USE 4; SUS 2; SUMI 2; PSSUQ 2; AttrakDiff 1; Presence and Immersive Tendency (PQ/ITQ) 1; Recommender systems (user-centric evaluation) 1; meCUE 1; QUIS 1; SUPR-Q 1,"USE 4, SUS 2, SUMI 2, PSSUQ 2, AttrakDiff 1, PQ/ITQ 1, Recommender 1, meCUE 1, QUIS 1, SUPR-Q 1"
+P0-27,,Efficiency,Number of steps,Efficiency-Number of steps,10,6,USE 4; SUMI 2; NASA-TLX 1; Presence and Immersive Tendency (PQ/ITQ) 1; Recommender systems (user-centric evaluation) 1; PSSUQ 1,"USE 4, SUMI 2, NASA-TLX 1, PQ/ITQ 1, Recommender 1, PSSUQ 1"
+P0-60,,Pleasure,Enjoyment,Pleasure-Enjoyment,15,8,IMI (Intrinsic Motivation Inventory) 3; USE 2; SUMI 2; PSSUQ 2; BeauVis 2; VisEngage 2; AttrakDiff 1; PXI (Player Experience Inventory) 1,"IMI 3, USE 2, SUMI 2, PSSUQ 2, BeauVis 2, VisEngage 2, AttrakDiff 1, PXI 1"
+P0-64,,Novelty,Creativity,Novelty-Creativity,4,2,VisEngage 3; AttrakDiff 1,"VisEngage 3, AttrakDiff 1"
+P0-67,,Repeatability,Undo and redo,Repeatability-Undo and redo,1,1,QUIS 1,QUIS 1
+P0-88,,Understandability,Simplicity of understanding,Understandability-Simplicity of understanding,9,6,PREVis 3; QUIS 2; NASA-TLX 1; Power User Scale 1; meCUE 1; SUMI 1,"PREVis 3, QUIS 2, NASA-TLX 1, Power User Scale 1, meCUE 1, SUMI 1"
+P0-89,,Understandability,Simplicity of understanding,Understandability-Simplicity of understanding,9,6,PREVis 3; QUIS 2; NASA-TLX 1; Power User Scale 1; meCUE 1; SUMI 1,"PREVis 3, QUIS 2, NASA-TLX 1, Power User Scale 1, meCUE 1, SUMI 1"
+P0-97,,Insightfulness,Knowledge discovery,Insightfulness-Knowledge discovery,4,4,Power User Scale 1; PSSUQ 1; PREVis 1; VisEngage 1,"Power User Scale 1, PSSUQ 1, PREVis 1, VisEngage 1"
+P0-98,,Visualization task,Visual representation,Visualization task-Visual representation,1,1,QUIS 1,QUIS 1
+P1-06,,Trust,Trustworthiness of content,Trust-Trustworthiness of content,6,2,Power User Scale 5; AttrakDiff 1,"Power User Scale 5, AttrakDiff 1"
+P3-01,,Usefulness,,Usefulness,15,6,USE 6; meCUE 3; SUMI 3; NASA-TLX 1; Recommender systems (user-centric evaluation) 1; PSSUQ 1,"USE 6, meCUE 3, SUMI 3, NASA-TLX 1, Recommender 1, PSSUQ 1"
+P40-26-A,P0-26,Ease of use,,Ease of use,16,10,USE 4; SUS 2; SUMI 2; PSSUQ 2; AttrakDiff 1; Presence and Immersive Tendency (PQ/ITQ) 1; Recommender systems (user-centric evaluation) 1; meCUE 1; QUIS 1; SUPR-Q 1,"USE 4, SUS 2, SUMI 2, PSSUQ 2, AttrakDiff 1, PQ/ITQ 1, Recommender 1, meCUE 1, QUIS 1, SUPR-Q 1"
