@@ -2,7 +2,7 @@
 
 Anonymised data of the assessment of existing questionnaires, the literature search, the expert surveys and the item sources, built by four scripts. Their inputs are in [`../restricted-data/`](../restricted-data/README.md), which is never committed (files, origins and checksums in its `MANIFEST.csv`):
 
-- [`prepare_existing_scales.py`](prepare_existing_scales.py) reads the team Google Sheet "Items from other UX scales" (downloaded as .xlsx into `../restricted-data/team-sheets/`): the factor judgements of the five researchers and their consensus (sheet "All Scales Topics Relevance") and the themes (sheet "Sheet21"). Item texts, comments and justifications are not copied.
+- [`prepare_existing_scales.py`](prepare_existing_scales.py) reads the team Google Sheet "Items from other UX scales" (downloaded as .xlsx into `../restricted-data/team-sheets/`): the factor judgements of the five researchers and their consensus (sheet "All Scales Topics Relevance") and the themes (sheet "Themes - final (2024)", named "Sheet21" until 2026-12-07). Item texts, comments and justifications are not copied.
 - [`prepare_literature.py`](prepare_literature.py) reads the team sheets of the literature search (`../restricted-data/team-sheets/`: `UX_studies_in_VA_papers` and the four `*NumPapersUXandVA` result lists) and the sheet "P3<>P0+P1+P2" of "Items Historic". Abstracts, excerpts and extracted terms are not copied.
 - [`prepare_expert_data.py`](prepare_expert_data.py) reads the LimeSurvey exports (`restricted-data/limesurvey/results-survey<ID>.xlsx`, `limesurvey_survey_<ID>.lss`). They contain dates, Response IDs, a name or pseudonym field (pilot of survey 1) and free-text comments and suggestions; none of these are copied.
 - [`prepare_item_sources.py`](prepare_item_sources.py) reads the team Google Sheets "Items Historic", "Task2SuggestedItemsAnalysis250127" and "Task 1 - CommentsAnalysis250127", downloaded as .xlsx into `../restricted-data/team-sheets/`. The texts of the scale items (P1, P2), the paper excerpts (P3), the expert suggestions and comments are not copied.
@@ -20,7 +20,7 @@ Only submitted survey responses are kept. Experts are coded in increasing Respon
 | File | Content |
 |---|---|
 | `raw/existing-scales-ratings.csv` | one row per (questionnaire, factor) of the sheet "All Scales Topics Relevance", as written there: `questionnaire`, `factor` (empty for item rows without a factor name), `item_rows`, `rating_A`, `rating_F`, `rating_EL`, `rating_EM`, `rating_P` (A = Anne-Flore, F = Florent, EL = Eliane, EM = Emanuele, P = Petra), `consensus`, `discussion` |
-| `raw/existing-scales-themes.csv` | sheet "Sheet21": `theme`, `main_factor`, `source_type` (questionnaire, vis-heuristics, note), `source`, `element` (factor or heuristic), `sheet_row` |
+| `raw/existing-scales-themes.csv` | sheet "Themes - final (2024)": `theme`, `main_factor`, `source_type` (questionnaire, vis-heuristics, note), `source`, `element` (factor or heuristic), `sheet_row` |
 | `raw/literature-search-hits.csv` | papers found by the UX search query: `forum`, `venue`, `year`, `title`, `doi`, `mentions_va` |
 | `raw/literature-screening.csv` | papers of the screening sheets: `source`, `venue`, `year`, `title`, `doi`, `decision` (included, excluded, meta paper, heuristic; seven decisions missing in the sheet are added by `DECISION_CORRECTIONS` in `prepare_literature.py`), `exclusion_criterion`, `n_participants` |
 | `raw/literature-calibration.csv` | calibration sample: `title`, decision of each researcher |

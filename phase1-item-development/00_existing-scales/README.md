@@ -23,7 +23,7 @@ The selection from Darin's catalog was a team judgement (recorded 2026-12-06): s
 
 - Five researchers (A = Anne-Flore, F = Florent, EL = Eliane, EM = Emanuele, P = Petra) judged each factor, each in their own sheet: relevant, relevant with adaptations, partially relevant, not relevant for VIS. The categories were not the same for all researchers, so only the consensus is reported, not agreement statistics.
 - The consensus (INCLUDE, MAYBE, EXCLUDE) was agreed in team meetings. All 17 MAYBE factors had split judgements; the column "Discussion" marks with NOK the factors whose consensus was discussed or changed, but it is not a complete record of the discussion.
-- The retained factors were grouped into themes (sheets "OLD-Factors Consolidation", then "Themes Consolidation" and "Sheet21", the final version read here) and completed with visualization heuristics and guidelines (Scholtz; Adagha et al.; Wall et al.; Scapin and Bastien; Freitas et al.; Shneiderman).
+- The retained factors were grouped into themes (sheets "OLD-Factors Consolidation", then "Themes - Scales analysis" and "Themes - final (2024)", the final version read here; these two were named "Themes Consolidation" and "Sheet21" until 2026-12-07) and completed with visualization heuristics and guidelines (Scholtz; Adagha et al.; Wall et al.; Scapin and Bastien; Freitas et al.; Shneiderman).
 
 ## Decisions applied by the script
 

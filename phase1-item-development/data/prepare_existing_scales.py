@@ -11,7 +11,8 @@ Outputs (committed), in phase1-item-development/data/raw/:
                                   each of the five researchers (A = Anne-Flore, F = Florent, EL = Eliane,
                                   EM = Emanuele, P = Petra), the consensus (column "Factor  Classification")
                                   and the discussion mark (column "Discussion")
-    existing-scales-themes.csv    sheet "Sheet21" (final version of the theme consolidation): one row per
+    existing-scales-themes.csv    sheet "Themes - final (2024)" (final version of the theme consolidation;
+                                  named "Sheet21" until 2026-12-07): one row per
                                   theme, main factor and contributing source: a questionnaire factor or a
                                   visualization heuristic / guideline
 
@@ -40,9 +41,10 @@ SHEET_FILE = "Items from other UX scales.xlsx"
 XLSX = PHASE_DIR / "restricted-data" / "team-sheets" / SHEET_FILE
 RAW_DIR = PHASE_DIR / "data" / "raw"
 
+THEMES_SHEET = "Themes - final (2024)"  # renamed from "Sheet21" on 2026-12-07
 RATERS = ["A", "F", "EL", "EM", "P"]  # column headers of the five researchers in the sheet
 
-# Sheet "Sheet21": header row 3 holds the questionnaire names; each questionnaire uses two columns
+# Sheet "Themes - final (2024)": header row 3 holds the questionnaire names; each questionnaire uses two columns
 # (name, factor) and the header sits above the factor column. Columns 40-45 hold the visualization
 # heuristics and guidelines, one column each. Zero-based column indexes.
 THEME_COL, MAIN_FACTOR_COL, MAIN_SOURCE_COL = 0, 1, 2
@@ -73,7 +75,7 @@ def ratings() -> pd.DataFrame:
 
 def themes() -> pd.DataFrame:
     import openpyxl
-    ws = openpyxl.load_workbook(XLSX, data_only=True)["Sheet21"]
+    ws = openpyxl.load_workbook(XLSX, data_only=True)[THEMES_SHEET]
     rows = [tuple(r) for r in ws.iter_rows(values_only=True)]
     header = rows[2]
     q_cols = {c: text(v) for c, v in enumerate(header) if text(v) and c < min(HEURISTIC_COLS) and c > MAIN_SOURCE_COL}
