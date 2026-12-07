@@ -23,7 +23,7 @@ The selection from Darin's catalog was a team judgement (recorded 2026-12-06): s
 
 - Five researchers (A = Anne-Flore, F = Florent, EL = Eliane, EM = Emanuele, P = Petra) judged each factor, each in their own sheet: relevant, relevant with adaptations, partially relevant, not relevant for VIS. The categories were not the same for all researchers, so only the consensus is reported, not agreement statistics.
 - The consensus (INCLUDE, MAYBE, EXCLUDE) was agreed in team meetings. All 17 MAYBE factors had split judgements; the column "Discussion" marks with NOK the factors whose consensus was discussed or changed, but it is not a complete record of the discussion.
-- The retained factors were grouped into themes (sheets "OLD-Factors Consolidation", then "Themes - Scales analysis" and "Themes - final (2024)", the final version read here; these two were named "Themes Consolidation" and "Sheet21" until 2026-12-07) and completed with visualization heuristics and guidelines (Scholtz; Adagha et al.; Wall et al.; Scapin and Bastien; Freitas et al.; Shneiderman).
+- The retained factors were grouped into themes through a **mapping study** (sheet "Themes - Scales analysis", named "Themes Consolidation" until 2026-12-07; its first draft is "OLD-Factors Consolidation"). For each theme the team chose main factors, mapped to them the corresponding factors of the other questionnaires, which often name similar constructs differently (e.g., Perspicuity in the UEQ, Ergonomic quality in AttrakDiff), and the elements of visualization heuristics and guidelines (Scholtz; Adagha et al.; Wall et al.; Scapin and Bastien; Freitas et al.; Shneiderman), and wrote a working definition and observations for some themes (e.g., the levels of situation awareness, the ISO 9000 distinction between efficiency and effectiveness, the definition of an insight by Saraiya et al.). Ten themes group questionnaire factors; the heuristics fit nine of them and added three (Insights, Collaboration, Visualization tasks): 13 themes. The sheet "Themes - final (2024)" (formerly "Sheet21") lists the final themes.
 
 ## Decisions applied by the script
 
@@ -61,6 +61,8 @@ python phase1-item-development/00_existing-scales/existing_scales.py --check
 | `questionnaires.csv` | The 21 questionnaires: source of the selection, factors and their decisions, P2 items and their classification |
 | `factors.csv` | One row per row group of the sheet: questionnaire, factor, normalised judgement of each researcher (R relevant, P partially, N not relevant), `split`, consensus, discussion mark, `status` (factor or why not), `decision` and its `basis` |
 | `factor-decisions-summary.csv` | Counts by status, basis and decision |
+| `theme-factor-mapping.csv` | The mapping study: theme, main factor and the questionnaire it comes from, and each corresponding questionnaire factor or heuristic element (short names; typos and separators of the sheet corrected for display). The working definitions and observations are not copied (they quote other sources); `has_definition` and `has_observation` flag the rows that have them |
+| `table-theme-factor-mapping.tex` | `tab:theme-factor-mapping` (`table*`, appendix; needs `\usepackage{array}`): the mapping study |
 | `themes.csv` | The 13 themes: number of questionnaire factors, questionnaires and visualization heuristics grouped in each |
 | `final-items-equivalents.csv` | For each of the 13 items of the validated scale, the P2 items (INCLUDE or MAYBE) mapped to the same P0+P1 concept (topic for topic-level items), by questionnaire. P40-26-A is matched through P0-26, from which it was derived |
 | `p2-coverage-summary.csv` | P2 items by classification and mapping: existing concept, new concept, other |
@@ -73,6 +75,6 @@ python phase1-item-development/00_existing-scales/existing_scales.py --check
 
 - 21 questionnaires: 13 from Perrig et al. (8 of them also in Darin's catalog), 4 only from Darin's catalog, meCUE, and 3 from visualization research.
 - 104 factors. 86 with a decision (INCLUDE 54, MAYBE 17, EXCLUDE 15) in the 18 questionnaires assessed at factor level; 16 factors of the three visualization scales assessed at item level only; 2 global scores.
-- 13 themes; Insights, Collaboration and Visualization tasks come only from the visualization heuristics.
+- 13 themes; Insights, Collaboration and Visualization tasks come only from the visualization heuristics. Mapping study: 25 main factors in the 13 themes, with 73 factors of 18 questionnaires and 38 heuristic elements mapped to them.
 - P2 (472 items): 420 classified INCLUDE or MAYBE; 238 of these were mapped to a concept already in P0+P1 (relevant, but already covered) and 78 suggested new concepts, from which the 16 P2 items of the pool were written.
 - All 13 items of the validated scale have, at concept level, items in other questionnaires (from 1 item for P0-67 undo/redo and P0-98 visual representation, QUIS, to 16 for P0-26 ease of use). No P2 item entered the scale, because the concepts it shared with P0 and P1 were already represented there; this does not mean the questionnaires were irrelevant.

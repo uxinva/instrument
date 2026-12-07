@@ -15,6 +15,12 @@ Outputs (committed), in phase1-item-development/data/raw/:
                                   named "Sheet21" until 2026-12-07): one row per
                                   theme, main factor and contributing source: a questionnaire factor or a
                                   visualization heuristic / guideline
+    existing-scales-theme-mapping.csv  sheet "Themes - Scales analysis" (the mapping study behind the themes;
+                                  named "Themes Consolidation" until 2026-12-07): one row per theme, main
+                                  factor and corresponding element, i.e. the factor of each questionnaire or
+                                  the element of each visualization heuristic set mapped to that main factor.
+                                  The working definitions and observations of the team are not copied
+                                  (they quote other sources); flags say whether a row has them
 
 Rows without a factor name (items whose factor cell is empty) are kept with factor = "" so that the
 step script can report them; it decides what counts as a factor. The item texts of the
@@ -42,6 +48,7 @@ XLSX = PHASE_DIR / "restricted-data" / "team-sheets" / SHEET_FILE
 RAW_DIR = PHASE_DIR / "data" / "raw"
 
 THEMES_SHEET = "Themes - final (2024)"  # renamed from "Sheet21" on 2026-12-07
+MAPPING_SHEET = "Themes - Scales analysis"  # renamed from "Themes Consolidation" on 2026-12-07
 RATERS = ["A", "F", "EL", "EM", "P"]  # column headers of the five researchers in the sheet
 
 # Sheet "Themes - final (2024)": header row 3 holds the questionnaire names; each questionnaire uses two columns
@@ -104,6 +111,38 @@ def themes() -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+# Sheet "Themes - Scales analysis": header row 3 holds one column per questionnaire (columns H-Y) and per
+# heuristic set (AA-AF); column C = observation, D = working definition, E = theme, F = main factor,
+# G = questionnaire of the main factor, e.g. "(USE)" (for the themes from the heuristics, a note).
+OBS_COL, DEF_COL, MAP_THEME_COL, MAP_MAIN_COL, MAP_MAIN_SRC_COL = 2, 3, 4, 5, 6
+MAP_Q_COLS = range(7, 25)
+MAP_H_COLS = range(26, 32)
+
+
+def mapping() -> pd.DataFrame:
+    import openpyxl
+    ws = openpyxl.load_workbook(XLSX, data_only=True)[MAPPING_SHEET]
+    rows = [tuple(r) for r in ws.iter_rows(values_only=True)]
+    header = rows[2]
+    out, theme, main, main_src = [], "", "", ""
+    for i, r in enumerate(rows[4:], start=5):
+        if not any(text(v) for v in r):
+            continue
+        if text(r[MAP_THEME_COL]) == "Themes":
+            continue
+        if text(r[MAP_THEME_COL]):
+            theme, main, main_src = text(r[MAP_THEME_COL]), "", ""
+        if text(r[MAP_MAIN_COL]) or text(r[MAP_MAIN_SRC_COL]):
+            main, main_src = text(r[MAP_MAIN_COL]), text(r[MAP_MAIN_SRC_COL])
+        flags = {"has_observation": bool(text(r[OBS_COL])), "has_definition": bool(text(r[DEF_COL]))}
+        for cols, kind in ((MAP_Q_COLS, "questionnaire"), (MAP_H_COLS, "vis-heuristics")):
+            for c in cols:
+                if c < len(r) and text(r[c]):
+                    out.append({"sheet_row": i, "theme": theme, "main_factor": main, "main_factor_source": main_src,
+                                "source_type": kind, "source": text(header[c]), "element": text(r[c]), **flags})
+    return pd.DataFrame(out)
+
+
 def main() -> None:
     restricted_data.require(PHASE_DIR, f"team-sheets/{SHEET_FILE}")
     RAW_DIR.mkdir(parents=True, exist_ok=True)
@@ -113,6 +152,10 @@ def main() -> None:
     t.to_csv(RAW_DIR / "existing-scales-themes.csv", index=False)
     print(f"existing-scales-ratings.csv: {len(r)} (questionnaire, factor) rows")
     print(f"existing-scales-themes.csv: {len(t)} rows, {t['theme'].nunique()} themes")
+    m = mapping()
+    m.to_csv(RAW_DIR / "existing-scales-theme-mapping.csv", index=False)
+    print(f"existing-scales-theme-mapping.csv: {len(m)} rows, {m['theme'].nunique()} themes, "
+          f"{m[['theme', 'main_factor']].drop_duplicates().shape[0]} (theme, main factor) pairs")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,112 @@
+theme,main_factor,main_factor_from,source_type,source,element,has_definition,has_observation,sheet_row
+Ease of Use,Ease of Use,USE,questionnaire,SUS,Usability,False,False,5
+Ease of Use,Ease of Use,USE,questionnaire,USE,Ease of Use,False,False,5
+Ease of Use,Ease of Use,USE,questionnaire,AttrakDiff,Ergonomic quality,False,False,5
+Ease of Use,Ease of Use,USE,questionnaire,meCUE,Usability (U),False,False,5
+Ease of Use,Ease of Use,USE,questionnaire,SUPR-Q,Usability,False,False,5
+Ease of Use,Ease of Use,USE,vis-heuristics,Scholtz/Adagha,Interaction,False,False,5
+Ease of Learning,Ease of Learning,USE,questionnaire,USE,Ease of Learning,False,False,7
+Ease of Learning,Ease of Learning,USE,questionnaire,QUIS,System Capabilities - Learning,False,False,7
+Ease of Learning,Ease of Learning,USE,questionnaire,SUMI,Learnability,False,False,7
+Ease of Learning,Ease of Learning,USE,questionnaire,PSSUQ,System Quality,False,False,7
+Ease of Learning,Ease of Learning,USE,vis-heuristics,Scapin,Guidance,False,False,7
+Ease of Learning,Ease of Learning,USE,vis-heuristics,Freitas,Orientation and help,False,False,7
+Satisfaction,Affect,SUMI,questionnaire,SAM,Pleasure,False,False,9
+Satisfaction,Affect,SUMI,questionnaire,SUMI,Affect,False,False,9
+Satisfaction,Focus,PQ/ITQ,questionnaire,PQ/ITQ,Focus,False,False,10
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,UEQ,Stimulation,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,NASA-TLX,Frustration level,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,AttrakDiff,Hedonic quality,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,IMI,Interest-enjoyment,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,IPQ,Involvement,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,PQ/ITQ,Involvement,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,SAM,Arousal,False,False,11
+Satisfaction,Stimulation: Motivation,UEQ,questionnaire,meCUE,Commitment (C),False,False,11
+Satisfaction,Satisfaction,USE,questionnaire,USE,Satisfaction,False,False,12
+Satisfaction,Satisfaction,USE,questionnaire,IMI,Interest-enjoyment,False,False,12
+Satisfaction,Satisfaction,USE,questionnaire,Recommender,Perceived system effectiveness and fun,False,False,12
+Satisfaction,Satisfaction,USE,questionnaire,meCUE,Positive and Negative Emotions,False,False,12
+Satisfaction,Satisfaction,USE,questionnaire,QUIS,System capabilities,False,False,12
+Satisfaction,Satisfaction,USE,questionnaire,PSSUQ,System and Interface Quality,False,False,12
+Satisfaction,Temporal demand - Pressure,NASA-TLX,questionnaire,NASA-TLX,Temporal Demand - Pressure,False,False,13
+Satisfaction,Temporal demand - Pressure,NASA-TLX,questionnaire,IMI,Tension - Pressure,False,False,13
+Satisfaction,Attractiveness,UEQ,questionnaire,UEQ,Attractiveness,False,False,14
+Satisfaction,Attractiveness,UEQ,questionnaire,AttrakDiff,Appealingness,False,False,14
+Satisfaction,Attractiveness,UEQ,questionnaire,PXI,Audiovisual appeal,False,False,14
+Satisfaction,Attractiveness,UEQ,questionnaire,QUIS,Overall reactions to the software,False,False,14
+Satisfaction,Attractiveness,UEQ,questionnaire,SUPR-Q,Appearance,False,False,14
+Satisfaction,General UX,,questionnaire,meCUE,Overall attractiveness,False,False,15
+Satisfaction,General UX,,questionnaire,PSSUQ,Overall Quality,False,False,15
+Understandability,Understandability (Perspicuity),UEQ,questionnaire,UEQ,Perspicuity,True,False,17
+Understandability,Understandability (Perspicuity),UEQ,questionnaire,AttrakDiff,Ergonomic quality,True,False,17
+Understandability,Understandability (Perspicuity),UEQ,vis-heuristics,Scholtz/Adagha,Utility,True,False,17
+Understandability,Understandability (Perspicuity),UEQ,vis-heuristics,Wall,Essence,True,False,17
+Understandability,Understandability (Perspicuity),UEQ,vis-heuristics,Scapin,Compatibility,True,False,17
+Understandability,Understandability (Perspicuity),UEQ,vis-heuristics,Freitas,Cognitive complexity,True,False,17
+Understandability,Mental Load (Mental demand) (NASA-TLX),,questionnaire,NASA-TLX,Mental demand,False,True,18
+Understandability,Mental Load (Mental demand) (NASA-TLX),,questionnaire,PQ/ITQ,Natural,False,True,18
+Understandability,Mental Load (Mental demand) (NASA-TLX),,vis-heuristics,Scholtz/Adagha,Situation Awareness,False,True,18
+Understandability,Mental Load (Mental demand) (NASA-TLX),,vis-heuristics,Scapin,Workload,False,True,18
+Effectiveness,Usefulness,USE,questionnaire,USE,Usefulness,False,False,20
+Effectiveness,Usefulness,USE,questionnaire,meCUE,Usefulness (F),False,False,20
+Effectiveness,Usefulness,USE,questionnaire,SUMI,Helpfulness,False,False,20
+Effectiveness,Usefulness,USE,vis-heuristics,Scholtz/Adagha,Utility,False,False,20
+Effectiveness,Usefulness,USE,vis-heuristics,Scholtz/Adagha,Interaction,False,False,21
+Efficiency,Efficiency (of the user),UEQ,questionnaire,UEQ,Efficiency,True,False,23
+Efficiency,Efficiency (of the user),UEQ,questionnaire,NASA-TLX,Performance + Effort,True,False,23
+Efficiency,Efficiency (of the user),UEQ,questionnaire,IMI,Effort-importance,True,False,23
+Efficiency,Efficiency (of the user),UEQ,questionnaire,Recommender,Effort to use the system,True,False,23
+Efficiency,Efficiency (of the user),UEQ,questionnaire,PSSUQ,System Quality,True,False,23
+Efficiency,Efficiency (of the user),UEQ,vis-heuristics,Wall,Time,True,False,23
+Efficiency,Efficiency (of the user),UEQ,vis-heuristics,Freitas,State transition/rebuilding,True,False,23
+Efficiency,System performance,QUIS,questionnaire,QUIS,System capabilities,True,False,24
+Efficiency,System performance,QUIS,questionnaire,SUMI,Efficiency,True,False,24
+Efficiency,Temporal demand - Pace,NASA-TLX,questionnaire,NASA-TLX,Temporal Demand - Pace,False,False,25
+Trust in the system,Ease of control (UEQ),UEQ,questionnaire,UEQ,Dependability,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,questionnaire,AttrakDiff,Ergonomic quality,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,questionnaire,PQ/ITQ,Interface quality - control,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,questionnaire,PXI,Autonomy,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,questionnaire,SAM,Dominance,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,questionnaire,SUMI,Control,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,vis-heuristics,Scholtz/Adagha,Interaction,False,False,27
+Trust in the system,Ease of control (UEQ),UEQ,vis-heuristics,Scapin,Explicit control,False,False,27
+Trust in the system,Trust in the system - Dependability,Jian et al.,questionnaire,UEQ,Dependability,True,False,28
+Trust in the system,Trust in the system - Dependability,Jian et al.,questionnaire,AttrakDiff,Ergonomic quality,True,False,28
+Trust in the system,Trust in the system - Dependability,Jian et al.,questionnaire,Trust (Jian et al.),Trust,True,False,28
+Trust in the system,Trust in the system - Dependability,Jian et al.,questionnaire,Recommender,General trust in technology,True,False,28
+Trust in the system,Trust in the system - Dependability,Jian et al.,questionnaire,QUIS,System capabilities,True,False,28
+Trust in the system,Trust in the system - Dependability,Jian et al.,questionnaire,SUPR-Q,Trust,True,False,28
+Trust in the system,Trust in the system - Dependability,Jian et al.,vis-heuristics,Scapin,Error management,True,False,28
+Trust in the data,Information Quality,PSSUQ,questionnaire,Power User Scale,Attitude toward content,False,False,30
+Trust in the data,Information Quality,PSSUQ,questionnaire,PSSUQ,Information Quality,False,False,30
+Trust in the data,Information Quality,PSSUQ,vis-heuristics,Scholtz/Adagha,Trust,False,False,30
+Trust in the data,Information Quality,PSSUQ,vis-heuristics,Wall,Confidence,False,False,30
+Trust in the data,Information Quality - Trust in the data,PQ/ITQ,questionnaire,PQ/ITQ,Interface Quality,False,False,31
+Trust in the data,Information Quality - Trust in the data,PQ/ITQ,questionnaire,Recommender,Perceived recommendation quality,False,False,31
+Visual Quality,Screen - Resolution,QUIS,questionnaire,PQ/ITQ,Resolution,True,False,33
+Visual Quality,Screen - Resolution,QUIS,questionnaire,QUIS,Screen + Terminology and system information,True,False,33
+Visual Quality,Screen - Resolution,QUIS,vis-heuristics,Scapin,Consistency,True,False,33
+Visual Quality,Screen - Resolution,QUIS,vis-heuristics,Freitas,Limitations,True,False,33
+Visual Quality,Visual aesthetics,meCUE,questionnaire,meCUE,Visual aesthetics,False,False,34
+Visual Quality,Visual aesthetics,meCUE,vis-heuristics,Scapin,Significance of codes,False,False,34
+Visual Quality,Visual aesthetics,meCUE,vis-heuristics,Freitas,Spatial organization,False,False,34
+Visual Quality,Visual aesthetics,meCUE,vis-heuristics,Freitas,Codification of information,False,False,35
+Flexibility,Novelty,UEQ,questionnaire,UEQ,Novelty,False,False,37
+Flexibility,Novelty,UEQ,questionnaire,AttrakDiff,Ergonomic quality,False,False,37
+Flexibility,Novelty,UEQ,questionnaire,Trust (Jian et al.),Trust,False,False,37
+Flexibility,Novelty,UEQ,questionnaire,PXI,Curiosity,False,False,37
+Flexibility,Novelty,UEQ,vis-heuristics,Scholtz/Adagha,Creativity,False,False,37
+Flexibility,Novelty,UEQ,vis-heuristics,Scapin,Adaptability,False,False,37
+Insights,,visualization heuristics,vis-heuristics,Wall,Insights,True,False,39
+Collaboration,,visualization heuristics,vis-heuristics,Scholtz/Adagha,Collaboration,False,False,41
+Visualization tasks,,visualization heuristics,vis-heuristics,Scholtz/Adagha,Interaction,False,False,43
+Visualization tasks,,visualization heuristics,vis-heuristics,Freitas,Navigation and querying,False,False,43
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,Overview,False,False,43
+Visualization tasks,,visualization heuristics,vis-heuristics,Scholtz/Adagha,Logistics and interoperability,False,False,44
+Visualization tasks,,visualization heuristics,vis-heuristics,Freitas,Data set reduction,False,False,44
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,Zoom,False,False,44
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,Filter,False,False,45
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,Details-on-demand,False,False,46
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,Relate,False,False,47
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,History,False,False,48
+Visualization tasks,,visualization heuristics,vis-heuristics,Shneiderman,Extract,False,False,49
