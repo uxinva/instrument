@@ -217,6 +217,8 @@ tr.row:focus{outline:2px solid var(--accent);outline-offset:-2px}
 .res{font-size:12.5px;font-weight:600;padding:2px 7px;border-radius:5px;white-space:nowrap}
 .res.final{background:var(--final-soft);color:var(--final)}
 .res.out{background:var(--removed-soft);color:var(--removed)}
+.res .scl{font-weight:500}
+tr.group td{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--final);font-weight:600;padding:14px 8px 4px}
 .wording{color:var(--fg)}
 .topic{color:var(--muted);font-size:13px}
 tr.detail td{background:var(--card);padding:14px 16px 18px}
@@ -251,7 +253,7 @@ validated 13-item scale. Search by item code (with or without hyphens, e.g. <spa
 <label class="sr" for="src">Source</label>
 <select id="src"><option value="">All sources</option>__SRC_OPTIONS__</select>
 <label class="sr" for="res">Result</label>
-<select id="res"><option value="">All items</option><option value="final">In the validated scale</option>
+<select id="res"><option value="">All items</option><option value="final">In the validated scale</option>__SCALE_OPTIONS__
 __RES_OPTIONS__</select>
 <span class="count" id="count" aria-live="polite"></span>
 </div>
@@ -291,7 +293,7 @@ function matches(d){
   return terms().every(w => hay.includes(w));
 }
 function resultOf(d){
-  if (d.final) return `<span class="res final">Final scale</span>`;
+  if (d.final) return `<span class="res final">Final scale${d.val ? ` · <span class="scl">${esc(d.val.factor)}</span>` : ""}</span>`;
   if (d.src === "P9") return `<span class="res">attention check</span>`;
   if (d.last == null) return `<span class="res out">never used</span>`;
   return `<span class="res out" title="last present at stage ${d.last}">removed at stage ${d.last + 1}</span>`;
@@ -338,12 +340,20 @@ function detail(d){
 function render(){
   const src = $("#src").value, res = $("#res").value;
   const list = DATA.filter(d => matches(d) && (!src || d.src === src) &&
-    (!res || (res === "final" ? d.final : (!d.final && d.src !== "P9" && String(d.last + 1) === res))));
+    (!res || (res === "final" ? d.final : res.startsWith("scale:") ? (d.final && d.val && d.val.factor === res.slice(6)) :
+      (!d.final && d.src !== "P9" && String(d.last + 1) === res))));
+  const grouped = res === "final";
+  if (grouped) list.sort((a, b) => a.val.factor.localeCompare(b.val.factor));
   const autoOpen = list.length === 1;
+  let prev = null;
   $("#rows").innerHTML = list.map(d => {
+    let head = "";
+    if (grouped && d.val.factor !== prev) { prev = d.val.factor;
+      const n = list.filter(x => x.val.factor === prev).length;
+      head = `<tr class="group"><td colspan="5">${esc(prev)} scale · ${n} item${n === 1 ? "" : "s"}</td></tr>`; }
     const isOpen = autoOpen || open.has(d.item);
     const sub = d.topic ? `<div class="topic">${hl(d.topic)}${d.concept ? " · " + hl(d.concept) : ""}</div>` : "";
-    return `<tr class="row" tabindex="0" data-item="${esc(d.item)}" aria-expanded="${isOpen}">` +
+    return head + `<tr class="row" tabindex="0" data-item="${esc(d.item)}" aria-expanded="${isOpen}">` +
       `<td class="code">${hl(d.item)}</td><td><span class="src">${esc(d.src)}</span></td><td>${track(d)}</td>` +
       `<td>${resultOf(d)}</td><td class="hide-sm"><div class="wording">${hl(d.wording)}</div>${sub}</td></tr>` +
       (isOpen ? `<tr class="detail"><td colspan="5">${detail(d)}</td></tr>` : "");
@@ -382,10 +392,12 @@ def main() -> None:
     res_options = "".join(f'<option value="{s + 1}">Removed at stage {s + 1}: {html.escape(labels[s + 1])}</option>'
                           for s in stages[:-1]
                           if any((not r["final"]) and r["src"] != "P9" and r["last"] == s for r in records))
+    scales = sorted({r["val"]["factor"] for r in records if r.get("val")})
+    scale_options = "".join(f'<option value="scale:{html.escape(f)}">&nbsp;&nbsp;– {html.escape(f)} scale</option>' for f in scales)
     legend = " ".join(f"<span><b>{s}</b> {html.escape(labels[s])}</span>" for s in stages)
     page = (PAGE.replace("__DATA__", json.dumps(records, ensure_ascii=False))
                 .replace("__STAGES__", json.dumps(labels))
-                .replace("__SRC_OPTIONS__", src_options).replace("__RES_OPTIONS__", res_options)
+                .replace("__SRC_OPTIONS__", src_options).replace("__SCALE_OPTIONS__", scale_options).replace("__RES_OPTIONS__", res_options)
                 .replace("__LEGEND__", legend).replace("__S__", str(stages[-1]))
                 .replace("__N__", str(len(records))).replace("__DATE__", date.today().isoformat()))
     out = OUT_TEAM if team else OUT

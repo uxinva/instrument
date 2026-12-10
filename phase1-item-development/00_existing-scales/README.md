@@ -62,6 +62,7 @@ python phase1-item-development/00_existing-scales/existing_scales.py --check
 | `factors.csv` | One row per row group of the sheet: questionnaire, factor, normalised judgement of each researcher (R relevant, P partially, N not relevant), `split`, consensus, discussion mark, `status` (factor or why not), `decision` and its `basis` |
 | `factor-decisions-summary.csv` | Counts by status, basis and decision |
 | `theme-factor-mapping.csv` | The mapping study: theme, main factor and the questionnaire it comes from, and each corresponding questionnaire factor or heuristic element (short names; typos and separators of the sheet corrected for display). The working definitions and observations are not copied (they quote other sources); `has_definition` and `has_observation` flag the rows that have them |
+| `factors-mapped-to-themes.csv` | The judged factors with their decision and whether they appear in the mapping study (`mapped`) |
 | `table-theme-factor-mapping.tex` | `tab:theme-factor-mapping` (`table*`, appendix; needs `\usepackage{array}`): the mapping study |
 | `themes.csv` | The 13 themes: number of questionnaire factors, questionnaires and visualization heuristics grouped in each |
 | `final-items-equivalents.csv` | For each of the 13 items of the validated scale, the P2 items (INCLUDE or MAYBE) mapped to the same P0+P1 concept (topic for topic-level items), by questionnaire. P40-26-A is matched through P0-26, from which it was derived |
@@ -69,12 +70,14 @@ python phase1-item-development/00_existing-scales/existing_scales.py --check
 | `table-existing-scales.tex` | `tab:existing-scales` (appendix): questionnaires, source, factor decisions, P2 items |
 | `table-existing-scales-themes.tex` | `tab:existing-scales-themes` (`table*`): themes, the questionnaires and heuristics behind them |
 | `table-final-items-equivalents.tex` | `tab:final-items-equivalents` (`table*`, appendix): equivalents of the final items in other questionnaires |
+| `final-items-equivalents.html` | Interactive version of the same table (written by `equivalents_page.py`): items and matrix views, filters by scale, questionnaire, group and classification; no item texts of other questionnaires |
+| `theme-factor-mapping.html` | Interactive version of `tab:theme-factor-mapping` (written by `mapping_page.py` from the CSV outputs; run `existing_scales.py` first): Themes, Matrix and Factors views (including the factors that were not mapped), filters by theme, source and decision |
 | `summary.txt` | The numbers quoted in the paper |
 
 ## Results (2026-12-06)
 
 - 21 questionnaires: 13 from Perrig et al. (8 of them also in Darin's catalog), 4 only from Darin's catalog, meCUE, and 3 from visualization research.
 - 104 factors. 86 with a decision (INCLUDE 54, MAYBE 17, EXCLUDE 15) in the 18 questionnaires assessed at factor level; 16 factors of the three visualization scales assessed at item level only; 2 global scores.
-- 13 themes; Insights, Collaboration and Visualization tasks come only from the visualization heuristics. Mapping study: 25 main factors in the 13 themes, with 73 factors of 18 questionnaires and 38 heuristic elements mapped to them.
+- 13 themes; Insights, Collaboration and Visualization tasks come only from the visualization heuristics. Mapping study: 25 main factors in the 13 themes, with 73 mappings of questionnaire factors (18 questionnaires) and 38 heuristic elements. The 73 mappings involve 65 distinct judged factors, because a factor can be mapped to more than one theme (AttrakDiff "Ergonomic quality" to five), split (NASA-TLX "Temporal demand" into pressure and pace) or combined ("Performance + Effort"); `theme-factor-mapping.csv` gives the judged factor(s) and decision of each element. The 65 are 53 INCLUDE, 9 MAYBE and 3 EXCLUDE (NASA-TLX Temporal demand, IMI Tension-pressure, Recommender Perceived recommendation quality; each had at least one "relevant" judgement). Not mapped: IMI Perceived competence (INCLUDE, decided only on 2026-12-06) and 8 MAYBE factors (five PXI game factors, meCUE Intention to use and Product loyalty, SUPR-Q Loyalty).
 - P2 (472 items): 420 classified INCLUDE or MAYBE; 238 of these were mapped to a concept already in P0+P1 (relevant, but already covered) and 78 suggested new concepts, from which the 16 P2 items of the pool were written.
 - All 13 items of the validated scale have, at concept level, items in other questionnaires (from 1 item for P0-67 undo/redo and P0-98 visual representation, QUIS, to 16 for P0-26 ease of use). No P2 item entered the scale, because the concepts it shared with P0 and P1 were already represented there; this does not mean the questionnaires were irrelevant.

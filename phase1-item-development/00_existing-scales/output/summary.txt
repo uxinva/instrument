@@ -6,5 +6,7 @@ Decided by the team on 2026-12-06 (no consensus in the sheet): 1
 Factors with split judgements: 57 of 86; MAYBE factors with split judgements: 17 of 17
 Themes: 13 (Ease of Use, Ease of Learning, Satisfaction, Understandability, Effectiveness, Efficiency, Trust in the system, Trust in the data, Visual Quality, Flexibility, Insights, Collaboration, Visualization tasks); without questionnaire factors: Insights, Collaboration, Visualization tasks
 Mapping study: 25 (theme, main factor) pairs in 13 themes; 73 questionnaire factors of 18 questionnaires and 38 heuristic elements mapped
+Mapping entries vs judged factors: 73 entries (a factor can be mapped to more than one theme, split, or combined with another) = 65 distinct judged factors: INCLUDE 53, MAYBE 9, EXCLUDE 3 (NASA-TLX: Temporal demand; IMI: Tension-pressure; Recommender: Perceived recommendation quality)
+Judged INCLUDE/MAYBE factors not mapped: IMI: Perceived competence (INCLUDE); PXI: Meaning (MAYBE); PXI: Mastery (MAYBE); PXI: Ease of control (MAYBE); PXI: Progress feedback (MAYBE); PXI: Goals and rules (MAYBE); meCUE: Intention to use (IN) (MAYBE); meCUE: Product loyalty (L) (MAYBE); SUPR-Q: Loyalty (MAYBE)
 P2 items (Items Historic): 472; INCLUDE or MAYBE: 420; of these mapped to an existing P0+P1 concept: 238, suggesting a new concept: 78
 Final items with equivalents in other questionnaires (by concept): 13 of 13

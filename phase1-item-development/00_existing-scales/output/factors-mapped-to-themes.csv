@@ -1,0 +1,105 @@
+questionnaire,factor,decision,basis,mapped
+SUS,Usability,INCLUDE,consensus in the sheet,True
+UEQ,Attractiveness,INCLUDE,consensus in the sheet,True
+UEQ,Dependability,INCLUDE,consensus in the sheet,True
+UEQ,Efficiency,INCLUDE,consensus in the sheet,True
+UEQ,Novelty,MAYBE,consensus in the sheet,True
+UEQ,Perspicuity,INCLUDE,consensus in the sheet,True
+UEQ,Stimulation,INCLUDE,consensus in the sheet,True
+NASA-TLX,Mental demand,INCLUDE,consensus in the sheet,True
+NASA-TLX,Physical demand,EXCLUDE,consensus in the sheet,False
+NASA-TLX,Temporal demand,EXCLUDE,consensus in the sheet,True
+NASA-TLX,Performance,INCLUDE,consensus in the sheet,True
+NASA-TLX,Effort,INCLUDE,consensus in the sheet,True
+NASA-TLX,Frustration level,INCLUDE,consensus in the sheet,True
+USE,Usefulness,INCLUDE,consensus in the sheet,True
+USE,Ease of Use,INCLUDE,consensus in the sheet,True
+USE,Ease of Learning,INCLUDE,consensus in the sheet,True
+USE,Satisfaction,INCLUDE,consensus in the sheet,True
+Power User Scale,Attitude toward content,INCLUDE,consensus in the sheet,True
+AttrakDiff,Ergonomic quality,INCLUDE,consensus in the sheet,True
+AttrakDiff,Hedonic quality,INCLUDE,consensus in the sheet,True
+AttrakDiff,Appealingness,INCLUDE,consensus in the sheet,True
+IMI (Intrinsic Motivation Inventory),Perceived competence,INCLUDE,team decision 2026-12-06,False
+IMI (Intrinsic Motivation Inventory),Effort-importance,INCLUDE,consensus in the sheet,True
+IMI (Intrinsic Motivation Inventory),Interest-enjoyment,INCLUDE,consensus in the sheet,True
+IMI (Intrinsic Motivation Inventory),Tension-pressure,EXCLUDE,consensus in the sheet,True
+IPQ (igroup Presence Questionnaire),Presence (general),EXCLUDE,consensus in the sheet,False
+IPQ (igroup Presence Questionnaire),Spatial presence,EXCLUDE,consensus in the sheet,False
+IPQ (igroup Presence Questionnaire),Involvement,MAYBE,consensus in the sheet,True
+IPQ (igroup Presence Questionnaire),Realness,EXCLUDE,consensus in the sheet,False
+Trust between People and Automation,(single factor),INCLUDE,consensus in the sheet,True
+Presence and Immersive Tendency (PQ/ITQ),Focus,INCLUDE,consensus in the sheet,True
+Presence and Immersive Tendency (PQ/ITQ),Games,EXCLUDE,consensus in the sheet,False
+Presence and Immersive Tendency (PQ/ITQ),Involvement,INCLUDE,consensus in the sheet,True
+Presence and Immersive Tendency (PQ/ITQ),Auditory,EXCLUDE,consensus in the sheet,False
+Presence and Immersive Tendency (PQ/ITQ),Haptic,EXCLUDE,consensus in the sheet,False
+Presence and Immersive Tendency (PQ/ITQ),Interface Quality,INCLUDE,consensus in the sheet,True
+Presence and Immersive Tendency (PQ/ITQ),Involvement/Control,MAYBE,consensus in the sheet,True
+Presence and Immersive Tendency (PQ/ITQ),Natural,INCLUDE,consensus in the sheet,True
+Presence and Immersive Tendency (PQ/ITQ),Resolution,INCLUDE,consensus in the sheet,True
+PXI (Player Experience Inventory),Meaning,MAYBE,consensus in the sheet,False
+PXI (Player Experience Inventory),Mastery,MAYBE,consensus in the sheet,False
+PXI (Player Experience Inventory),Autonomy,INCLUDE,consensus in the sheet,True
+PXI (Player Experience Inventory),Curiosity,MAYBE,consensus in the sheet,True
+PXI (Player Experience Inventory),Ease of control,MAYBE,consensus in the sheet,False
+PXI (Player Experience Inventory),Challenge,EXCLUDE,consensus in the sheet,False
+PXI (Player Experience Inventory),Progress feedback,MAYBE,consensus in the sheet,False
+PXI (Player Experience Inventory),Audiovisual appeal,INCLUDE,consensus in the sheet,True
+PXI (Player Experience Inventory),Goals and rules,MAYBE,consensus in the sheet,False
+SAM (Self-Assessment Manikin),Pleasure,MAYBE,consensus in the sheet,True
+SAM (Self-Assessment Manikin),Arousal,MAYBE,consensus in the sheet,True
+SAM (Self-Assessment Manikin),Dominance,MAYBE,consensus in the sheet,True
+Recommender systems (user-centric evaluation),Perceived recommendation quality,EXCLUDE,consensus in the sheet,True
+Recommender systems (user-centric evaluation),Effort to use the system,INCLUDE,consensus in the sheet,True
+Recommender systems (user-centric evaluation),Perceived system effectiveness and fun,MAYBE,consensus in the sheet,True
+Recommender systems (user-centric evaluation),Choice satisfaction,EXCLUDE,consensus in the sheet,False
+Recommender systems (user-centric evaluation),Intention to provide feedback,EXCLUDE,consensus in the sheet,False
+Recommender systems (user-centric evaluation),General trust in technology,MAYBE,consensus in the sheet,True
+Recommender systems (user-centric evaluation),System-specific privacy concern,EXCLUDE,consensus in the sheet,False
+meCUE,"Usefulness (F),",INCLUDE,consensus in the sheet,True
+meCUE,Usability (U),INCLUDE,consensus in the sheet,True
+meCUE,"Visual aesthetics (A),",INCLUDE,consensus in the sheet,True
+meCUE,"Status (S),",EXCLUDE,consensus in the sheet,False
+meCUE,Commitment (C),INCLUDE,consensus in the sheet,True
+meCUE,"Positive Emotions (PA, PD),",INCLUDE,consensus in the sheet,True
+meCUE,"Negative Emotions (NA, ND)",INCLUDE,consensus in the sheet,True
+meCUE,"Intention to use (IN),",MAYBE,consensus in the sheet,False
+meCUE,Product loyalty (L),MAYBE,consensus in the sheet,False
+meCUE,Overall attractiveness,INCLUDE,consensus in the sheet,True
+QUIS,Overall reactions to the software,INCLUDE,consensus in the sheet,True
+QUIS,Screen,INCLUDE,consensus in the sheet,True
+QUIS,Terminology and system information,INCLUDE,consensus in the sheet,True
+QUIS,Learning,INCLUDE,consensus in the sheet,True
+QUIS,System capabilities,INCLUDE,consensus in the sheet,True
+SUMI,Global,,"global score, not assessed",False
+SUMI,Efficiency,INCLUDE,consensus in the sheet,True
+SUMI,Affect,INCLUDE,consensus in the sheet,True
+SUMI,Helpfulness,INCLUDE,consensus in the sheet,True
+SUMI,Control,INCLUDE,consensus in the sheet,True
+SUMI,Learnability,INCLUDE,consensus in the sheet,True
+PSSUQ,System Quality,INCLUDE,consensus in the sheet,True
+PSSUQ,Information Quality,INCLUDE,consensus in the sheet,True
+PSSUQ,Interface Quality,INCLUDE,consensus in the sheet,True
+PSSUQ,Overall Quality,INCLUDE,consensus in the sheet,True
+SUPR-Q,Overall Quality,,"global score, not assessed",False
+SUPR-Q,Usability,INCLUDE,consensus in the sheet,True
+SUPR-Q,Trust,INCLUDE,consensus in the sheet,True
+SUPR-Q,Loyalty,MAYBE,consensus in the sheet,False
+SUPR-Q,Appearance,INCLUDE,consensus in the sheet,True
+PREVis,Understand,,assessed at item level only,False
+PREVis,Layout,,assessed at item level only,False
+PREVis,DataFeat,,assessed at item level only,False
+PREVis,DataRead,,assessed at item level only,False
+BeauVis,Aesthetic Pleasure,,assessed at item level only,False
+VisEngage,Aesthetics,,assessed at item level only,False
+VisEngage,Captivation,,assessed at item level only,False
+VisEngage,Challenge,,assessed at item level only,False
+VisEngage,Control,,assessed at item level only,False
+VisEngage,Discovery,,assessed at item level only,False
+VisEngage,Exploration,,assessed at item level only,False
+VisEngage,Creativity,,assessed at item level only,False
+VisEngage,Attention,,assessed at item level only,False
+VisEngage,Interest,,assessed at item level only,False
+VisEngage,Novelty,,assessed at item level only,False
+VisEngage,Autotelism,,assessed at item level only,False
